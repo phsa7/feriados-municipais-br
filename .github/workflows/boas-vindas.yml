@@ -1,14 +1,13 @@
 name: Boas-vindas
 
+# Só issues: o GitHub bloqueia pull_request_target por padrão em repositórios
+# públicos desde 2/12/2026, e com pull_request o token de forks não pode comentar.
 on:
-  pull_request_target:
-    types: [opened]
   issues:
     types: [opened]
 
 permissions:
   issues: write
-  pull-requests: write
 
 jobs:
   saudar:
@@ -20,6 +19,3 @@ jobs:
           issue_message: |
             Obrigado por abrir sua primeira issue aqui! 🎉
             Se for uma cidade nova, o caminho mais rápido é você mesmo abrir o PR seguindo o [guia de contribuição](https://github.com/phsa7/feriados-municipais-br/blob/main/CONTRIBUTING.md). Dá para fazer tudo pelo navegador.
-          pr_message: |
-            Obrigado pela sua primeira contribuição! 🎉
-            A validação automática vai conferir o arquivo em instantes. Se algo falhar, a mensagem de erro explica o que ajustar. Assim que passar, alguém revisa a fonte e faz o merge.
