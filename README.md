@@ -82,6 +82,17 @@ Feriados fixos usam `data` (`MM-DD`); móveis usam `pascoa` (dias em relação a
 
 Toda ajuda conta, principalmente adicionar a sua cidade. Leia o [guia de contribuição](CONTRIBUTING.md). A validação automática confere schema, código IBGE, nome do município e presença de fonte em cada pull request.
 
+## Contribuidores
+
+Obrigado a quem já ajudou a montar esta base! 💚
+
+<!-- Lista mantida à mão: usuário do GitHub e tipo de contribuição. -->
+| | Contribuidor | Contribuição |
+|---|---|---|
+| <img src="https://github.com/NginxL.png?size=48" width="48" alt=""> | [@NginxL](https://github.com/NginxL) | Feriado estadual de Sergipe |
+
+Quer aparecer aqui? Veja como [contribuir](CONTRIBUTING.md).
+
 ## Licença
 
 - Dados (`data/`): domínio público, [CC0 1.0](LICENSE-DADOS). Use como quiser, sem precisar citar (mas citar ajuda o projeto).

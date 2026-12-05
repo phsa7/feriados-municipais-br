@@ -97,6 +97,10 @@ Para Python: `pip install pytest ./packages/python && pytest packages/python/tes
 
 Ao contribuir com dados, você os dedica ao domínio público sob [CC0 1.0](LICENSE-DADOS). Código fica sob [MIT](LICENSE).
 
+## Reconhecimento
+
+Quando o seu PR é aceito, você entra na lista de contribuidores do README, com o seu usuário e a foto do GitHub e o tipo de contribuição, e é mencionado nas notas da próxima versão. Não publicamos e-mail nem nome real. Se preferir não aparecer, é só pedir em uma issue ou no próprio PR.
+
 ## Revisão
 
 PRs de dados entram assim que a validação passa e a fonte é conferida. Veja a [política de revisão](docs/REVISAO.md). Escreva no PR só o que ajuda a conferir os dados.

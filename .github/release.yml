@@ -1,0 +1,10 @@
+# Organiza as notas geradas automaticamente em cada release.
+changelog:
+  exclude:
+    authors:
+      - dependabot[bot]
+  categories:
+    - title: Dados (feriados novos e correções)
+      labels: ['*']
+      exclude:
+        labels: [dependencies, github_actions]
