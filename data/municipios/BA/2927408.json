@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2927408,
+  "municipio": "Salvador",
+  "uf": "BA",
+  "feriados": [
+    {
+      "nome": "Sexta-feira da Paixão",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.997, de 21 de junho de 1967",
+        "url": "https://trf1.jus.br/sjba/conteudo/SEI_22091524_Portaria_SJBA_Diref_25.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Portaria SJBA/Diref nº 25/2025 da Justiça Federal na Bahia (TRF1), que cita a lei municipal. A portaria de 2023 da mesma seção traz a mesma base legal."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.997, de 21 de junho de 1967",
+        "url": "https://trf1.jus.br/sjba/conteudo/SEI_22091524_Portaria_SJBA_Diref_25.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Portaria SJBA/Diref nº 25/2025 da Justiça Federal na Bahia (TRF1), que cita a lei municipal. A portaria de 2023 da mesma seção traz a mesma base legal."
+      }
+    },
+    {
+      "nome": "Dia de São João",
+      "data": "06-24",
+      "fonte": {
+        "norma": "Lei Municipal nº 1.997, de 21 de junho de 1967",
+        "url": "https://trf1.jus.br/sjba/conteudo/SEI_22091524_Portaria_SJBA_Diref_25.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Portaria SJBA/Diref nº 25/2025 da Justiça Federal na Bahia (TRF1), que cita a lei municipal. A portaria de 2023 da mesma seção traz a mesma base legal."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Conceição da Praia",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Lei Municipal nº 1.997, de 21 de junho de 1967",
+        "url": "https://trf1.jus.br/sjba/conteudo/SEI_22091524_Portaria_SJBA_Diref_25.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Portaria SJBA/Diref nº 25/2025 da Justiça Federal na Bahia (TRF1), que cita a lei municipal. A portaria de 2023 da mesma seção traz a mesma base legal."
+      }
+    }
+  ]
+}
