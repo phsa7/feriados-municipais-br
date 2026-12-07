@@ -25,7 +25,17 @@ Título, descrição, comentários e campos de texto do JSON servem para descrev
 8. A Lei Federal nº 9.093/1995 limita os feriados religiosos municipais a quatro, incluindo a Sexta-feira Santa, e permite aos estados a data magna fixada em lei estadual. Mais que isso indica erro, ponto facultativo ou lei específica que precisa ser citada.
 9. Datas móveis: conferir o deslocamento (`pascoa: -2` Sexta-feira Santa, `60` Corpus Christi, `-47` terça de Carnaval).
 
-## 4. Sinais de alerta
+## 4. Fontes que ainda não são o texto da lei
+
+Um feriado pode entrar com `verificacao` `documento_oficial` ou `secundaria` quando a lei não está disponível online, desde que a fonte seja honesta e esteja marcada assim. Nesses casos, quem faz o merge abre em seguida uma issue de conferência para a cidade ou o estado:
+
+- título `<Cidade>: conferir fonte dos feriados` (ou `Feriados estaduais: <UF>`), com os rótulos `melhorar fonte` e `good first issue`;
+- lista dos feriados afetados, a fonte atual e o que falta (texto da lei, número da lei, segunda fonte);
+- uma issue aberta por cidade; se já existir, acrescente os novos itens nela.
+
+A issue é fechada quando todos os feriados da cidade estiverem com `texto_da_lei`, ou quando ficar registrado que a lei não está publicada online.
+
+## 5. Sinais de alerta
 
 Na dúvida, o PR não entra até ser esclarecido. Exemplos:
 
@@ -36,7 +46,7 @@ Na dúvida, o PR não entra até ser esclarecido. Exemplos:
 - Muitos PRs parecidos de contas novas em pouco tempo.
 - Remoção de feriados sem fonte que comprove a revogação.
 
-## 5. Segurança dos workflows
+## 6. Segurança dos workflows
 
 - `Validar` roda em `pull_request`, sem secrets e com permissão só de leitura.
 - `Boas-vindas` usa `pull_request_target`, mas não faz checkout nem executa código do PR.
