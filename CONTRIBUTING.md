@@ -77,7 +77,7 @@ Cada UF tem um arquivo `data/estados/UF.json` (ex.: [`data/estados/SP.json`](dat
 
 ## Outras formas de ajudar
 
-- **Melhorar uma fonte.** Feriados com `verificacao: "secundaria"` ou `"documento_oficial"` precisam de um link para o texto da lei. Trocar por `texto_da_lei` é uma ótima primeira contribuição.
+- **Melhorar uma fonte.** Feriados com `verificacao: "secundaria"` ou `"documento_oficial"` precisam de um link para o texto da lei. Trocar por `texto_da_lei` é uma ótima primeira contribuição. Cada cidade nessa situação tem uma issue com o rótulo [`melhorar fonte`](https://github.com/phsa7/feriados-municipais-br/labels/melhorar%20fonte).
 - **Corrigir** algo errado ou revogado (abra uma issue *Corrigir feriado*).
 - **Bibliotecas** em `packages/` (JavaScript e Python): testes, novas funções, novas linguagens.
 
@@ -96,6 +96,10 @@ Para Python: `pip install pytest ./packages/python && pytest packages/python/tes
 ## Licença das contribuições
 
 Ao contribuir com dados, você os dedica ao domínio público sob [CC0 1.0](LICENSE-DADOS). Código fica sob [MIT](LICENSE).
+
+## Reconhecimento
+
+Quando o seu PR é aceito, você entra na lista de contribuidores do README, com o seu usuário e a foto do GitHub e o tipo de contribuição, e é mencionado nas notas da próxima versão. Não publicamos e-mail nem nome real. Se preferir não aparecer, é só pedir em uma issue ou no próprio PR.
 
 ## Revisão
 

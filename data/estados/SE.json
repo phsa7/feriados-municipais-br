@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "SE",
+  "estado": "Sergipe",
+  "feriados": [
+    {
+      "nome": "Independência de Sergipe",
+      "data": "07-08",
+      "fonte": {
+        "norma": "Constituição do Estado de Sergipe, art. 269, com redação dada pela Emenda Constitucional nº 20, de 31 de maio de 2000",
+        "url": "https://www.tre-se.jus.br/legislacao/compilada/portaria-conjunta/2024/portaria-conjunta-no-15-de-11-de-setembro-de-2024",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-05",
+        "observacao": "A Portaria Conjunta TRE-SE nº 15/2024 lista o 8 de julho como feriado estadual com base no art. 269 da Constituição Estadual; o Decreto estadual nº 542/2023 também o declara feriado estadual."
+      }
+    }
+  ]
+}

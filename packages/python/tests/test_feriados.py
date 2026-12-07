@@ -57,9 +57,9 @@ def test_dia_util():
 
 
 def test_municipio_sem_dados():
-    assert municipio(1100205) is None
+    assert municipio(1) is None
     with pytest.raises(MunicipioSemDados):
-        feriados(1100205, 2026)
+        feriados(1, 2026)
     assert len(municipios_disponiveis()) >= 1
 
 

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 5103403,
+  "municipio": "Cuiabá",
+  "uf": "MT",
+  "feriados": [
+    {
+      "nome": "Fundação de Cuiabá",
+      "data": "04-08",
+      "fonte": {
+        "norma": "Lei Municipal nº 1.077/1968",
+        "url": "https://www.tre-mt.jus.br/institucional/conheca-o-tre-mt/feriados",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Página de feriados do TRE-MT, que cita a lei municipal. O Decreto Municipal nº 11.585/2025 (calendário 2026) também lista a data como feriado municipal."
+      }
+    },
+    {
+      "nome": "Sexta-feira da Paixão",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 11.585/2025 (calendário de feriados de 2026)",
+        "url": "https://www.cuiaba.mt.gov.br/noticias/decreto-fixa-datas-de-feriados-pontos-facultativos-e-comemoracoes-em-cuiaba",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-07",
+        "observacao": "Fonte é a notícia da Prefeitura sobre o decreto, que lista a data como feriado. Falta localizar a lei municipal."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.077/1968",
+        "url": "https://www.tre-mt.jus.br/institucional/conheca-o-tre-mt/feriados",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Página de feriados do TRE-MT, que cita a lei municipal. O Decreto Municipal nº 11.585/2025 (calendário 2026) também lista a data como feriado municipal."
+      }
+    },
+    {
+      "nome": "Imaculada Conceição",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Lei Municipal nº 5.576/2012",
+        "url": "https://www.tre-mt.jus.br/institucional/conheca-o-tre-mt/feriados",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Página de feriados do TRE-MT, que cita a lei municipal. O Decreto Municipal nº 11.585/2025 (calendário 2026) também lista a data como feriado municipal."
+      }
+    }
+  ]
+}

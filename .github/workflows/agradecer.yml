@@ -1,0 +1,33 @@
+name: Agradecer contribuição
+
+# Roda no push para main (depois do merge), com o código do próprio main.
+# Não usa pull_request_target nem executa nada do PR.
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  agradecer:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comentar no PR mergeado
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          DONO: ${{ github.repository_owner }}
+          SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          pr=$(gh api "repos/$REPO/commits/$SHA/pulls" --jq '[.[] | select(.merged_at != null)][0]')
+          [ -z "$pr" ] || [ "$pr" = "null" ] && { echo "Commit sem PR mergeado."; exit 0; }
+          num=$(jq -r .number <<<"$pr")
+          autor=$(jq -r .user.login <<<"$pr")
+          tipo=$(jq -r .user.type <<<"$pr")
+          if [ "$autor" = "$DONO" ] || [ "$tipo" = "Bot" ]; then echo "PR do mantenedor ou de bot."; exit 0; fi
+          if gh api "repos/$REPO/issues/$num/comments?per_page=100" --jq '.[].body' | grep -q '<!-- agradecimento -->'; then exit 0; fi
+          gh api "repos/$REPO/issues/$num/comments" -f body="<!-- agradecimento -->
+          Obrigado pela contribuição, @$autor! 🎉 Seu PR já está no main e entra na próxima versão das bibliotecas. Você também vai aparecer na lista de contribuidores do README e nas notas da versão. Se preferir não aparecer, é só avisar aqui."

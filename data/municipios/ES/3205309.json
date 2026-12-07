@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3205309,
+  "municipio": "Vitória",
+  "uf": "ES",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 23.160/2023 (calendário de feriados do município)",
+        "url": "https://www.vitoria.es.gov.br/prefeitura/calendario-de-feriados-do-municipio",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Calendário oficial de feriados da Prefeitura de Vitória (2026), definido pelo Decreto Municipal nº 23.160/2023. Falta localizar a lei municipal."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Penha",
+      "pascoa": 8,
+      "fonte": {
+        "norma": "Decreto Municipal nº 23.160/2023 (calendário de feriados do município)",
+        "url": "https://www.vitoria.es.gov.br/prefeitura/calendario-de-feriados-do-municipio",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Calendário oficial de feriados da Prefeitura de Vitória (2026), definido pelo Decreto Municipal nº 23.160/2023. Falta localizar a lei municipal. A festa cai na segunda-feira oito dias depois da Páscoa."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 23.160/2023 (calendário de feriados do município)",
+        "url": "https://www.vitoria.es.gov.br/prefeitura/calendario-de-feriados-do-municipio",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Calendário oficial de feriados da Prefeitura de Vitória (2026), definido pelo Decreto Municipal nº 23.160/2023. Falta localizar a lei municipal."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Vitória",
+      "data": "09-08",
+      "fonte": {
+        "norma": "Decreto Municipal nº 23.160/2023 (calendário de feriados do município)",
+        "url": "https://www.vitoria.es.gov.br/prefeitura/calendario-de-feriados-do-municipio",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Calendário oficial de feriados da Prefeitura de Vitória (2026), definido pelo Decreto Municipal nº 23.160/2023. Falta localizar a lei municipal."
+      }
+    }
+  ]
+}

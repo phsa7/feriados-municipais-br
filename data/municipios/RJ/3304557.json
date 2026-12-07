@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3304557,
+  "municipio": "Rio de Janeiro",
+  "uf": "RJ",
+  "feriados": [
+    {
+      "nome": "Dia de São Sebastião",
+      "data": "01-20",
+      "fonte": {
+        "norma": "Lei Municipal nº 5.146, de 7 de janeiro de 2010, art. 8º",
+        "url": "https://www.normasbrasil.com.br/norma/lei-5146-2010-rio-de-janeiro_177516.html",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-07",
+        "observacao": "O TJRJ (suspensão de prazos 2026, Comarca da Capital) também lista o feriado, citando a Lei Orgânica do Município, art. 26."
+      }
+    },
+    {
+      "nome": "Dia de São Jorge",
+      "data": "04-23",
+      "fonte": {
+        "norma": "Lei Municipal nº 5.146, de 7 de janeiro de 2010, art. 8º",
+        "url": "https://www.normasbrasil.com.br/norma/lei-5146-2010-rio-de-janeiro_177516.html",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-07",
+        "observacao": "Também é feriado estadual no Rio de Janeiro (Lei Estadual nº 5.198/2008)."
+      }
+    },
+    {
+      "nome": "Dia da Consciência Negra",
+      "data": "11-20",
+      "fonte": {
+        "norma": "Lei Municipal nº 5.146, de 7 de janeiro de 2010, art. 8º",
+        "url": "https://www.normasbrasil.com.br/norma/lei-5146-2010-rio-de-janeiro_177516.html",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-07",
+        "observacao": "A lei fala em aniversário de morte de Zumbi dos Palmares. Desde 2024 a data também é feriado nacional."
+      }
+    }
+  ]
+}

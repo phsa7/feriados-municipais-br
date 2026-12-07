@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2611606,
+  "municipio": "Recife",
+  "uf": "PE",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Feriados oficiais nas comarcas de Pernambuco, Tribunal de Justiça de Pernambuco (atualizado em 14/01/2026)",
+        "url": "https://portal.tjpe.jus.br/web/portal/servicos/consulta/feriados/feriados-oficiais-nas-comarca-de-pernambuco",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O TJPE não cita a lei. Os feriados religiosos do Recife foram instituídos pela Lei Municipal nº 9.777/1967; falta conferir o texto dela."
+      }
+    },
+    {
+      "nome": "Dia de São João",
+      "data": "06-24",
+      "fonte": {
+        "norma": "Feriados oficiais nas comarcas de Pernambuco, Tribunal de Justiça de Pernambuco (atualizado em 14/01/2026)",
+        "url": "https://portal.tjpe.jus.br/web/portal/servicos/consulta/feriados/feriados-oficiais-nas-comarca-de-pernambuco",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O TJPE não cita a lei. Os feriados religiosos do Recife foram instituídos pela Lei Municipal nº 9.777/1967; falta conferir o texto dela."
+      }
+    },
+    {
+      "nome": "Nossa Senhora do Carmo",
+      "data": "07-16",
+      "fonte": {
+        "norma": "Feriados oficiais nas comarcas de Pernambuco, Tribunal de Justiça de Pernambuco (atualizado em 14/01/2026)",
+        "url": "https://portal.tjpe.jus.br/web/portal/servicos/consulta/feriados/feriados-oficiais-nas-comarca-de-pernambuco",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O TJPE não cita a lei. Os feriados religiosos do Recife foram instituídos pela Lei Municipal nº 9.777/1967; falta conferir o texto dela."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Conceição",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Feriados oficiais nas comarcas de Pernambuco, Tribunal de Justiça de Pernambuco (atualizado em 14/01/2026)",
+        "url": "https://portal.tjpe.jus.br/web/portal/servicos/consulta/feriados/feriados-oficiais-nas-comarca-de-pernambuco",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O TJPE não cita a lei. Os feriados religiosos do Recife foram instituídos pela Lei Municipal nº 9.777/1967; falta conferir o texto dela."
+      }
+    }
+  ]
+}

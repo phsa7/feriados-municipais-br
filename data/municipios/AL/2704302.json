@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2704302,
+  "municipio": "Maceió",
+  "uf": "AL",
+  "feriados": [
+    {
+      "nome": "Sexta-feira da Paixão",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 10.234, de 29 de dezembro de 2025 (calendário de 2026), com base na Lei Municipal nº 1.391/1967 e no Decreto nº 5.164/1993",
+        "url": "https://www.normasbrasil.com.br/norma/decreto-10234-2025-maceio_488909.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O decreto lista a data como feriado municipal, sem indicar a lei de cada feriado."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 10.234, de 29 de dezembro de 2025 (calendário de 2026), com base na Lei Municipal nº 1.391/1967 e no Decreto nº 5.164/1993",
+        "url": "https://www.normasbrasil.com.br/norma/decreto-10234-2025-maceio_488909.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O decreto lista a data como feriado municipal, sem indicar a lei de cada feriado."
+      }
+    },
+    {
+      "nome": "Marechal Floriano Peixoto",
+      "data": "06-29",
+      "fonte": {
+        "norma": "Decreto Municipal nº 10.234, de 29 de dezembro de 2025 (calendário de 2026), com base na Lei Municipal nº 1.391/1967 e no Decreto nº 5.164/1993",
+        "url": "https://www.normasbrasil.com.br/norma/decreto-10234-2025-maceio_488909.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O decreto lista a data como feriado municipal, sem indicar a lei de cada feriado."
+      }
+    },
+    {
+      "nome": "Nossa Senhora dos Prazeres",
+      "data": "08-27",
+      "fonte": {
+        "norma": "Decreto Municipal nº 10.234, de 29 de dezembro de 2025 (calendário de 2026), com base na Lei Municipal nº 1.391/1967 e no Decreto nº 5.164/1993",
+        "url": "https://www.normasbrasil.com.br/norma/decreto-10234-2025-maceio_488909.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O decreto lista a data como feriado municipal, sem indicar a lei de cada feriado. A Justiça Federal em Alagoas também lista o 27 de agosto como feriado municipal em Maceió."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Conceição",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Decreto Municipal nº 10.234, de 29 de dezembro de 2025 (calendário de 2026), com base na Lei Municipal nº 1.391/1967 e no Decreto nº 5.164/1993",
+        "url": "https://www.normasbrasil.com.br/norma/decreto-10234-2025-maceio_488909.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O decreto lista a data como feriado municipal, sem indicar a lei de cada feriado."
+      }
+    }
+  ]
+}

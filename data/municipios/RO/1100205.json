@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 1100205,
+  "municipio": "Porto Velho",
+  "uf": "RO",
+  "feriados": [
+    {
+      "nome": "Instalação do Município de Porto Velho",
+      "data": "01-24",
+      "fonte": {
+        "norma": "Ato nº 2579/2025 do Tribunal de Justiça de Rondônia (calendário de feriados de 2026), citando a Lei Municipal nº 190/1980, art. 1º",
+        "url": "https://atos.tjro.jus.br/files/compilado101616202610096ac8f730c40e9.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Feriado válido só na comarca de Porto Velho, segundo o ato."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Ato nº 2579/2025 do Tribunal de Justiça de Rondônia (calendário de feriados de 2026)",
+        "url": "https://atos.tjro.jus.br/files/compilado101616202610096ac8f730c40e9.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O ato lista a data como feriado (Paixão de Cristo). Corpus Christi consta como ponto facultativo e por isso não entra."
+      }
+    },
+    {
+      "nome": "Nossa Senhora Auxiliadora (padroeira)",
+      "data": "05-24",
+      "fonte": {
+        "norma": "Ato nº 2579/2025 do Tribunal de Justiça de Rondônia (calendário de feriados de 2026)",
+        "url": "https://atos.tjro.jus.br/files/compilado101616202610096ac8f730c40e9.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O ato lista a data como feriado local, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Criação do Município de Porto Velho",
+      "data": "10-02",
+      "fonte": {
+        "norma": "Ato nº 2579/2025 do Tribunal de Justiça de Rondônia (calendário de feriados de 2026), citando a Lei Municipal nº 190, de 14 de outubro de 1980",
+        "url": "https://atos.tjro.jus.br/files/compilado101616202610096ac8f730c40e9.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Feriado válido só na comarca de Porto Velho, segundo o ato."
+      }
+    }
+  ]
+}

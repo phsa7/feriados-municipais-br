@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2800308,
+  "municipio": "Aracaju",
+  "uf": "SE",
+  "feriados": [
+    {
+      "nome": "Mudança da Capital",
+      "data": "03-17",
+      "fonte": {
+        "norma": "Lei Municipal nº 3.805/2009",
+        "url": "https://sintse.tse.jus.br/documentos/2025/Ago/29/diario-da-justica-eletronico-tres-destaques/portaria-normativa-conjunta-no-27-2025-divulga-o-calendario-relativo-ao-ano-de-2026",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Portaria Normativa Conjunta nº 27/2025 do TRE-SE/TJSE (calendário 2026), que cita a lei municipal. O calendário 2026 do TJSE também lista a data para Aracaju."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 3.805/2009",
+        "url": "https://sintse.tse.jus.br/documentos/2025/Ago/29/diario-da-justica-eletronico-tres-destaques/portaria-normativa-conjunta-no-27-2025-divulga-o-calendario-relativo-ao-ano-de-2026",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Portaria Normativa Conjunta nº 27/2025 do TRE-SE/TJSE (calendário 2026), que cita a lei municipal."
+      }
+    },
+    {
+      "nome": "Dia de São João",
+      "data": "06-24",
+      "fonte": {
+        "norma": "Lei Municipal nº 3.805/2009",
+        "url": "https://sintse.tse.jus.br/documentos/2025/Ago/29/diario-da-justica-eletronico-tres-destaques/portaria-normativa-conjunta-no-27-2025-divulga-o-calendario-relativo-ao-ano-de-2026",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Portaria Normativa Conjunta nº 27/2025 do TRE-SE/TJSE (calendário 2026), que cita a lei municipal."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Conceição (padroeira)",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Lei Municipal nº 1.358/1988 (torna fixos os feriados de 17 de março e 8 de dezembro)",
+        "url": "https://www.tjse.jus.br/portal/arquivos/documentos/publicacoes/calendarios/calendario-tjse-2026.pdf?v=13032025",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "Calendário 2026 do TJSE lista o 8 de dezembro como feriado de Aracaju (padroeira)."
+      }
+    }
+  ]
+}
