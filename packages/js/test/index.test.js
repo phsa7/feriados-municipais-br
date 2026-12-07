@@ -49,8 +49,8 @@ test('diasUteis e somarDiasUteis', () => {
 });
 
 test('município sem dados', () => {
-  assert.equal(municipio(1100205), null);
-  assert.throws(() => feriados(1100205, 2026), /Ainda não temos dados/);
+  assert.equal(municipio(1), null);
+  assert.throws(() => feriados(1, 2026), /Ainda não temos dados/);
   assert.ok(municipiosDisponiveis().length >= 1);
 });
 
