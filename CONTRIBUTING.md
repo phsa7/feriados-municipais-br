@@ -77,7 +77,7 @@ Cada UF tem um arquivo `data/estados/UF.json` (ex.: [`data/estados/SP.json`](dat
 
 ## Outras formas de ajudar
 
-- **Melhorar uma fonte.** Feriados com `verificacao: "secundaria"` ou `"documento_oficial"` precisam de um link para o texto da lei. Trocar por `texto_da_lei` é uma ótima primeira contribuição.
+- **Melhorar uma fonte.** Feriados com `verificacao: "secundaria"` ou `"documento_oficial"` precisam de um link para o texto da lei. Trocar por `texto_da_lei` é uma ótima primeira contribuição. Cada cidade nessa situação tem uma issue com o rótulo [`melhorar fonte`](https://github.com/phsa7/feriados-municipais-br/labels/melhorar%20fonte).
 - **Corrigir** algo errado ou revogado (abra uma issue *Corrigir feriado*).
 - **Bibliotecas** em `packages/` (JavaScript e Python): testes, novas funções, novas linguagens.
 
