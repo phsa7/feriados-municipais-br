@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2111300,
+  "municipio": "São Luís",
+  "uf": "MA",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 62.168, de 24 de dezembro de 2025 (calendário de feriados de 2026)",
+        "url": "https://diariooficial.saoluis.ma.gov.br/documento/view/48792/decreto-n-62168-de-24-de-dezembro-de-2025",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O decreto lista a data como feriado (Paixão de Cristo / Sexta-feira Santa). Corpus Christi consta só como ponto facultativo e por isso não entra."
+      }
+    },
+    {
+      "nome": "Dia de São Pedro",
+      "data": "06-29",
+      "fonte": {
+        "norma": "Decreto Municipal nº 62.168, de 24 de dezembro de 2025 (calendário de feriados de 2026)",
+        "url": "https://diariooficial.saoluis.ma.gov.br/documento/view/48792/decreto-n-62168-de-24-de-dezembro-de-2025",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O decreto lista a data como feriado municipal e cita só a Lei Orgânica do Município, art. 93. Falta localizar a lei de cada feriado."
+      }
+    },
+    {
+      "nome": "Natividade de Nossa Senhora / Aniversário da Cidade",
+      "data": "09-08",
+      "fonte": {
+        "norma": "Decreto Municipal nº 62.168, de 24 de dezembro de 2025 (calendário de feriados de 2026)",
+        "url": "https://diariooficial.saoluis.ma.gov.br/documento/view/48792/decreto-n-62168-de-24-de-dezembro-de-2025",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O decreto lista a data como feriado municipal e cita só a Lei Orgânica do Município, art. 93. Falta localizar a lei de cada feriado. O TJMA também lista o 8 de setembro como feriado municipal."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Conceição",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Decreto Municipal nº 62.168, de 24 de dezembro de 2025 (calendário de feriados de 2026)",
+        "url": "https://diariooficial.saoluis.ma.gov.br/documento/view/48792/decreto-n-62168-de-24-de-dezembro-de-2025",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O decreto lista a data como feriado municipal e cita só a Lei Orgânica do Município, art. 93. Falta localizar a lei de cada feriado."
+      }
+    }
+  ]
+}
