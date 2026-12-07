@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2408102,
+  "municipio": "Natal",
+  "uf": "RN",
+  "feriados": [
+    {
+      "nome": "Dia de Santos Reis",
+      "data": "01-06",
+      "fonte": {
+        "norma": "Decreto Municipal nº 13.643, de 30 de dezembro de 2025 (Diário Oficial do Município de 30/12/2025), anexo único",
+        "url": "https://www2.natal.rn.gov.br/_anexos/publicacao/dom/dom_20251230_bcca45213e5ae6f213dc0d28dac0f7e8.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O decreto lista a data como feriado municipal de 2026 e cita apenas a Lei Orgânica do Município, art. 55, IV."
+      }
+    },
+    {
+      "nome": "Paixão de Cristo",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 13.643, de 30 de dezembro de 2025 (Diário Oficial do Município de 30/12/2025), anexo único",
+        "url": "https://www2.natal.rn.gov.br/_anexos/publicacao/dom/dom_20251230_bcca45213e5ae6f213dc0d28dac0f7e8.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O decreto lista a data como feriado municipal de 2026 e cita apenas a Lei Orgânica do Município, art. 55, IV."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 13.643, de 30 de dezembro de 2025 (Diário Oficial do Município de 30/12/2025), anexo único",
+        "url": "https://www2.natal.rn.gov.br/_anexos/publicacao/dom/dom_20251230_bcca45213e5ae6f213dc0d28dac0f7e8.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O decreto lista a data como feriado municipal de 2026 e cita apenas a Lei Orgânica do Município, art. 55, IV."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Apresentação",
+      "data": "11-21",
+      "fonte": {
+        "norma": "Decreto Municipal nº 13.643, de 30 de dezembro de 2025 (Diário Oficial do Município de 30/12/2025), anexo único",
+        "url": "https://www2.natal.rn.gov.br/_anexos/publicacao/dom/dom_20251230_bcca45213e5ae6f213dc0d28dac0f7e8.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-07",
+        "observacao": "O decreto lista a data como feriado municipal de 2026 e cita apenas a Lei Orgânica do Município, art. 55, IV."
+      }
+    }
+  ]
+}
