@@ -72,3 +72,12 @@ def test_estaduais():
     assert len(feriados(1302603, 2026)) > 0
     with pytest.raises(MunicipioSemDados):
         feriados_estaduais("AM", 2026)
+
+
+def test_brasilia_usa_feriados_do_df():
+    brasilia = 5300108
+    assert municipio(brasilia)["uf"] == "DF"
+    assert any(m["ibge"] == brasilia for m in municipios_disponiveis())
+    assert {f.data for f in feriados(brasilia, 2026)} >= {date(2026, 11, 30), date(2026, 6, 4), date(2026, 4, 3)}
+    assert not eh_dia_util("2026-11-30", brasilia)
+    assert not eh_dia_util("2026-06-04", brasilia)
