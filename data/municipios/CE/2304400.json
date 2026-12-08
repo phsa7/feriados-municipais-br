@@ -1,1 +1,48 @@
-{"$schema":"../../../schema/municipio.schema.json","feriados":[{"data":"03-19","fonte":{"consultado_em":"2026-12-07","norma":"Lei Municipal nº 8.796, de 9 de dezembro de 2003, art. 1º, a","url":"https://legislacao.pgm.fortaleza.ce.gov.br/images/6/6d/Lei8796-03.pdf","verificacao":"texto_da_lei"},"nome":"Dia de São José"},{"fonte":{"consultado_em":"2026-12-07","norma":"Lei Municipal nº 8.796, de 9 de dezembro de 2003, art. 1º, b","url":"https://legislacao.pgm.fortaleza.ce.gov.br/images/6/6d/Lei8796-03.pdf","verificacao":"texto_da_lei"},"nome":"Sexta-feira Santa","pascoa":-2},{"fonte":{"consultado_em":"2026-12-07","norma":"Lei Municipal nº 8.796, de 9 de dezembro de 2003, art. 1º, b","url":"https://legislacao.pgm.fortaleza.ce.gov.br/images/6/6d/Lei8796-03.pdf","verificacao":"texto_da_lei"},"nome":"Corpus Christi","pascoa":60},{"data":"08-15","fonte":{"consultado_em":"2026-12-07","norma":"Lei Municipal nº 8.796, de 9 de dezembro de 2003, art. 1º, a","url":"https://legislacao.pgm.fortaleza.ce.gov.br/images/6/6d/Lei8796-03.pdf","verificacao":"texto_da_lei"},"nome":"Nossa Senhora da Assunção"}],"ibge":2304400,"municipio":"Fortaleza","uf":"CE"}
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2304400,
+  "municipio": "Fortaleza",
+  "uf": "CE",
+  "feriados": [
+    {
+      "nome": "Dia de São José",
+      "data": "03-19",
+      "fonte": {
+        "norma": "Lei Municipal nº 8.796, de 9 de dezembro de 2003, art. 1º, a",
+        "url": "https://legislacao.pgm.fortaleza.ce.gov.br/images/6/6d/Lei8796-03.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-07"
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 8.796, de 9 de dezembro de 2003, art. 1º, b",
+        "url": "https://legislacao.pgm.fortaleza.ce.gov.br/images/6/6d/Lei8796-03.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-07"
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 8.796, de 9 de dezembro de 2003, art. 1º, b",
+        "url": "https://legislacao.pgm.fortaleza.ce.gov.br/images/6/6d/Lei8796-03.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-07"
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Assunção",
+      "data": "08-15",
+      "fonte": {
+        "norma": "Lei Municipal nº 8.796, de 9 de dezembro de 2003, art. 1º, a",
+        "url": "https://legislacao.pgm.fortaleza.ce.gov.br/images/6/6d/Lei8796-03.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-07"
+      }
+    }
+  ]
+}
