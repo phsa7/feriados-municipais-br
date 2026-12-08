@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 1400100,
+  "municipio": "Boa Vista",
+  "uf": "RR",
+  "feriados": [
+    {
+      "nome": "Dia de São Sebastião",
+      "data": "01-20",
+      "fonte": {
+        "norma": "Calendário de feriados do Tribunal de Justiça de Roraima, 2026 (Portaria TJRR/PR nº 1558, de 19 de dezembro de 2025)",
+        "url": "https://www.tjrr.jus.br/index.php/feriados-locais-2026",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "O calendário do TJRR lista a data como feriado da capital, sem citar a lei municipal."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Calendário de feriados do Tribunal de Justiça de Roraima, 2026 (Portaria TJRR/PR nº 1558, de 19 de dezembro de 2025)",
+        "url": "https://www.tjrr.jus.br/index.php/feriados-locais-2026",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "O calendário do TJRR lista a Semana Santa (1 a 3 de abril) sem citar lei municipal."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Calendário de feriados do Tribunal de Justiça de Roraima, 2026 (Portaria TJRR/PR nº 1558, de 19 de dezembro de 2025)",
+        "url": "https://www.tjrr.jus.br/index.php/feriados-locais-2026",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "O calendário do TJRR lista o Corpus Christi (4 de junho) sem citar lei municipal."
+      }
+    },
+    {
+      "nome": "Dia de São Pedro",
+      "data": "06-29",
+      "fonte": {
+        "norma": "Calendário de feriados do Tribunal de Justiça de Roraima, 2026 (Portaria TJRR/PR nº 1558, de 19 de dezembro de 2025)",
+        "url": "https://www.tjrr.jus.br/index.php/feriados-locais-2026",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "O calendário do TJRR lista a data como feriado da capital, sem citar a lei municipal."
+      }
+    },
+    {
+      "nome": "Aniversário de Boa Vista",
+      "data": "07-09",
+      "fonte": {
+        "norma": "Calendário de feriados do Tribunal de Justiça de Roraima, 2026 (Portaria TJRR/PR nº 1558, de 19 de dezembro de 2025)",
+        "url": "https://www.tjrr.jus.br/index.php/feriados-locais-2026",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "O calendário do TJRR lista a data como feriado da capital, sem citar a lei municipal."
+      }
+    }
+  ]
+}
