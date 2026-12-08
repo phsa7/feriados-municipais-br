@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "feriados": [
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Calendário 2026 de feriados e pontos facultativos do GDF; Lei Distrital nº 72, de 27 de dezembro de 1989, art. 1º, parágrafo único",
+        "url": "https://www.agenciabrasilia.df.gov.br/w/definido-o-calendario-2026-de-feriados-e-pontos-facultativos-no-gdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "Notícia oficial da Agência Brasília cita a Lei distrital nº 72/1989; texto da lei ainda não conferido."
+      }
+    },
+    {
+      "nome": "Dia do Evangélico",
+      "data": "11-30",
+      "fonte": {
+        "norma": "Calendário 2026 de feriados e pontos facultativos do GDF; Lei Distrital nº 963, de 4 de dezembro de 1995",
+        "url": "https://www.agenciabrasilia.df.gov.br/w/definido-o-calendario-2026-de-feriados-e-pontos-facultativos-no-gdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "Notícia oficial da Agência Brasília cita a Lei distrital nº 963/1995. Texto da lei ainda não conferido."
+      }
+    }
+  ]
+}
