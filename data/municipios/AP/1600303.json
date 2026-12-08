@@ -8,33 +8,22 @@
       "nome": "Aniversário de Macapá",
       "data": "02-04",
       "fonte": {
-        "norma": "Portaria Presidência nº 250, de 30 de outubro de 2025, do TRE-AP (calendário de 2026)",
-        "url": "https://www.tre-ap.jus.br/legislacao/compilada/portaria-presidencia/2025/portaria-presidencia-no-250-de-30-de-outubro-de-2025",
+        "norma": "Lei Orgânica do Município de Macapá, art. 21, com redação dada pela Emenda nº 09, de 12 de junho de 1997",
+        "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-norte/hu-unifap/acesso-a-informacao/boletim-de-servico/2024/boletim-de-servico-no-183-03-de-janeiro-de-2024",
         "verificacao": "documento_oficial",
         "consultado_em": "2026-12-08",
-        "observacao": "A portaria lista a data como feriado municipal, sem citar o número da lei municipal."
+        "observacao": "O art. 21 declara 4 de fevereiro 'Data Magna do Município e feriado Municipal' (texto lido na íntegra; a cópia online da Lei Orgânica não está em domínio aceito). O calendário do HU-Unifap cita a norma como 'Lei 9/1997', que corresponde à Emenda nº 09/1997. Confirmado como feriado municipal também pela Portaria TRE-AP nº 250/2025 e pela Portaria SJAP-Diref nº 5/2026."
       }
     },
     {
-      "nome": "Sexta-feira Santa",
-      "pascoa": -2,
+      "nome": "Nossa Senhora da Conceição",
+      "data": "12-08",
       "fonte": {
-        "norma": "Portaria Presidência nº 250, de 30 de outubro de 2025, do TRE-AP (calendário de 2026)",
-        "url": "https://www.tre-ap.jus.br/legislacao/compilada/portaria-presidencia/2025/portaria-presidencia-no-250-de-30-de-outubro-de-2025",
+        "norma": "Lei Municipal nº 128, de 1980",
+        "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-norte/hu-unifap/acesso-a-informacao/boletim-de-servico/2024/boletim-de-servico-no-183-03-de-janeiro-de-2024",
         "verificacao": "documento_oficial",
         "consultado_em": "2026-12-08",
-        "observacao": "A portaria lista a Semana Santa (1 a 3 de abril) como feriado no Anexo I, sem citar lei municipal."
-      }
-    },
-    {
-      "nome": "Corpus Christi",
-      "pascoa": 60,
-      "fonte": {
-        "norma": "Portaria Presidência nº 250, de 30 de outubro de 2025, do TRE-AP (calendário de 2026)",
-        "url": "https://www.tre-ap.jus.br/legislacao/compilada/portaria-presidencia/2025/portaria-presidencia-no-250-de-30-de-outubro-de-2025",
-        "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-08",
-        "observacao": "A portaria lista o Corpus Christi (4 de junho) como feriado no Anexo I, sem citar lei municipal."
+        "observacao": "O texto da Lei nº 128/1980 não foi localizado online em domínio aceito. O número da lei é citado pelo calendário do HU-Unifap (2024, 2025 e 2026) e pela Prefeitura de Macapá, que decretou o feriado de 8/12/2025 como 'previsto na Lei nº 128/80'; a Polícia Federal (SR/PF/AP) também lista a data como feriado municipal em Macapá."
       }
     }
   ]
