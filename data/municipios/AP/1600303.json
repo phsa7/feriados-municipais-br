@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 1600303,
+  "municipio": "Macapá",
+  "uf": "AP",
+  "feriados": [
+    {
+      "nome": "Aniversário de Macapá",
+      "data": "02-04",
+      "fonte": {
+        "norma": "Portaria Presidência nº 250, de 30 de outubro de 2025, do TRE-AP (calendário de 2026)",
+        "url": "https://www.tre-ap.jus.br/legislacao/compilada/portaria-presidencia/2025/portaria-presidencia-no-250-de-30-de-outubro-de-2025",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "A portaria lista a data como feriado municipal, sem citar o número da lei municipal."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Portaria Presidência nº 250, de 30 de outubro de 2025, do TRE-AP (calendário de 2026)",
+        "url": "https://www.tre-ap.jus.br/legislacao/compilada/portaria-presidencia/2025/portaria-presidencia-no-250-de-30-de-outubro-de-2025",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "A portaria lista a Semana Santa (1 a 3 de abril) como feriado no Anexo I, sem citar lei municipal."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Portaria Presidência nº 250, de 30 de outubro de 2025, do TRE-AP (calendário de 2026)",
+        "url": "https://www.tre-ap.jus.br/legislacao/compilada/portaria-presidencia/2025/portaria-presidencia-no-250-de-30-de-outubro-de-2025",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "A portaria lista o Corpus Christi (4 de junho) como feriado no Anexo I, sem citar lei municipal."
+      }
+    }
+  ]
+}

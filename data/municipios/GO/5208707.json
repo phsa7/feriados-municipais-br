@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 5208707,
+  "municipio": "Goiânia",
+  "uf": "GO",
+  "feriados": [
+    {
+      "nome": "Sexta-feira da Paixão",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Leis municipais de 1951, 1956 e 1991, citadas pela Câmara Municipal de Goiânia (projeto de unificação dos feriados, 2019)",
+        "url": "https://www.goiania.go.leg.br/sala-de-imprensa/agencia-camara-goiania/Agencia-Camara-Goiania_noticias/unificacao-de-leis-que-instituiram-os-feriados-municipais-e-aprovada-na-ccj",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "Matéria da Câmara Municipal de Goiânia (10/10/2019) lista os quatro feriados municipais e as leis de 1951, 1956 e 1991, sem os números. Falta o texto das leis e a situação atual do projeto de unificação."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Leis municipais de 1951, 1956 e 1991, citadas pela Câmara Municipal de Goiânia (projeto de unificação dos feriados, 2019)",
+        "url": "https://www.goiania.go.leg.br/sala-de-imprensa/agencia-camara-goiania/Agencia-Camara-Goiania_noticias/unificacao-de-leis-que-instituiram-os-feriados-municipais-e-aprovada-na-ccj",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "Matéria da Câmara Municipal de Goiânia (10/10/2019) lista os quatro feriados municipais e as leis de 1951, 1956 e 1991, sem os números. Falta o texto das leis e a situação atual do projeto de unificação."
+      }
+    },
+    {
+      "nome": "Nossa Senhora Auxiliadora (padroeira)",
+      "data": "05-24",
+      "fonte": {
+        "norma": "Leis municipais de 1951, 1956 e 1991, citadas pela Câmara Municipal de Goiânia (projeto de unificação dos feriados, 2019)",
+        "url": "https://www.goiania.go.leg.br/sala-de-imprensa/agencia-camara-goiania/Agencia-Camara-Goiania_noticias/unificacao-de-leis-que-instituiram-os-feriados-municipais-e-aprovada-na-ccj",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "Matéria da Câmara Municipal de Goiânia (10/10/2019) lista os quatro feriados municipais e as leis de 1951, 1956 e 1991, sem os números. Falta o texto das leis e a situação atual do projeto de unificação. O calendário 2026 do TJGO também lista o 24 de maio como feriado municipal em Goiânia."
+      }
+    },
+    {
+      "nome": "Aniversário de Goiânia (lançamento da Pedra Fundamental)",
+      "data": "10-24",
+      "fonte": {
+        "norma": "Leis municipais de 1951, 1956 e 1991, citadas pela Câmara Municipal de Goiânia (projeto de unificação dos feriados, 2019)",
+        "url": "https://www.goiania.go.leg.br/sala-de-imprensa/agencia-camara-goiania/Agencia-Camara-Goiania_noticias/unificacao-de-leis-que-instituiram-os-feriados-municipais-e-aprovada-na-ccj",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "Matéria da Câmara Municipal de Goiânia (10/10/2019) lista os quatro feriados municipais e as leis de 1951, 1956 e 1991, sem os números. Falta o texto das leis e a situação atual do projeto de unificação. O calendário 2026 do TJGO lista o 24 de outubro como feriado."
+      }
+    }
+  ]
+}
