@@ -51,14 +51,21 @@ const diaDaSemana = (dataIso) => {
 
 const vale = (f, ano) => (f.desde === undefined || ano >= f.desde) && (f.ate === undefined || ano <= f.ate);
 
+// Brasília é o único município do DF e não tem feriados municipais próprios:
+// os feriados dela são os distritais, que ficam em data/estados/DF.json.
+const BRASILIA = { ibge: 5300108, municipio: 'Brasília', uf: 'DF', feriados: [] };
+
 /** Dados do município (nome, UF e feriados cadastrados) ou null se ainda não houver dados. */
 export function municipio(ibge) {
-  return base.municipios[Number(ibge)] ?? null;
+  const n = Number(ibge);
+  return base.municipios[n] ?? (n === BRASILIA.ibge && base.estados?.DF ? BRASILIA : null);
 }
 
 /** Lista de municípios com dados: [{ ibge, municipio, uf }]. */
 export function municipiosDisponiveis() {
-  return Object.values(base.municipios).map(({ ibge, municipio: nome, uf }) => ({ ibge, municipio: nome, uf }));
+  const lista = Object.values(base.municipios);
+  if (!base.municipios[BRASILIA.ibge] && municipio(BRASILIA.ibge)) lista.push(BRASILIA);
+  return lista.map(({ ibge, municipio: nome, uf }) => ({ ibge, municipio: nome, uf }));
 }
 
 /** Feriados nacionais de um ano. */

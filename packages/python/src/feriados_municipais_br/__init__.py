@@ -85,17 +85,25 @@ def _vale(desde: Optional[int], ate: Optional[int], ano: int) -> bool:
     return (desde is None or ano >= desde) and (ate is None or ano <= ate)
 
 
+# Brasília é o único município do DF e não tem feriados municipais próprios:
+# os feriados dela são os distritais, que ficam em data/estados/DF.json.
+_BRASILIA = {"ibge": 5300108, "municipio": "Brasília", "uf": "DF", "feriados": []}
+
+
 def municipio(ibge: Union[int, str]) -> Optional[Dict[str, Any]]:
     """Dados do município (nome, UF e feriados cadastrados) ou None se ainda não houver dados."""
-    return _BASE["municipios"].get(str(int(ibge)))
+    m = _BASE["municipios"].get(str(int(ibge)))
+    if m is None and int(ibge) == _BRASILIA["ibge"] and "DF" in _BASE.get("estados", {}):
+        return _BRASILIA
+    return m
 
 
 def municipios_disponiveis() -> List[Dict[str, Any]]:
     """Municípios com dados: [{"ibge", "municipio", "uf"}]."""
-    return [
-        {"ibge": m["ibge"], "municipio": m["municipio"], "uf": m["uf"]}
-        for m in _BASE["municipios"].values()
-    ]
+    lista = list(_BASE["municipios"].values())
+    if str(_BRASILIA["ibge"]) not in _BASE["municipios"] and municipio(_BRASILIA["ibge"]):
+        lista.append(_BRASILIA)
+    return [{"ibge": m["ibge"], "municipio": m["municipio"], "uf": m["uf"]} for m in lista]
 
 
 def feriados_nacionais(ano: int) -> List[Feriado]:

@@ -64,3 +64,16 @@ test('feriados estaduais entram no cálculo', () => {
   assert.ok(feriados(1302603, 2026).length > 0);
   assert.throws(() => feriadosEstaduais('AM', 2026), /Ainda não temos/);
 });
+
+test('Brasília usa os feriados distritais do DF', () => {
+  const BRASILIA = 5300108;
+  assert.equal(municipio(BRASILIA).uf, 'DF');
+  assert.ok(municipiosDisponiveis().some((m) => m.ibge === BRASILIA));
+  // Dia do Evangélico (Lei distrital 963/1995)
+  assert.equal(feriados(BRASILIA, 2026).find((x) => x.data === '2026-11-30').esfera, 'estadual');
+  assert.equal(ehDiaUtil('2026-11-30', BRASILIA), false);
+  // Corpus Christi (04/06/2026) e Paixão de Cristo (03/04/2026)
+  assert.equal(ehDiaUtil('2026-06-04', BRASILIA), false);
+  assert.equal(ehDiaUtil('2026-04-03', BRASILIA), false);
+  assert.equal(ehDiaUtil('2026-11-30', SAO_PAULO), true);
+});
