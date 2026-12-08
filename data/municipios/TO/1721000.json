@@ -25,6 +25,17 @@
         "consultado_em": "2026-12-08",
         "observacao": "A portaria cita a Lei Municipal nº 108/1991; o texto da lei ainda não foi conferido."
       }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 577, de 2 de abril de 1996, art. 1º, inciso I (citada no Decreto Municipal nº 2.881, de 26 de março de 2026)",
+        "url": "https://legislativo.palmas.to.gov.br/media/leis/decreto-2.881-2026-03-26-27-3-2026-14-22-4.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "O decreto municipal cita o feriado de sexta-feira santa no art. 1º, inciso I, da Lei 577/1996; o texto da lei ainda não foi conferido."
+      }
     }
   ]
 }

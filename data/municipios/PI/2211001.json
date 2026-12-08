@@ -25,6 +25,28 @@
         "consultado_em": "2026-12-08",
         "observacao": "A portaria cita a Lei Municipal nº 2.275/1994 como base dos feriados da capital; o texto da lei ainda não foi conferido."
       }
+    },
+    {
+      "nome": "Sexta-feira da Paixão",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 2.275/1994, art. 1º, § 1º, com a redação da Lei Municipal nº 2.847/1999 (conforme a compilação de leis de Teresina da Justiça Federal no Piauí)",
+        "url": "https://trf1.jus.br/sjpi/conteudo/files/leisbasicasTeresina.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "O parágrafo lista Sexta-Feira da Paixão, Corpus Christi, Dia de Finados e 8 de dezembro como feriados religiosos e 16 de agosto como não religioso. Lido em compilação da Justiça Federal; o texto original da lei ainda não foi conferido."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 2.275/1994, art. 1º, § 1º, com a redação da Lei Municipal nº 2.847/1999 (conforme a compilação de leis de Teresina da Justiça Federal no Piauí)",
+        "url": "https://trf1.jus.br/sjpi/conteudo/files/leisbasicasTeresina.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "O parágrafo lista Sexta-Feira da Paixão, Corpus Christi, Dia de Finados e 8 de dezembro como feriados religiosos e 16 de agosto como não religioso. Lido em compilação da Justiça Federal; o texto original da lei ainda não foi conferido."
+      }
     }
   ]
 }

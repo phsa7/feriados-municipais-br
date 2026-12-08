@@ -30,22 +30,11 @@
       "nome": "Sexta-feira Santa",
       "pascoa": -2,
       "fonte": {
-        "norma": "Portaria Presidência TRE-MS nº 240/2025 (calendário de 2026 da Justiça Eleitoral)",
+        "norma": "Portaria Presidência TRE-MS nº 240/2025 (calendário de 2026 da Justiça Eleitoral); Decreto Municipal nº 16.469/2025 (Paixão de Cristo, 3 de abril)",
         "url": "https://sintse.tse.jus.br/documentos/2025/Dez/17/diario-da-justica-eletronico-tres-destaques/portaria-no-240-2025-no-exercicio-de-2026-nao-havera-expediente-na-justica-eleitoral-de",
         "verificacao": "documento_oficial",
         "consultado_em": "2026-12-08",
-        "observacao": "A portaria lista a Semana Santa (1 a 3 de abril) sem citar lei municipal."
-      }
-    },
-    {
-      "nome": "Corpus Christi",
-      "pascoa": 60,
-      "fonte": {
-        "norma": "Portaria Presidência TRE-MS nº 240/2025 (calendário de 2026 da Justiça Eleitoral)",
-        "url": "https://sintse.tse.jus.br/documentos/2025/Dez/17/diario-da-justica-eletronico-tres-destaques/portaria-no-240-2025-no-exercicio-de-2026-nao-havera-expediente-na-justica-eleitoral-de",
-        "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-08",
-        "observacao": "A portaria lista o Corpus Christi (4 de junho) sem citar lei municipal."
+        "observacao": "A portaria lista a Semana Santa e o Decreto Municipal 16.469/2025 lista a Paixão de Cristo como feriado nacional. Corpus Christi foi retirado: o decreto o trata como ponto facultativo."
       }
     }
   ]
