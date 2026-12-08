@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2211001,
+  "municipio": "Teresina",
+  "uf": "PI",
+  "feriados": [
+    {
+      "nome": "Aniversário de Teresina",
+      "data": "08-16",
+      "fonte": {
+        "norma": "Portaria Presidência TRE-PI nº 479/2025 (dias sem expediente em 2026); Lei Municipal nº 2.275/1994",
+        "url": "https://www.tre-pi.jus.br/legislacao/portarias-normativas-tre-pi/portarias-2025/arquivos-2025/portaria-presidencia-tre-pi-no-479-2025",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "A portaria cita a Lei Municipal nº 2.275/1994 como base dos feriados da capital; o texto da lei ainda não foi conferido."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Conceição",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Portaria Presidência TRE-PI nº 479/2025 (dias sem expediente em 2026); Lei Municipal nº 2.275/1994",
+        "url": "https://www.tre-pi.jus.br/legislacao/portarias-normativas-tre-pi/portarias-2025/arquivos-2025/portaria-presidencia-tre-pi-no-479-2025",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "A portaria cita a Lei Municipal nº 2.275/1994 como base dos feriados da capital; o texto da lei ainda não foi conferido."
+      }
+    }
+  ]
+}

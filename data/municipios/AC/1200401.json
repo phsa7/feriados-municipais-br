@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 1200401,
+  "municipio": "Rio Branco",
+  "uf": "AC",
+  "feriados": [
+    {
+      "nome": "Aniversário de Rio Branco",
+      "data": "12-28",
+      "fonte": {
+        "norma": "Portaria PRESI TJAC nº 6569/2025 (calendário de 2026); Lei Municipal nº 330/1981",
+        "url": "https://webdev.tjac.jus.br/wp-content/uploads/2025/12/Portaria_PRESI_TJAC_6569_2025.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "A portaria cita a Lei Municipal nº 330/1981; o texto da lei ainda não foi conferido. A Sexta-feira da Paixão é feriado estadual no Acre (LC estadual 221/2010) e entra nos dados do estado."
+      }
+    }
+  ]
+}

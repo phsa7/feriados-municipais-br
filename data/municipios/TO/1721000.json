@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 1721000,
+  "municipio": "Palmas",
+  "uf": "TO",
+  "feriados": [
+    {
+      "nome": "São José, padroeiro de Palmas",
+      "data": "03-19",
+      "fonte": {
+        "norma": "Portaria da Seção Judiciária do Tocantins (calendário de feriados); Lei Municipal nº 577/1996",
+        "url": "https://trf1.jus.br/sjto/conteudo/impressos/1697-Portaria_SJTO_Diref_21993179.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "A portaria cita a Lei Municipal nº 577/1996; o texto da lei ainda não foi conferido."
+      }
+    },
+    {
+      "nome": "Aniversário de Palmas",
+      "data": "05-20",
+      "fonte": {
+        "norma": "Portaria da Seção Judiciária do Tocantins (calendário de feriados); Lei Municipal nº 108/1991",
+        "url": "https://trf1.jus.br/sjto/conteudo/impressos/1697-Portaria_SJTO_Diref_21993179.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "A portaria cita a Lei Municipal nº 108/1991; o texto da lei ainda não foi conferido."
+      }
+    }
+  ]
+}

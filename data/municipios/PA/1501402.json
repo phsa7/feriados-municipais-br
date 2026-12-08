@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 1501402,
+  "municipio": "Belém",
+  "uf": "PA",
+  "feriados": [
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Portaria SJPA/Diref nº 17 da Seção Judiciária do Pará (calendário de feriados); Lei Municipal nº 6.306, de 1º de março de 1967",
+        "url": "https://trf1.jus.br/sjpa/conteudo/SEI_22086919_Portaria_SJPA_Diref_17.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "A portaria cita a Lei Municipal nº 6.306/1967 para este feriado; o texto da lei ainda não foi conferido."
+      }
+    },
+    {
+      "nome": "Dia de Finados",
+      "data": "11-02",
+      "fonte": {
+        "norma": "Portaria SJPA/Diref nº 17 da Seção Judiciária do Pará (calendário de feriados); Lei Municipal nº 6.306, de 1º de março de 1967",
+        "url": "https://trf1.jus.br/sjpa/conteudo/SEI_22086919_Portaria_SJPA_Diref_17.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "A portaria cita a Lei Municipal nº 6.306/1967 para este feriado; o texto da lei ainda não foi conferido."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Conceição",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Portaria SJPA/Diref nº 17 da Seção Judiciária do Pará (calendário de feriados); Lei Municipal nº 6.306, de 1º de março de 1967",
+        "url": "https://trf1.jus.br/sjpa/conteudo/SEI_22086919_Portaria_SJPA_Diref_17.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "A portaria cita a Lei Municipal nº 6.306/1967 para este feriado; o texto da lei ainda não foi conferido."
+      }
+    }
+  ]
+}
