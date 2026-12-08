@@ -24,6 +24,17 @@
         "consultado_em": "2026-12-08",
         "observacao": "Notícia oficial da Agência Brasília cita a Lei distrital nº 963/1995. Texto da lei ainda não conferido."
       }
+    },
+    {
+      "nome": "Paixão de Cristo",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Calendário 2026 de feriados e pontos facultativos do GDF",
+        "url": "https://www.agenciabrasilia.df.gov.br/w/definido-o-calendario-2026-de-feriados-e-pontos-facultativos-no-gdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "O GDF lista a Paixão de Cristo (3 de abril) como feriado, sem citar a lei."
+      }
     }
   ]
 }

@@ -25,6 +25,17 @@
         "consultado_em": "2026-12-08",
         "observacao": "A portaria cita a Lei nº 8.805/1999 (padroeira); a data também é feriado estadual (Lei Estadual nº 10.601/2015). Texto da lei ainda não conferido."
       }
+    },
+    {
+      "nome": "Sexta-feira da Paixão",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Ato Conjunto nº 04/2025 TJPB/MPPB/DPE (calendário de 2026)",
+        "url": "https://www.tjpb.jus.br/sites/default/files/legislacao/ATO_CONJUNTO_No_04_16102025.pdf",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-08",
+        "observacao": "O ato lista 3 de abril (Paixão de Cristo) como feriado sem citar lei; não há lei municipal conhecida."
+      }
     }
   ]
 }
