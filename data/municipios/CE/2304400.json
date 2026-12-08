@@ -8,44 +8,44 @@
       "nome": "Dia de São José",
       "data": "03-19",
       "fonte": {
-        "norma": "Lei Municipal nº 8.796/2003",
-        "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/germano-ribeiro/dia-19-de-marco-e-feriado-ou-ponto-facultativo-entenda-a-regra-para-feriados-religiosos-1.3490281",
-        "verificacao": "secundaria",
-        "consultado_em": "2026-12-05",
-        "observacao": "Fonte secundária (imprensa). Falta link para o texto da lei ou documento oficial."
+        "norma": "Lei Municipal nº 8.796, de 9 de dezembro de 2003, art. 1º, a",
+        "url": "https://legislacao.pgm.fortaleza.ce.gov.br/images/6/6d/Lei8796-03.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-07",
+        "observacao": "Art. 1º - Ficam considerados feriados religiosos no Município de Fortaleza, para fins do que dispõe a Lei Federal nº 9.093, de 12 de setembro de 1995, as seguintes datas: a) feriados fixos: 19 de março, Dia de São José, e 15 de agosto, dedicado à Nossa Senhora da Assunção, padroeira de Fortaleza; b) feriados móveis: sexta-feira santa e Corpus Christi."
       }
     },
     {
       "nome": "Sexta-feira Santa",
       "pascoa": -2,
       "fonte": {
-        "norma": "Lei Municipal nº 8.796/2003",
-        "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/germano-ribeiro/dia-19-de-marco-e-feriado-ou-ponto-facultativo-entenda-a-regra-para-feriados-religiosos-1.3490281",
-        "verificacao": "secundaria",
-        "consultado_em": "2026-12-05",
-        "observacao": "Fonte secundária (imprensa). Falta link para o texto da lei ou documento oficial."
+        "norma": "Lei Municipal nº 8.796, de 9 de dezembro de 2003, art. 1º, b",
+        "url": "https://legislacao.pgm.fortaleza.ce.gov.br/images/6/6d/Lei8796-03.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-07",
+        "observacao": "Art. 1º - Ficam considerados feriados religiosos no Município de Fortaleza, para fins do que dispõe a Lei Federal nº 9.093, de 12 de setembro de 1995, as seguintes datas: a) feriados fixos: 19 de março, Dia de São José, e 15 de agosto, dedicado à Nossa Senhora da Assunção, padroeira de Fortaleza; b) feriados móveis: sexta-feira santa e Corpus Christi."
       }
     },
     {
       "nome": "Corpus Christi",
       "pascoa": 60,
       "fonte": {
-        "norma": "Lei Municipal nº 8.796/2003",
-        "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/germano-ribeiro/dia-19-de-marco-e-feriado-ou-ponto-facultativo-entenda-a-regra-para-feriados-religiosos-1.3490281",
-        "verificacao": "secundaria",
-        "consultado_em": "2026-12-05",
-        "observacao": "Fonte secundária (imprensa). Falta link para o texto da lei ou documento oficial."
+        "norma": "Lei Municipal nº 8.796, de 9 de dezembro de 2003, art. 1º, b",
+        "url": "https://legislacao.pgm.fortaleza.ce.gov.br/images/6/6d/Lei8796-03.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-07",
+        "observacao": "Art. 1º - Ficam considerados feriados religiosos no Município de Fortaleza, para fins do que dispõe a Lei Federal nº 9.093, de 12 de setembro de 1995, as seguintes datas: a) feriados fixos: 19 de março, Dia de São José, e 15 de agosto, dedicado à Nossa Senhora da Assunção, padroeira de Fortaleza; b) feriados móveis: sexta-feira santa e Corpus Christi."
       }
     },
     {
       "nome": "Nossa Senhora da Assunção",
       "data": "08-15",
       "fonte": {
-        "norma": "Lei Municipal nº 8.796/2003",
-        "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/germano-ribeiro/dia-19-de-marco-e-feriado-ou-ponto-facultativo-entenda-a-regra-para-feriados-religiosos-1.3490281",
-        "verificacao": "secundaria",
-        "consultado_em": "2026-12-05",
-        "observacao": "Fonte secundária (imprensa). Falta link para o texto da lei ou documento oficial."
+        "norma": "Lei Municipal nº 8.796, de 9 de dezembro de 2003, art. 1º, a",
+        "url": "https://legislacao.pgm.fortaleza.ce.gov.br/images/6/6d/Lei8796-03.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-07",
+        "observacao": "Art. 1º - Ficam considerados feriados religiosos no Município de Fortaleza, para fins do que dispõe a Lei Federal nº 9.093, de 12 de setembro de 1995, as seguintes datas: a) feriados fixos: 19 de março, Dia de São José, e 15 de agosto, dedicado à Nossa Senhora da Assunção, padroeira de Fortaleza; b) feriados móveis: sexta-feira santa e Corpus Christi."
       }
     }
   ]
