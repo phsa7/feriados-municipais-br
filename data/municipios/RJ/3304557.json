@@ -5,6 +5,17 @@
   "uf": "RJ",
   "feriados": [
     {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Estadual nº 10.633, de 18 de dezembro de 2024, art. 83 (Judiciário)",
+        "url": "https://portaltj.tjrj.jus.br/documents/d/portal-conhecimento/suspensao-prazos-comarca-capital-e-2a-inst_2026_seesc",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-08",
+        "observacao": "O TJRJ suspende os prazos na Semana Santa pela lei estadual do Judiciário. Não achamos lei municipal que declare a Sexta-feira Santa feriado no Rio, mas o dia é observado na cidade. Falta a fonte municipal."
+      }
+    },
+    {
       "nome": "Dia de São Sebastião",
       "data": "01-20",
       "fonte": {

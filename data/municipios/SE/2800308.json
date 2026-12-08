@@ -16,6 +16,17 @@
       }
     },
     {
+      "nome": "Paixão de Cristo",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Calendário de 2026 do Tribunal de Justiça de Sergipe (feriado de Aracaju)",
+        "url": "https://www.tjse.jus.br/portal/arquivos/documentos/publicacoes/calendarios/calendario-tjse-2026.pdf?v=13032025",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "O calendário do TJSE lista 3 de abril como feriado em Aracaju, sem citar lei. Falta a lei municipal."
+      }
+    },
+    {
       "nome": "Corpus Christi",
       "pascoa": 60,
       "fonte": {
@@ -41,11 +52,11 @@
       "nome": "Nossa Senhora da Conceição (padroeira)",
       "data": "12-08",
       "fonte": {
-        "norma": "Lei Municipal nº 1.358/1988 (torna fixos os feriados de 17 de março e 8 de dezembro)",
+        "norma": "Calendário de 2026 do Tribunal de Justiça de Sergipe (feriado de Aracaju, padroeira)",
         "url": "https://www.tjse.jus.br/portal/arquivos/documentos/publicacoes/calendarios/calendario-tjse-2026.pdf?v=13032025",
         "verificacao": "documento_oficial",
         "consultado_em": "2026-12-07",
-        "observacao": "Calendário 2026 do TJSE lista o 8 de dezembro como feriado de Aracaju (padroeira)."
+        "observacao": "O calendário do TJSE não cita lei. A Lei Municipal nº 1.358/1988 aparece em base de legislação como a que torna fixos os feriados de 17 de março e 8 de dezembro; falta conferir o texto."
       }
     }
   ]
