@@ -19,3 +19,7 @@ jobs:
           issue_message: |
             Obrigado por abrir sua primeira issue aqui! 🎉
             Se for uma cidade nova, o caminho mais rápido é você mesmo abrir o PR seguindo o [guia de contribuição](https://github.com/phsa7/feriados-municipais-br/blob/main/CONTRIBUTING.md). Dá para fazer tudo pelo navegador.
+          # A v3 exige pr_message mesmo sem gatilho de PR; sem ele a execução falha.
+          # Não é usado enquanto o workflow só roda em issues.
+          pr_message: |
+            Obrigado pelo seu primeiro PR! 🎉
