@@ -8,44 +8,44 @@
       "nome": "Sexta-feira da Paixão",
       "pascoa": -2,
       "fonte": {
-        "norma": "Leis municipais de 1951, 1956 e 1991, citadas pela Câmara Municipal de Goiânia (projeto de unificação dos feriados, 2019)",
+        "norma": "Lei Municipal nº 100, de 11 de dezembro de 1951, art. 3º",
         "url": "https://www.goiania.go.leg.br/sala-de-imprensa/agencia-camara-goiania/Agencia-Camara-Goiania_noticias/unificacao-de-leis-que-instituiram-os-feriados-municipais-e-aprovada-na-ccj",
         "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-08",
-        "observacao": "Matéria da Câmara Municipal de Goiânia (10/10/2019) lista os quatro feriados municipais e as leis de 1951, 1956 e 1991, sem os números. Falta o texto das leis e a situação atual do projeto de unificação."
+        "consultado_em": "2026-12-07",
+        "observacao": "O art. 3º da Lei 100/1951 lista 'sexta-feira da paixão' e 'corpus christi' como dias santos de guarda; a lei dispõe sobre horário de funcionamento do comércio. A Sexta-feira Santa também é feriado nacional (Lei nº 662/1949). O texto integral da lei só existe em livro digitalizado no SILEG (PDF de imagem, sem texto pesquisável)."
       }
     },
     {
       "nome": "Corpus Christi",
       "pascoa": 60,
       "fonte": {
-        "norma": "Leis municipais de 1951, 1956 e 1991, citadas pela Câmara Municipal de Goiânia (projeto de unificação dos feriados, 2019)",
-        "url": "https://www.goiania.go.leg.br/sala-de-imprensa/agencia-camara-goiania/Agencia-Camara-Goiania_noticias/unificacao-de-leis-que-instituiram-os-feriados-municipais-e-aprovada-na-ccj",
+        "norma": "Lei Municipal nº 100, de 11 de dezembro de 1951, art. 3º",
+        "url": "https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/2017/dc_20170612_000001936.html",
         "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-08",
-        "observacao": "Matéria da Câmara Municipal de Goiânia (10/10/2019) lista os quatro feriados municipais e as leis de 1951, 1956 e 1991, sem os números. Falta o texto das leis e a situação atual do projeto de unificação."
+        "consultado_em": "2026-12-07",
+        "observacao": "O Decreto nº 1.936/2017 da Prefeitura afirma que Corpus Christi 'é feriado no Município de Goiânia, nos termos da Lei Municipal nº 100, de 11 de dezembro de 1951'. O calendário 2026 do TRE-GO também cita o art. 3º da Lei 100/1951 para Corpus Christi. O texto integral da lei só existe em livro digitalizado no SILEG (PDF de imagem, sem texto pesquisável)."
       }
     },
     {
       "nome": "Nossa Senhora Auxiliadora (padroeira)",
       "data": "05-24",
       "fonte": {
-        "norma": "Leis municipais de 1951, 1956 e 1991, citadas pela Câmara Municipal de Goiânia (projeto de unificação dos feriados, 2019)",
-        "url": "https://www.goiania.go.leg.br/sala-de-imprensa/agencia-camara-goiania/Agencia-Camara-Goiania_noticias/unificacao-de-leis-que-instituiram-os-feriados-municipais-e-aprovada-na-ccj",
+        "norma": "Lei Municipal nº 701, de 30 de agosto de 1956, art. 1º",
+        "url": "https://www.goiania.go.gov.br/shtml/guarda/eventos.shtml",
         "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-08",
-        "observacao": "Matéria da Câmara Municipal de Goiânia (10/10/2019) lista os quatro feriados municipais e as leis de 1951, 1956 e 1991, sem os números. Falta o texto das leis e a situação atual do projeto de unificação. O calendário 2026 do TJGO também lista o 24 de maio como feriado municipal em Goiânia."
+        "consultado_em": "2026-12-07",
+        "observacao": "O art. 1º declara feriados municipais 24/05 (Nossa Senhora Auxiliadora) e 30/10 (Dia dos Comerciários); o 30/10 não consta dos calendários atuais (TJGO 2026, TRE-GO 2026) nem da matéria da Câmara de 2019, e não foi incluído — falta confirmar se foi revogado. Alguns documentos oficiais citam a lei como 'de 03 de setembro de 1956' (data de publicação no DOM); a data da lei é 30/08/1956. O texto integral só existe em livro digitalizado no SILEG."
       }
     },
     {
       "nome": "Aniversário de Goiânia (lançamento da Pedra Fundamental)",
       "data": "10-24",
       "fonte": {
-        "norma": "Leis municipais de 1951, 1956 e 1991, citadas pela Câmara Municipal de Goiânia (projeto de unificação dos feriados, 2019)",
-        "url": "https://www.goiania.go.leg.br/sala-de-imprensa/agencia-camara-goiania/Agencia-Camara-Goiania_noticias/unificacao-de-leis-que-instituiram-os-feriados-municipais-e-aprovada-na-ccj",
-        "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-08",
-        "observacao": "Matéria da Câmara Municipal de Goiânia (10/10/2019) lista os quatro feriados municipais e as leis de 1951, 1956 e 1991, sem os números. Falta o texto das leis e a situação atual do projeto de unificação. O calendário 2026 do TJGO lista o 24 de outubro como feriado."
+        "norma": "Lei Municipal nº 6.968, de 19 de junho de 1991, art. 1º",
+        "url": "https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/1991/lo_19910619_000006968.html",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-07",
+        "observacao": "Texto integral lido no SILEG (Prefeitura de Goiânia); art. 1º declara feriado municipal o dia 24 de outubro. DOM 962 de 10/07/1991. O portal Rota Jurídica cita por engano 'Lei 6.989/1991'; o número correto é 6.968, confirmado pelo SILEG, pela DPU e pelo TRT18."
       }
     }
   ]
