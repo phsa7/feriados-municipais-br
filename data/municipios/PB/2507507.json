@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2507507,
+  "municipio": "João Pessoa",
+  "uf": "PB",
+  "feriados": [
+    {
+      "nome": "Dia de São João",
+      "data": "06-24",
+      "fonte": {
+        "norma": "Portaria nº 12/2025 do TRE-PB (calendário de feriados civis de 2025 da Justiça Eleitoral); Lei Municipal nº 8.805/1999",
+        "url": "https://sintse.tse.jus.br/documentos/2025/Jan/27/diario-da-justica-eletronico-tres-destaques/portaria-no-12-2025-altera-o-calendario-de-feriados-civis-do-exercicio-de-2025-na-justica-eleitoral",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "A portaria cita a Lei nº 8.805/1999 para este feriado; o texto da lei ainda não foi conferido."
+      }
+    },
+    {
+      "nome": "Dia de Nossa Senhora das Neves",
+      "data": "08-05",
+      "fonte": {
+        "norma": "Portaria nº 12/2025 do TRE-PB (calendário de feriados civis de 2025 da Justiça Eleitoral); Lei Municipal nº 8.805/1999",
+        "url": "https://sintse.tse.jus.br/documentos/2025/Jan/27/diario-da-justica-eletronico-tres-destaques/portaria-no-12-2025-altera-o-calendario-de-feriados-civis-do-exercicio-de-2025-na-justica-eleitoral",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "A portaria cita a Lei nº 8.805/1999 (padroeira); a data também é feriado estadual (Lei Estadual nº 10.601/2015). Texto da lei ainda não conferido."
+      }
+    }
+  ]
+}

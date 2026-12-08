@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 5002704,
+  "municipio": "Campo Grande",
+  "uf": "MS",
+  "feriados": [
+    {
+      "nome": "Dia de Santo Antônio",
+      "data": "06-13",
+      "fonte": {
+        "norma": "Notícia do Correio do Estado sobre os feriados de Campo Grande em 2025",
+        "url": "https://correiodoestado.com.br/cidades/campo-grande-tera-xx-feriados-em-2025/440860/",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-08",
+        "observacao": "Fonte jornalística, sem citar a lei municipal; a data cai em sábado em 2026 e por isso a portaria do TRE-MS não a menciona. Falta a lei."
+      }
+    },
+    {
+      "nome": "Aniversário de Campo Grande",
+      "data": "08-26",
+      "fonte": {
+        "norma": "Portaria Presidência TRE-MS nº 240/2025 (calendário de 2026 da Justiça Eleitoral)",
+        "url": "https://sintse.tse.jus.br/documentos/2025/Dez/17/diario-da-justica-eletronico-tres-destaques/portaria-no-240-2025-no-exercicio-de-2026-nao-havera-expediente-na-justica-eleitoral-de",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "A portaria cita o feriado municipal sem indicar a lei municipal."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Portaria Presidência TRE-MS nº 240/2025 (calendário de 2026 da Justiça Eleitoral)",
+        "url": "https://sintse.tse.jus.br/documentos/2025/Dez/17/diario-da-justica-eletronico-tres-destaques/portaria-no-240-2025-no-exercicio-de-2026-nao-havera-expediente-na-justica-eleitoral-de",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "A portaria lista a Semana Santa (1 a 3 de abril) sem citar lei municipal."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Portaria Presidência TRE-MS nº 240/2025 (calendário de 2026 da Justiça Eleitoral)",
+        "url": "https://sintse.tse.jus.br/documentos/2025/Dez/17/diario-da-justica-eletronico-tres-destaques/portaria-no-240-2025-no-exercicio-de-2026-nao-havera-expediente-na-justica-eleitoral-de",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-08",
+        "observacao": "A portaria lista o Corpus Christi (4 de junho) sem citar lei municipal."
+      }
+    }
+  ]
+}
