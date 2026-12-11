@@ -8,22 +8,22 @@
       "nome": "Dia de São Sebastião",
       "data": "01-20",
       "fonte": {
-        "norma": "Calendário de feriados do Tribunal de Justiça de Roraima, 2026 (Portaria TJRR/PR nº 1558, de 19 de dezembro de 2025)",
-        "url": "https://www.tjrr.jus.br/index.php/feriados-locais-2026",
-        "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-08",
-        "observacao": "O calendário do TJRR lista a data como feriado da capital, sem citar a lei municipal."
+        "norma": "Lei Municipal nº 104, de 6 de setembro de 1984, art. 1º",
+        "url": "https://sapl.boavista.rr.leg.br/media/sapl/public/materialegislativa/1984/13374/lei_no_104_de_03_de_setembro_de_1984.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-07",
+        "observacao": "A lei declara feriado o dia 20 de janeiro, sem nomear o santo; o nome vem da tradição local e dos calendários oficiais (TJRR e TRE-RR)."
       }
     },
     {
       "nome": "Sexta-feira Santa",
       "pascoa": -2,
       "fonte": {
-        "norma": "Calendário de feriados do Tribunal de Justiça de Roraima, 2026 (Portaria TJRR/PR nº 1558, de 19 de dezembro de 2025)",
-        "url": "https://www.tjrr.jus.br/index.php/feriados-locais-2026",
-        "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-08",
-        "observacao": "O calendário do TJRR lista a Semana Santa (1 a 3 de abril) sem citar lei municipal."
+        "norma": "Lei Municipal nº 104, de 6 de setembro de 1984, art. 1º",
+        "url": "https://sapl.boavista.rr.leg.br/media/sapl/public/materialegislativa/1984/13374/lei_no_104_de_03_de_setembro_de_1984.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-10",
+        "observacao": "A lei declara feriado a Sexta-feira da Paixão (móvel)."
       }
     },
     {
@@ -33,19 +33,19 @@
         "norma": "Calendário de feriados do Tribunal de Justiça de Roraima, 2026 (Portaria TJRR/PR nº 1558, de 19 de dezembro de 2025)",
         "url": "https://www.tjrr.jus.br/index.php/feriados-locais-2026",
         "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-08",
-        "observacao": "O calendário do TJRR lista o Corpus Christi (4 de junho) sem citar lei municipal."
+        "consultado_em": "2026-12-10",
+        "observacao": "A Lei Municipal nº 104/1984, art. 1º, não inclui o Corpus Christi entre os feriados. Fontes divergem: o calendário 2026 do TJRR lista o 4/6 como feriado; o TRE-RR (Portaria nº 331/2024) o trata como ponto facultativo. Dúvida registrada na issue #95."
       }
     },
     {
       "nome": "Dia de São Pedro",
       "data": "06-29",
       "fonte": {
-        "norma": "Calendário de feriados do Tribunal de Justiça de Roraima, 2026 (Portaria TJRR/PR nº 1558, de 19 de dezembro de 2025)",
-        "url": "https://www.tjrr.jus.br/index.php/feriados-locais-2026",
-        "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-08",
-        "observacao": "O calendário do TJRR lista a data como feriado da capital, sem citar a lei municipal."
+        "norma": "Lei Municipal nº 104, de 6 de setembro de 1984, art. 1º",
+        "url": "https://sapl.boavista.rr.leg.br/media/sapl/public/materialegislativa/1984/13374/lei_no_104_de_03_de_setembro_de_1984.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-07",
+        "observacao": "A lei declara feriado o dia 29 de junho, sem nomear o santo; o nome vem da tradição local e dos calendários oficiais (TJRR e TRE-RR)."
       }
     },
     {
@@ -55,8 +55,19 @@
         "norma": "Calendário de feriados do Tribunal de Justiça de Roraima, 2026 (Portaria TJRR/PR nº 1558, de 19 de dezembro de 2025)",
         "url": "https://www.tjrr.jus.br/index.php/feriados-locais-2026",
         "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-08",
-        "observacao": "O calendário do TJRR lista a data como feriado da capital, sem citar a lei municipal."
+        "consultado_em": "2026-12-07",
+        "observacao": "O texto da lei não foi localizado online. O MPF (Portaria PR-RR nº 031/2008) e o TRT11 citam a Lei Municipal nº 227, de 6 de julho de 1990; o TRE-RR (Portarias nº 279/2024 e nº 327/2024) cita o art. 1º da Lei Municipal nº 1.705/2016. Confirmar qual está em vigor."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Conceição",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Lei Municipal nº 104, de 6 de setembro de 1984, art. 1º",
+        "url": "https://sapl.boavista.rr.leg.br/media/sapl/public/materialegislativa/1984/13374/lei_no_104_de_03_de_setembro_de_1984.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-07",
+        "observacao": "A lei declara feriado o dia 8 de dezembro, sem nomear a santa; os calendários oficiais chamam a data de Nossa Senhora da Conceição (Decreto municipal nº 123/2025; TJRR). Não confundir com Nossa Senhora do Carmo, padroeira cuja festa é 16 de julho."
       }
     }
   ]
