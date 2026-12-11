@@ -59,10 +59,8 @@ jobs:
           registry-url: https://registry.npmjs.org
       - run: npm install -g npm@latest
       - run: npm publish --provenance --access public
+        # Sem token: o npm autentica por OIDC (trusted publishing), ligado na página do pacote.
         working-directory: packages/js
-        env:
-          # Só usado na primeira publicação (ver PUBLICACAO.md). Depois, o npm usa OIDC.
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
   pypi:
     needs: preparar

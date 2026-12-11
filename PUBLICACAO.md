@@ -21,16 +21,14 @@ Tudo roda no GitHub Actions. Nenhum token fica no repositório depois da configu
 
 ### npm
 
-O npm só deixa configurar trusted publishing em pacote que já existe, então a primeira publicação usa um token temporário:
+O pacote `feriados-municipais-br` já existe no npm (a primeira publicação, v0.1.0, usou um token temporário). Agora o workflow publica só por trusted publishing (OIDC), sem token:
 
-1. Crie uma conta em npmjs.com e ative o 2FA.
-2. Crie um *Granular Access Token* com permissão de leitura e escrita para publicar pacotes, validade curta (7 dias).
-3. No GitHub, em *Settings > Secrets and variables > Actions*, crie o secret `NPM_TOKEN` com esse token.
-4. Faça o primeiro release (`v0.1.0`). O pacote é criado no npm.
-5. Em npmjs.com, no pacote `feriados-municipais-br` > *Settings > Trusted publishing*, adicione GitHub Actions com owner `phsa7`, repositório `feriados-municipais-br`, workflow `publicar.yml` e environment `npm`.
-6. Apague o secret `NPM_TOKEN` e revogue o token. A partir daí, a publicação usa só OIDC.
-
-Observação: uma configuração de trusted publishing nova que não for usada em 48 horas expira. Se isso acontecer, é só recriá-la e fazer o release logo depois.
+1. Em npmjs.com, no pacote `feriados-municipais-br` > *Settings > Trusted Publisher*, escolha **GitHub Actions** e preencha:
+   - Organization or user: `phsa7` · Repository: `feriados-municipais-br`
+   - Workflow filename: `publicar.yml` · Environment name: `npm`
+2. Faça um release em até 2 dias. Uma configuração nova que não publica nada em 2 dias expira e precisa ser apagada e recriada.
+3. Depois que o release publicar, em *Settings > Publishing access*, marque **Require two-factor authentication and disallow tokens**. O trusted publishing continua funcionando.
+4. No GitHub, apague o secret `NPM_TOKEN` (*Settings > Secrets and variables > Actions*) e, no npm, revogue o token da primeira publicação, se ainda não venceu.
 
 ### GitHub Pages (API estática)
 
