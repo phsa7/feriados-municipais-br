@@ -16,6 +16,28 @@
       }
     },
     {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Portaria Presidência nº 250, de 30 de outubro de 2025, do TRE-AP (calendário de 2026)",
+        "url": "https://www.tre-ap.jus.br/legislacao/compilada/portaria-presidencia/2025/portaria-presidencia-no-250-de-30-de-outubro-de-2025",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-10",
+        "observacao": "A portaria lista a Semana Santa (1 a 3 de abril) como feriado no Anexo I, sem citar lei municipal, e a classifica como 'feriado nacional'. A lei municipal não foi localizada; o boletim do HU-Unifap (órgão federal) chama a data de feriado nacional, o que não prova a lei municipal. Dúvida registrada na issue #96."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Portaria Presidência nº 250, de 30 de outubro de 2025, do TRE-AP (calendário de 2026)",
+        "url": "https://www.tre-ap.jus.br/legislacao/compilada/portaria-presidencia/2025/portaria-presidencia-no-250-de-30-de-outubro-de-2025",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-10",
+        "observacao": "A portaria lista o Corpus Christi (4 de junho) como feriado no Anexo I, sem citar lei municipal, e o classifica como 'feriado nacional'. A lei municipal não foi localizada; o boletim do HU-Unifap (órgão federal) trata a data como ponto facultativo, o que não prova a lei municipal. Dúvida registrada na issue #96."
+      }
+    },
+    {
       "nome": "Nossa Senhora da Conceição",
       "data": "12-08",
       "fonte": {
