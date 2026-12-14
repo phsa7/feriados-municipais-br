@@ -213,10 +213,10 @@ function modoPontos(valor) {
  * de dia inteiro não contam, e os de meio período, como a Quarta-feira de Cinzas, contam; padrão false).
  */
 function contaComoUtil(d, ibge, opcoes) {
+  const modo = modoPontos(opcoes?.pontosFacultativos);
   const s = diaDaSemana(d);
   if (s === 0 || (s === 6 && !opcoes?.sabadoUtil)) return false;
   if (ehFeriado(d, ibge)) return false;
-  const modo = modoPontos(opcoes?.pontosFacultativos);
   return !(modo && datasPontoFacultativo(Number(d.slice(0, 4)), modo).has(d));
 }
 

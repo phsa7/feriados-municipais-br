@@ -308,12 +308,12 @@ def _conta_como_util(
     "integral" = só os de dia inteiro não contam (os de meio período, como a Quarta-feira de
     Cinzas, contam); False (padrão) = todos contam.
     """
+    modo = _modo_pontos(pontos_facultativos)
     dia = d.weekday()
     if dia == 6 or (dia == 5 and not sabado_util):
         return False
     if eh_feriado(d, ibge):
         return False
-    modo = _modo_pontos(pontos_facultativos)
     return not (modo and d in _datas_ponto_facultativo(d.year, modo))
 
 

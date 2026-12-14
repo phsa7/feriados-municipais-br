@@ -60,5 +60,7 @@ def test_opcao_nas_funcoes_de_dia_util():
 def test_opcao_invalida_ou_ano_sem_dados():
     with pytest.raises(ValueError):
         eh_dia_util("2026-02-16", SAO_PAULO, pontos_facultativos="sim")
+    with pytest.raises(ValueError):
+        eh_dia_util("2026-02-14", SAO_PAULO, pontos_facultativos="sim")
     with pytest.raises(PontosFacultativosSemDados):
         eh_dia_util("1999-02-16", SAO_PAULO, pontos_facultativos=True)

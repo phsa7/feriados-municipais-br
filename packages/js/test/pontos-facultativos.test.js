@@ -52,5 +52,7 @@ test('opção pontosFacultativos nas funções de dia útil', () => {
 
 test('opção inválida ou ano sem dados', () => {
   assert.throws(() => ehDiaUtil('2026-02-16', SAO_PAULO, { pontosFacultativos: 'sim' }), TypeError);
+  // Opção inválida dá erro mesmo em fim de semana.
+  assert.throws(() => ehDiaUtil('2026-02-14', SAO_PAULO, { pontosFacultativos: 'sim' }), TypeError);
   assert.throws(() => ehDiaUtil('1999-02-16', SAO_PAULO, { pontosFacultativos: true }), RangeError);
 });
