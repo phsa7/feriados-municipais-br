@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "RR",
+  "estado": "Roraima",
+  "feriados": [
+    {
+      "nome": "Data Magna do Estado de Roraima",
+      "data": "10-05",
+      "fonte": {
+        "norma": "Constituição do Estado de Roraima, art. 9º; Lei Federal nº 9.093/1995, art. 1º, II",
+        "url": "https://sintse.tse.jus.br/documentos/2025/Jan/7/diario-da-justica-eletronico-tres-destaques/portaria-no-331-2024-dispoe-sobre-os-feriados-e-os-pontos-facultativos-do-exercicio-2025-no-ambito",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria TRE-RR nº 331/2024 (feriados de 2025) lista 5 de outubro como Data Magna do Estado com essa base."
+      }
+    }
+  ]
+}

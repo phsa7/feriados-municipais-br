@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "AP",
+  "estado": "Amapá",
+  "feriados": [
+    {
+      "nome": "Dia de São José, padroeiro do Amapá",
+      "data": "03-19",
+      "fonte": {
+        "norma": "Portaria SJAP-DIREF nº 2/2025",
+        "url": "https://trf1.jus.br/sjap/conteudo/SEI_22055239_Portaria_SJAP_Diref_2.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria SJAP-DIREF nº 2/2025 (Justiça Federal no Amapá) lista esta data como feriado estadual, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Dia de Cabralzinho",
+      "data": "05-15",
+      "fonte": {
+        "norma": "Portaria SJAP-DIREF nº 2/2025",
+        "url": "https://trf1.jus.br/sjap/conteudo/SEI_22055239_Portaria_SJAP_Diref_2.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria SJAP-DIREF nº 2/2025 (Justiça Federal no Amapá) lista esta data como feriado estadual, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Criação do Território Federal do Amapá",
+      "data": "09-13",
+      "fonte": {
+        "norma": "Portaria SJAP-DIREF nº 2/2025",
+        "url": "https://trf1.jus.br/sjap/conteudo/SEI_22055239_Portaria_SJAP_Diref_2.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria SJAP-DIREF nº 2/2025 (Justiça Federal no Amapá) lista esta data como feriado estadual, sem citar a lei."
+      }
+    }
+  ]
+}

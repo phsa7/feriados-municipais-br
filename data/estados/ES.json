@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "feriados": [
+    {
+      "nome": "Nossa Senhora da Penha",
+      "pascoa": 8,
+      "fonte": {
+        "norma": "Decreto Estadual nº 133-S, de 27 de janeiro de 2025",
+        "url": "https://www.normasbrasil.com.br/norma/decreto-133-2025-es_472660.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O decreto de feriados de 2025 do Governo do ES declara 28 de abril (segunda-feira, 8 dias após a Páscoa) feriado estadual de Nossa Senhora da Penha. A lei que criou o feriado ainda não foi localizada."
+      }
+    }
+  ]
+}
