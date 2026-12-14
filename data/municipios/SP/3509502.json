@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3509502,
+  "municipio": "Campinas",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 3.902, de 1970",
+        "url": "https://trt15.jus.br/sites/portal/files/fields/normas-institucionais/anexos/2025/anexo_portaria-gp-cr-no-0162025_id50386.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "Calendário 2026 da sede do TRT-15, em Campinas (anexo da Portaria GP-CR nº 016/2025), cita a Lei Municipal nº 3.902/1970 para esta data. Texto da lei ainda não conferido."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 3.902, de 1970",
+        "url": "https://trt15.jus.br/sites/portal/files/fields/normas-institucionais/anexos/2025/anexo_portaria-gp-cr-no-0162025_id50386.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "Calendário 2026 da sede do TRT-15, em Campinas (anexo da Portaria GP-CR nº 016/2025), cita a Lei Municipal nº 3.902/1970 para esta data. Texto da lei ainda não conferido."
+      }
+    },
+    {
+      "nome": "Dia do Evangélico",
+      "data": "08-12",
+      "desde": 2026,
+      "fonte": {
+        "norma": "Lei Municipal nº 16.785, de 2025",
+        "url": "https://trt15.jus.br/sites/portal/files/fields/normas-institucionais/anexos/2025/anexo_portaria-gp-cr-no-0162025_id50386.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O calendário 2026 do TRT-15 marca 12 de agosto como feriado municipal em Campinas, citando a Lei nº 16.785/2025. Texto da lei ainda não conferido."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Conceição, padroeira de Campinas",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Lei Municipal nº 3.902, de 1970",
+        "url": "https://trt15.jus.br/sites/portal/files/fields/normas-institucionais/anexos/2025/anexo_portaria-gp-cr-no-0162025_id50386.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "Calendário 2026 da sede do TRT-15, em Campinas (anexo da Portaria GP-CR nº 016/2025), cita a Lei Municipal nº 3.902/1970 para esta data. Texto da lei ainda não conferido."
+      }
+    }
+  ]
+}
