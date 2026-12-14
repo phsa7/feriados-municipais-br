@@ -1,4 +1,4 @@
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 
 import pytest
 
@@ -138,6 +138,19 @@ def test_enesimo_dia_util():
         enesimo_dia_util(2026, 5, 0, SAO_PAULO)
     with pytest.raises(ValueError):
         enesimo_dia_util(2026, 13, 1, SAO_PAULO)
+    with pytest.raises(ValueError):
+        enesimo_dia_util(2026, 5, True, SAO_PAULO)
+    with pytest.raises(ValueError):
+        enesimo_dia_util(2026, 5, 1.5, SAO_PAULO)
+
+
+def test_datetime_e_n_fracionario():
+    # datetime vira date: 04/06/2026 às 10h continua sendo Corpus Christi
+    assert not eh_dia_util(datetime(2026, 6, 4, 10), SAO_PAULO)
+    assert proximo_dia_util(datetime(2026, 6, 4), SAO_PAULO) == date(2026, 6, 5)
+    assert type(proximo_dia_util(datetime(2026, 6, 3), SAO_PAULO)) is date
+    with pytest.raises(TypeError):
+        somar_dias_uteis("2026-06-01", 2.5, SAO_PAULO)
 
 
 def test_sabado_util():

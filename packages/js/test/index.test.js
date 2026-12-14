@@ -68,6 +68,8 @@ test('enesimoDiaUtil', () => {
   assert.throws(() => enesimoDiaUtil(2026, 5, 30, SAO_PAULO), /tem só 20 dias úteis/);
   assert.throws(() => enesimoDiaUtil(2026, 5, 0, SAO_PAULO), RangeError);
   assert.throws(() => enesimoDiaUtil(2026, 13, 1, SAO_PAULO), RangeError);
+  assert.throws(() => enesimoDiaUtil(2026, '5', 1, SAO_PAULO), /Mês inválido: "5"/);
+  assert.throws(() => enesimoDiaUtil(26, 5, 1, SAO_PAULO), /Ano inválido/);
 });
 
 test('opção sabadoUtil (quinto dia útil do salário)', () => {
@@ -78,6 +80,8 @@ test('opção sabadoUtil (quinto dia útil do salário)', () => {
   assert.equal(diasUteis('2026-01-01', '2026-01-31', SAO_PAULO, { sabadoUtil: true }), 26);
   assert.equal(somarDiasUteis('2026-06-05', 1, SAO_PAULO, { sabadoUtil: true }), '2026-06-06');
   assert.equal(proximoDiaUtil('2026-06-06', SAO_PAULO, { sabadoUtil: true }), '2026-06-06');
+  assert.equal(ehDiaUtil('2026-06-06', SAO_PAULO, null), false);
+  assert.throws(() => somarDiasUteis('2026-06-01', 2.5, SAO_PAULO), TypeError);
 });
 
 test('município sem dados', () => {
