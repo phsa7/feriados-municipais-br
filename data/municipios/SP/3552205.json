@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3552205,
+  "municipio": "Sorocaba",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 30.713, de 27 de novembro de 2025, conforme a Portaria SAAE nº 790/2025",
+        "url": "https://noticias.sorocaba.sp.gov.br/wp-content/uploads/2025/12/noticias.sorocaba.sp.gov.br-3859-17-de-dezembro-de-2025.pdf",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria nº 790/2025 do SAAE de Sorocaba (Jornal do Município nº 3.859), feita com base no Decreto Municipal nº 30.713/2025, lista 03/04/2026 (Paixão de Cristo) como feriado, rotulado como nacional. A Sexta-feira Santa não é feriado nacional por lei federal; incluída porque o município a observa, mas a lei municipal ainda não foi achada."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 30.713, de 27 de novembro de 2025, conforme a Portaria SAAE nº 790/2025",
+        "url": "https://noticias.sorocaba.sp.gov.br/wp-content/uploads/2025/12/noticias.sorocaba.sp.gov.br-3859-17-de-dezembro-de-2025.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria nº 790/2025 do SAAE de Sorocaba (Jornal do Município nº 3.859, 17/12/2025), que divulga os feriados de 2026 conforme o Decreto Municipal nº 30.713/2025, lista esta data como feriado municipal. Não cita a lei."
+      }
+    },
+    {
+      "nome": "Aniversário de Sorocaba e Nossa Senhora da Ponte",
+      "data": "08-15",
+      "fonte": {
+        "norma": "Decreto Municipal nº 30.713, de 27 de novembro de 2025, conforme a Portaria SAAE nº 790/2025",
+        "url": "https://noticias.sorocaba.sp.gov.br/wp-content/uploads/2025/12/noticias.sorocaba.sp.gov.br-3859-17-de-dezembro-de-2025.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria nº 790/2025 do SAAE de Sorocaba (Jornal do Município nº 3.859, 17/12/2025), que divulga os feriados de 2026 conforme o Decreto Municipal nº 30.713/2025, lista esta data como feriado municipal. Não cita a lei."
+      }
+    }
+  ]
+}

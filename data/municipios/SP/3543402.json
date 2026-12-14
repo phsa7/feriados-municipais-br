@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3543402,
+  "municipio": "Ribeirão Preto",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "São Sebastião, padroeiro de Ribeirão Preto",
+      "data": "01-20",
+      "fonte": {
+        "norma": "Lei Municipal nº 11.919/2009 (nova redação do art. 1º da Lei nº 2.311/1969)",
+        "url": "https://www.ribeiraopreto.sp.gov.br/portal/principal/feriados",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A página oficial de feriados da Prefeitura de Ribeirão Preto (calendários 2026, Decreto nº 244/2025, e 2027, Decreto nº 256/2026) lista esta data como feriado municipal pela Lei nº 11.919/2009, que dá nova redação ao art. 1º da Lei nº 2.311/1969. Texto da lei não conferido."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 11.919/2009 (nova redação do art. 1º da Lei nº 2.311/1969)",
+        "url": "https://www.ribeiraopreto.sp.gov.br/portal/principal/feriados",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A página oficial de feriados da Prefeitura de Ribeirão Preto (calendários 2026, Decreto nº 244/2025, e 2027, Decreto nº 256/2026) lista esta data como feriado municipal pela Lei nº 11.919/2009, que dá nova redação ao art. 1º da Lei nº 2.311/1969. Texto da lei não conferido."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 11.919/2009 (nova redação do art. 1º da Lei nº 2.311/1969)",
+        "url": "https://www.ribeiraopreto.sp.gov.br/portal/principal/feriados",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A página oficial de feriados da Prefeitura de Ribeirão Preto (calendários 2026, Decreto nº 244/2025, e 2027, Decreto nº 256/2026) lista esta data como feriado municipal pela Lei nº 11.919/2009, que dá nova redação ao art. 1º da Lei nº 2.311/1969. Texto da lei não conferido."
+      }
+    },
+    {
+      "nome": "Aniversário de Ribeirão Preto",
+      "data": "06-19",
+      "fonte": {
+        "norma": "Lei Municipal nº 11.919/2009 (nova redação do art. 1º da Lei nº 2.311/1969)",
+        "url": "https://www.ribeiraopreto.sp.gov.br/portal/principal/feriados",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A página oficial de feriados da Prefeitura de Ribeirão Preto (calendários 2026, Decreto nº 244/2025, e 2027, Decreto nº 256/2026) lista esta data como feriado municipal pela Lei nº 11.919/2009, que dá nova redação ao art. 1º da Lei nº 2.311/1969. Texto da lei não conferido."
+      }
+    }
+  ]
+}
