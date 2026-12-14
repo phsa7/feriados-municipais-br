@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3548708,
+  "municipio": "São Bernardo do Campo",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.493, de 9 de março de 1967, conforme o Decreto nº 23.107, de 27 de novembro de 2025",
+        "url": "https://www.saobernardo.sp.gov.br/documents/10181/2045904/NM+2579+de+28.11.2025+-+Conteu%CC%81do+Integral.pdf/67d62ca5-f668-f4f1-5f41-d0704a625ac7",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto nº 23.107/2025 (calendário administrativo de 2026, Notícias do Município nº 2579, de 28/11/2025) cita a Lei nº 1.493/1967 e lista esta data como feriado municipal. Texto da lei não conferido."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.493, de 9 de março de 1967, conforme o Decreto nº 23.107, de 27 de novembro de 2025",
+        "url": "https://www.saobernardo.sp.gov.br/documents/10181/2045904/NM+2579+de+28.11.2025+-+Conteu%CC%81do+Integral.pdf/67d62ca5-f668-f4f1-5f41-d0704a625ac7",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto nº 23.107/2025 (calendário administrativo de 2026, Notícias do Município nº 2579, de 28/11/2025) cita a Lei nº 1.493/1967 e lista esta data como feriado municipal. Texto da lei não conferido."
+      }
+    },
+    {
+      "nome": "Aniversário de São Bernardo do Campo",
+      "data": "08-20",
+      "fonte": {
+        "norma": "Lei Municipal nº 1.493, de 9 de março de 1967, conforme o Decreto nº 23.107, de 27 de novembro de 2025",
+        "url": "https://www.saobernardo.sp.gov.br/documents/10181/2045904/NM+2579+de+28.11.2025+-+Conteu%CC%81do+Integral.pdf/67d62ca5-f668-f4f1-5f41-d0704a625ac7",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto nº 23.107/2025 (calendário administrativo de 2026, Notícias do Município nº 2579, de 28/11/2025) cita a Lei nº 1.493/1967 e lista esta data como feriado municipal. Texto da lei não conferido."
+      }
+    }
+  ]
+}

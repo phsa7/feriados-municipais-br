@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3513801,
+  "municipio": "Diadema",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 280, de 29 de março de 1967, art. 1º, item 1",
+        "url": "https://arquivosanexos.diadema.sp.gov.br/arquivos_gedpmd/2/15972.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Digitalização da lei no sistema de leis e decretos da Prefeitura de Diadema. As Leis nº 3.975/2020 e 4.049/2021 só anteciparam feriados em 2020 e 2021 (pandemia)."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 280, de 29 de março de 1967, art. 1º, item 2",
+        "url": "https://arquivosanexos.diadema.sp.gov.br/arquivos_gedpmd/2/15972.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Digitalização da lei no sistema de leis e decretos da Prefeitura de Diadema. As Leis nº 3.975/2020 e 4.049/2021 só anteciparam feriados em 2020 e 2021 (pandemia)."
+      }
+    },
+    {
+      "nome": "Finados",
+      "data": "11-02",
+      "fonte": {
+        "norma": "Lei Municipal nº 280, de 29 de março de 1967, art. 1º, item 3",
+        "url": "https://arquivosanexos.diadema.sp.gov.br/arquivos_gedpmd/2/15972.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Digitalização da lei no sistema de leis e decretos da Prefeitura de Diadema. As Leis nº 3.975/2020 e 4.049/2021 só anteciparam feriados em 2020 e 2021 (pandemia)."
+      }
+    },
+    {
+      "nome": "Dia da Consciência Negra",
+      "data": "11-20",
+      "fonte": {
+        "norma": "Lei Municipal nº 2.573, de 12 de dezembro de 2006, art. 1º",
+        "url": "https://arquivosanexos.diadema.sp.gov.br/arquivos_gedpmd/4/3727.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Digitalização da lei no sistema de leis e decretos da Prefeitura de Diadema."
+      }
+    },
+    {
+      "nome": "Imaculada Conceição, padroeira de Diadema",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Lei Municipal nº 280, de 29 de março de 1967, art. 1º, item 4",
+        "url": "https://arquivosanexos.diadema.sp.gov.br/arquivos_gedpmd/2/15972.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Digitalização da lei no sistema de leis e decretos da Prefeitura de Diadema. As Leis nº 3.975/2020 e 4.049/2021 só anteciparam feriados em 2020 e 2021 (pandemia)."
+      }
+    }
+  ]
+}

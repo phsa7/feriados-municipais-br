@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3518800,
+  "municipio": "Guarulhos",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 7.470, de 4 de maio de 2016, art. 7º, parágrafo único, I",
+        "url": "https://www.guarulhos.sp.gov.br/06_prefeitura/leis/leis_download/07470lei.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto compilado da lei de consolidação do calendário oficial, publicado pela Prefeitura de Guarulhos."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 7.470, de 4 de maio de 2016, art. 7º, parágrafo único, II",
+        "url": "https://www.guarulhos.sp.gov.br/06_prefeitura/leis/leis_download/07470lei.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto compilado da lei de consolidação do calendário oficial, publicado pela Prefeitura de Guarulhos."
+      }
+    },
+    {
+      "nome": "Finados",
+      "data": "11-02",
+      "fonte": {
+        "norma": "Lei Municipal nº 7.470, de 4 de maio de 2016, art. 7º, parágrafo único, III",
+        "url": "https://www.guarulhos.sp.gov.br/06_prefeitura/leis/leis_download/07470lei.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto compilado da lei de consolidação do calendário oficial, publicado pela Prefeitura de Guarulhos."
+      }
+    },
+    {
+      "nome": "Dia Nacional da Consciência Negra",
+      "data": "11-20",
+      "fonte": {
+        "norma": "Lei Municipal nº 7.470, de 4 de maio de 2016, art. 7º, II",
+        "url": "https://www.guarulhos.sp.gov.br/06_prefeitura/leis/leis_download/07470lei.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto compilado da lei de consolidação do calendário oficial, publicado pela Prefeitura de Guarulhos."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Conceição e Fundação da Cidade",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Lei Municipal nº 7.470, de 4 de maio de 2016, art. 7º, parágrafo único, IV",
+        "url": "https://www.guarulhos.sp.gov.br/06_prefeitura/leis/leis_download/07470lei.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto compilado da lei de consolidação do calendário oficial, publicado pela Prefeitura de Guarulhos."
+      }
+    }
+  ]
+}

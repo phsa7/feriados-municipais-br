@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3549805,
+  "municipio": "São José do Rio Preto",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Festa de São José",
+      "data": "03-19",
+      "fonte": {
+        "norma": "Lei Municipal nº 13.042, de 31 de outubro de 2018, art. 1º, I",
+        "url": "https://www.riopreto.sp.leg.br/Consulta/Documentos/Documento/274383",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Registro da Câmara Municipal com o PDF da lei publicada. A lei revogou a Lei nº 1.276/1967 e a Lei nº 11.358/2013 (que criava o feriado municipal de 20/11)."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 13.042, de 31 de outubro de 2018, art. 1º, II",
+        "url": "https://www.riopreto.sp.leg.br/Consulta/Documentos/Documento/274383",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Registro da Câmara Municipal com o PDF da lei publicada. A lei revogou a Lei nº 1.276/1967 e a Lei nº 11.358/2013 (que criava o feriado municipal de 20/11)."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 13.042, de 31 de outubro de 2018, art. 1º, III",
+        "url": "https://www.riopreto.sp.leg.br/Consulta/Documentos/Documento/274383",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Registro da Câmara Municipal com o PDF da lei publicada. A lei revogou a Lei nº 1.276/1967 e a Lei nº 11.358/2013 (que criava o feriado municipal de 20/11)."
+      }
+    },
+    {
+      "nome": "Imaculada Conceição",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Lei Municipal nº 13.042, de 31 de outubro de 2018, art. 1º, V",
+        "url": "https://www.riopreto.sp.leg.br/Consulta/Documentos/Documento/274383",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Registro da Câmara Municipal com o PDF da lei publicada. A lei revogou a Lei nº 1.276/1967 e a Lei nº 11.358/2013 (que criava o feriado municipal de 20/11)."
+      }
+    }
+  ]
+}

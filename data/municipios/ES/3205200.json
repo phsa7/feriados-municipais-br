@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3205200,
+  "municipio": "Vila Velha",
+  "uf": "ES",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 5.622, de 8 de junho de 2015, art. 7º, I",
+        "url": "https://legislacao.vilavelha.es.gov.br/Arquivo/Documents/legislacao/html/l56222015.html",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto compilado no portal de legislação da Prefeitura de Vila Velha."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Penha",
+      "pascoa": 8,
+      "fonte": {
+        "norma": "Lei Municipal nº 5.622, de 8 de junho de 2015, art. 7º, II",
+        "url": "https://legislacao.vilavelha.es.gov.br/Arquivo/Documents/legislacao/html/l56222015.html",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto compilado no portal de legislação da Prefeitura de Vila Velha. A festa cai na segunda-feira oito dias depois da Páscoa."
+      }
+    },
+    {
+      "nome": "Colonização do Solo Espírito-Santense",
+      "data": "05-23",
+      "fonte": {
+        "norma": "Lei Municipal nº 5.622, de 8 de junho de 2015, art. 7º, III",
+        "url": "https://legislacao.vilavelha.es.gov.br/Arquivo/Documents/legislacao/html/l56222015.html",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto compilado no portal de legislação da Prefeitura de Vila Velha."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 5.622, de 8 de junho de 2015, art. 7º, IV",
+        "url": "https://legislacao.vilavelha.es.gov.br/Arquivo/Documents/legislacao/html/l56222015.html",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto compilado no portal de legislação da Prefeitura de Vila Velha. O Decreto nº 391/2025 (calendário de 2026) chama a data de ponto facultativo, mas a lei a declara feriado."
+      }
+    }
+  ]
+}

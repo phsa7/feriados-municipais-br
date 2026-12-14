@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3205002,
+  "municipio": "Serra",
+  "uf": "ES",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 4.950, de 16 de janeiro de 2019 (consolidação; origem na Lei nº 228/1967)",
+        "url": "https://legislacao.serra.es.gov.br/Arquivo/Documents/legislacao/html/L49502019.html",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Tabela do calendário oficial da lei de consolidação, no portal de legislação da Prefeitura da Serra. O Decreto nº 1.908/2025 (calendário de 2026) confirma a data com base nesta lei."
+      }
+    },
+    {
+      "nome": "São Pedro",
+      "data": "06-29",
+      "fonte": {
+        "norma": "Lei Municipal nº 4.950, de 16 de janeiro de 2019 (consolidação; origem na Lei nº 228/1967)",
+        "url": "https://legislacao.serra.es.gov.br/Arquivo/Documents/legislacao/html/L49502019.html",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Tabela do calendário oficial da lei de consolidação, no portal de legislação da Prefeitura da Serra. O Decreto nº 1.908/2025 (calendário de 2026) confirma a data com base nesta lei."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Conceição",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Lei Municipal nº 4.950, de 16 de janeiro de 2019 (consolidação; origem na Lei nº 228/1967)",
+        "url": "https://legislacao.serra.es.gov.br/Arquivo/Documents/legislacao/html/L49502019.html",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Tabela do calendário oficial da lei de consolidação, no portal de legislação da Prefeitura da Serra. O Decreto nº 1.908/2025 (calendário de 2026) confirma a data com base nesta lei."
+      }
+    },
+    {
+      "nome": "Dia do Serrano",
+      "data": "12-26",
+      "fonte": {
+        "norma": "Lei Municipal nº 4.950, de 16 de janeiro de 2019 (consolidação; origem na Lei nº 228/1967)",
+        "url": "https://legislacao.serra.es.gov.br/Arquivo/Documents/legislacao/html/L49502019.html",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Tabela do calendário oficial da lei de consolidação, no portal de legislação da Prefeitura da Serra. O Decreto nº 1.908/2025 (calendário de 2026) confirma a data com base nesta lei."
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3547809,
+  "municipio": "Santo André",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 2.634, de 3 de março de 1967, art. 1º, I",
+        "url": "https://basis.trt2.jus.br/bitstream/handle/123456789/17686/2025_port0050_gp.pdf?sequence=4&isAllowed=y",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da lei conferido no SisLeg da Câmara Municipal de Santo André (norma 23630, em vigor), que só está disponível em http na porta 9000. O link é a Portaria GP nº 50/2025 do TRT-2 (feriados de 2026), que cita a Lei nº 2.634/1967 para o aniversário da cidade."
+      }
+    },
+    {
+      "nome": "Aniversário de Santo André",
+      "data": "04-08",
+      "fonte": {
+        "norma": "Lei Municipal nº 2.634, de 3 de março de 1967, art. 1º, IV",
+        "url": "https://basis.trt2.jus.br/bitstream/handle/123456789/17686/2025_port0050_gp.pdf?sequence=4&isAllowed=y",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da lei conferido no SisLeg da Câmara Municipal de Santo André (norma 23630, em vigor), que só está disponível em http na porta 9000. O link é a Portaria GP nº 50/2025 do TRT-2 (feriados de 2026), que cita a Lei nº 2.634/1967 para o aniversário da cidade."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 2.634, de 3 de março de 1967, art. 1º, II",
+        "url": "https://basis.trt2.jus.br/bitstream/handle/123456789/17686/2025_port0050_gp.pdf?sequence=4&isAllowed=y",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da lei conferido no SisLeg da Câmara Municipal de Santo André (norma 23630, em vigor), que só está disponível em http na porta 9000. O link é a Portaria GP nº 50/2025 do TRT-2 (feriados de 2026), que cita a Lei nº 2.634/1967 para o aniversário da cidade."
+      }
+    },
+    {
+      "nome": "Finados",
+      "data": "11-02",
+      "fonte": {
+        "norma": "Lei Municipal nº 2.634, de 3 de março de 1967, art. 1º, III",
+        "url": "https://basis.trt2.jus.br/bitstream/handle/123456789/17686/2025_port0050_gp.pdf?sequence=4&isAllowed=y",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da lei conferido no SisLeg da Câmara Municipal de Santo André (norma 23630, em vigor), que só está disponível em http na porta 9000. O link é a Portaria GP nº 50/2025 do TRT-2 (feriados de 2026), que cita a Lei nº 2.634/1967 para o aniversário da cidade."
+      }
+    }
+  ]
+}

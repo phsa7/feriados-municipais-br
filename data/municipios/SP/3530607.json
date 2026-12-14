@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3530607,
+  "municipio": "Mogi das Cruzes",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 3.433, de 10 de maio de 1989, com a redação dada pela Lei nº 5.816/2005, conforme o Decreto nº 24.034, de 11 de dezembro de 2025",
+        "url": "https://diario-oficial.mogidascruzes.sp.gov.br/media/diarios/2025/12/15/EXECUTIVO_155_-_16.12.2025_-_conformidade.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto nº 24.034/2025 (calendário administrativo de 2026, Diário Oficial de Mogi das Cruzes de 16/12/2025) cita a Lei nº 3.433/1989 para esta data. Texto da lei não conferido."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 3.433, de 10 de maio de 1989, com a redação dada pela Lei nº 5.816/2005, conforme o Decreto nº 24.034, de 11 de dezembro de 2025",
+        "url": "https://diario-oficial.mogidascruzes.sp.gov.br/media/diarios/2025/12/15/EXECUTIVO_155_-_16.12.2025_-_conformidade.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto nº 24.034/2025 (calendário administrativo de 2026, Diário Oficial de Mogi das Cruzes de 16/12/2025) cita a Lei nº 3.433/1989 para esta data. Texto da lei não conferido."
+      }
+    },
+    {
+      "nome": "Nossa Senhora de Sant'Ana, padroeira da cidade",
+      "data": "07-26",
+      "fonte": {
+        "norma": "Lei Municipal nº 3.433, de 10 de maio de 1989, com a redação dada pela Lei nº 5.816/2005, conforme o Decreto nº 24.034, de 11 de dezembro de 2025",
+        "url": "https://diario-oficial.mogidascruzes.sp.gov.br/media/diarios/2025/12/15/EXECUTIVO_155_-_16.12.2025_-_conformidade.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto nº 24.034/2025 (calendário administrativo de 2026, Diário Oficial de Mogi das Cruzes de 16/12/2025) cita a Lei nº 3.433/1989 para esta data. Texto da lei não conferido."
+      }
+    },
+    {
+      "nome": "Aniversário de Mogi das Cruzes",
+      "data": "09-01",
+      "fonte": {
+        "norma": "Lei Municipal nº 3.433, de 10 de maio de 1989, com a redação dada pela Lei nº 5.816/2005, conforme o Decreto nº 24.034, de 11 de dezembro de 2025",
+        "url": "https://diario-oficial.mogidascruzes.sp.gov.br/media/diarios/2025/12/15/EXECUTIVO_155_-_16.12.2025_-_conformidade.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto nº 24.034/2025 (calendário administrativo de 2026, Diário Oficial de Mogi das Cruzes de 16/12/2025) cita a Lei nº 3.433/1989 para esta data. Texto da lei não conferido."
+      }
+    },
+    {
+      "nome": "Dia da Consciência Negra",
+      "data": "11-20",
+      "fonte": {
+        "norma": "Lei Municipal nº 3.433, de 10 de maio de 1989, com a redação dada pela Lei nº 7.748/2021, conforme o Decreto nº 24.034, de 11 de dezembro de 2025",
+        "url": "https://diario-oficial.mogidascruzes.sp.gov.br/media/diarios/2025/12/15/EXECUTIVO_155_-_16.12.2025_-_conformidade.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto nº 24.034/2025 cita a Lei nº 3.433/1989, com a redação da Lei nº 7.748/2021, para esta data. Texto da lei não conferido."
+      }
+    }
+  ]
+}
