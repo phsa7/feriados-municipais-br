@@ -158,34 +158,82 @@ export function ehFeriado(data, ibge) {
   return datasFeriado(ibge, Number(d.slice(0, 4))).has(d);
 }
 
-/** true se a data é de segunda a sexta e não é feriado nacional, estadual ou municipal. */
-export function ehDiaUtil(data, ibge) {
-  const d = paraIso(data);
+/**
+ * Decide se um dia conta como útil. É o único lugar com essa regra: as funções de dia útil
+ * abaixo passam por aqui, e novas opções entram só neste ponto.
+ * Opções: sabadoUtil (sábado conta como dia útil; padrão false).
+ */
+function contaComoUtil(d, ibge, opcoes = {}) {
   const s = diaDaSemana(d);
-  return s !== 0 && s !== 6 && !ehFeriado(d, ibge);
+  if (s === 0 || (s === 6 && !opcoes.sabadoUtil)) return false;
+  return !ehFeriado(d, ibge);
+}
+
+/**
+ * true se a data é dia útil: de segunda a sexta (ou também sábado, com { sabadoUtil: true })
+ * e não é feriado nacional, estadual ou municipal.
+ */
+export function ehDiaUtil(data, ibge, opcoes) {
+  return contaComoUtil(paraIso(data), ibge, opcoes);
+}
+
+/** Lista dos dias úteis entre inicio e fim, incluindo as duas pontas, em AAAA-MM-DD. */
+export function listarDiasUteis(inicio, fim, ibge, opcoes) {
+  let d = paraIso(inicio);
+  const f = paraIso(fim);
+  const lista = [];
+  while (d <= f) {
+    if (contaComoUtil(d, ibge, opcoes)) lista.push(d);
+    d = somarDias(d, 1);
+  }
+  return lista;
 }
 
 /** Quantidade de dias úteis entre inicio e fim, incluindo as duas pontas. */
-export function diasUteis(inicio, fim, ibge) {
-  let d = paraIso(inicio);
-  const f = paraIso(fim);
-  let total = 0;
-  while (d <= f) {
-    if (ehDiaUtil(d, ibge)) total++;
-    d = somarDias(d, 1);
-  }
-  return total;
+export function diasUteis(inicio, fim, ibge, opcoes) {
+  return listarDiasUteis(inicio, fim, ibge, opcoes).length;
 }
 
 /** Soma (ou subtrai, se negativo) n dias úteis a partir da data. Retorna AAAA-MM-DD. */
-export function somarDiasUteis(data, n, ibge) {
+export function somarDiasUteis(data, n, ibge, opcoes) {
+  if (!Number.isInteger(n)) throw new TypeError('n deve ser um número inteiro');
   let d = paraIso(data);
   const passo = n < 0 ? -1 : 1;
   let faltam = Math.abs(n);
   while (faltam > 0) {
     d = somarDias(d, passo);
-    if (ehDiaUtil(d, ibge)) faltam--;
+    if (contaComoUtil(d, ibge, opcoes)) faltam--;
   }
+  return d;
+}
+
+/** A própria data, se for dia útil; senão, o próximo dia útil. Retorna AAAA-MM-DD. */
+export function proximoDiaUtil(data, ibge, opcoes) {
+  let d = paraIso(data);
+  while (!contaComoUtil(d, ibge, opcoes)) d = somarDias(d, 1);
+  return d;
+}
+
+/** A própria data, se for dia útil; senão, o dia útil anterior. Retorna AAAA-MM-DD. */
+export function diaUtilAnterior(data, ibge, opcoes) {
+  let d = paraIso(data);
+  while (!contaComoUtil(d, ibge, opcoes)) d = somarDias(d, -1);
+  return d;
+}
+
+/**
+ * O n-ésimo dia útil do mês (n = 1, 2, ...), ou contado do fim com n negativo (-1 = último).
+ * Ex.: quinto dia útil para pagar o salário (CLT, art. 459), em que o sábado conta como útil:
+ * enesimoDiaUtil(2026, 2, 5, 3550308, { sabadoUtil: true }).
+ * Lança RangeError se o mês não tiver tantos dias úteis.
+ */
+export function enesimoDiaUtil(ano, mes, n, ibge, opcoes) {
+  if (!Number.isInteger(n) || n === 0) throw new RangeError('n deve ser um inteiro diferente de zero');
+  if (!Number.isInteger(mes) || mes < 1 || mes > 12) throw new RangeError(`Mês inválido: ${mes}`);
+  const ultimo = new Date(Date.UTC(ano, mes, 0)).getUTCDate();
+  const lista = listarDiasUteis(iso(ano, mes, 1), iso(ano, mes, ultimo), ibge, opcoes);
+  const d = n > 0 ? lista[n - 1] : lista[lista.length + n];
+  if (d === undefined) throw new RangeError(`${ano}-${pad(mes)} tem só ${lista.length} dias úteis`);
   return d;
 }
 

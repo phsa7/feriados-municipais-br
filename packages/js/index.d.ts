@@ -1,5 +1,10 @@
 export type DataEntrada = Date | string;
 
+export interface OpcoesDiaUtil {
+  /** Sábado conta como dia útil (ex.: prazo de pagamento do salário, CLT art. 459). Padrão: false. */
+  sabadoUtil?: boolean;
+}
+
 export interface Fonte {
   /** Lei ou norma que institui o feriado. */
   norma: string;
@@ -54,7 +59,11 @@ export function feriadosEstaduais(uf: string, ano: number): Feriado[];
 export function feriadosMunicipais(ibge: number | string, ano: number): Feriado[];
 export function feriados(ibge: number | string, ano: number): Feriado[];
 export function ehFeriado(data: DataEntrada, ibge: number | string): boolean;
-export function ehDiaUtil(data: DataEntrada, ibge: number | string): boolean;
-export function diasUteis(inicio: DataEntrada, fim: DataEntrada, ibge: number | string): number;
-export function somarDiasUteis(data: DataEntrada, n: number, ibge: number | string): string;
+export function ehDiaUtil(data: DataEntrada, ibge: number | string, opcoes?: OpcoesDiaUtil): boolean;
+export function diasUteis(inicio: DataEntrada, fim: DataEntrada, ibge: number | string, opcoes?: OpcoesDiaUtil): number;
+export function listarDiasUteis(inicio: DataEntrada, fim: DataEntrada, ibge: number | string, opcoes?: OpcoesDiaUtil): string[];
+export function somarDiasUteis(data: DataEntrada, n: number, ibge: number | string, opcoes?: OpcoesDiaUtil): string;
+export function proximoDiaUtil(data: DataEntrada, ibge: number | string, opcoes?: OpcoesDiaUtil): string;
+export function diaUtilAnterior(data: DataEntrada, ibge: number | string, opcoes?: OpcoesDiaUtil): string;
+export function enesimoDiaUtil(ano: number, mes: number, n: number, ibge: number | string, opcoes?: OpcoesDiaUtil): string;
 export const versaoDados: string;

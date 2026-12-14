@@ -49,6 +49,34 @@ eh_dia_util("2026-06-04", 3550308)                   # False
 dias_uteis("2026-01-01", "2026-01-31", 3550308)      # 21
 ```
 
+### Dias úteis
+
+Todas as funções consideram fins de semana e os feriados nacionais, estaduais e municipais da cidade.
+
+| JavaScript | Python | O que faz |
+|---|---|---|
+| `ehDiaUtil(data, ibge)` | `eh_dia_util(data, ibge)` | A data é dia útil? |
+| `diasUteis(inicio, fim, ibge)` | `dias_uteis(inicio, fim, ibge)` | Quantos dias úteis há no intervalo (com as duas pontas) |
+| `listarDiasUteis(inicio, fim, ibge)` | `listar_dias_uteis(inicio, fim, ibge)` | Lista os dias úteis do intervalo |
+| `somarDiasUteis(data, n, ibge)` | `somar_dias_uteis(data, n, ibge)` | Soma (ou subtrai, com n negativo) n dias úteis |
+| `proximoDiaUtil(data, ibge)` | `proximo_dia_util(data, ibge)` | A própria data, se for útil; senão, o próximo dia útil |
+| `diaUtilAnterior(data, ibge)` | `dia_util_anterior(data, ibge)` | A própria data, se for útil; senão, o dia útil anterior |
+| `enesimoDiaUtil(ano, mes, n, ibge)` | `enesimo_dia_util(ano, mes, n, ibge)` | O n-ésimo dia útil do mês (`-1` = o último) |
+
+```js
+proximoDiaUtil('2026-06-04', 3550308);               // '2026-06-05' (boleto que vence no Corpus Christi)
+enesimoDiaUtil(2026, 12, -1, 3550308);               // '2026-12-31' (último dia útil do mês)
+// Quinto dia útil para pagar o salário (CLT, art. 459): o sábado conta como dia útil
+enesimoDiaUtil(2026, 5, 5, 3550308, { sabadoUtil: true });   // '2026-05-07'
+```
+
+```python
+proximo_dia_util("2026-06-04", 3550308)              # date(2026, 6, 5)
+enesimo_dia_util(2026, 5, 5, 3550308, sabado_util=True)   # date(2026, 5, 7)
+```
+
+A opção `sabadoUtil` (JS) / `sabado_util=True` (Python) vale para todas as funções de dia útil e faz o sábado contar como dia útil, como na regra do quinto dia útil do salário ([Instrução Normativa SRT nº 1/1989](https://www.normasbrasil.com.br/norma/instrucao-normativa-1-1989_73538.html)). O padrão é segunda a sexta.
+
 ### Integração com `holidays` (Python) e `date-holidays` (JS)
 
 Já usa uma dessas bibliotecas? Acrescente os feriados da cidade sem trocar de biblioteca.

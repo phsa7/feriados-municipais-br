@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  pascoa, diaDaSemanaNoMes, feriados, feriadosEstaduais, estadosDisponiveis, feriadosMunicipais, feriadosNacionais, ehFeriado, ehDiaUtil, diasUteis, somarDiasUteis, municipio, municipiosDisponiveis,
+  pascoa, diaDaSemanaNoMes, feriados, feriadosEstaduais, estadosDisponiveis, feriadosMunicipais, feriadosNacionais, ehFeriado, ehDiaUtil, diasUteis, somarDiasUteis, listarDiasUteis, proximoDiaUtil, diaUtilAnterior, enesimoDiaUtil, municipio, municipiosDisponiveis,
 } from '../index.js';
 
 const SAO_PAULO = 3550308;
@@ -46,6 +46,38 @@ test('diasUteis e somarDiasUteis', () => {
   assert.equal(diasUteis('2026-01-01', '2026-01-31', SAO_PAULO), 21);
   assert.equal(somarDiasUteis('2026-06-03', 1, SAO_PAULO), '2026-06-05');
   assert.equal(somarDiasUteis('2026-06-05', -1, SAO_PAULO), '2026-06-03');
+});
+
+test('listarDiasUteis, proximoDiaUtil e diaUtilAnterior', () => {
+  // 04/06/2026 é Corpus Christi em São Paulo; 06 e 07 são fim de semana
+  assert.deepEqual(listarDiasUteis('2026-06-03', '2026-06-08', SAO_PAULO), ['2026-06-03', '2026-06-05', '2026-06-08']);
+  assert.deepEqual(listarDiasUteis('2026-06-08', '2026-06-03', SAO_PAULO), []);
+  assert.equal(proximoDiaUtil('2026-06-03', SAO_PAULO), '2026-06-03');
+  assert.equal(proximoDiaUtil('2026-06-04', SAO_PAULO), '2026-06-05');
+  assert.equal(proximoDiaUtil('2026-06-06', SAO_PAULO), '2026-06-08');
+  assert.equal(diaUtilAnterior('2026-06-07', SAO_PAULO), '2026-06-05');
+  assert.equal(diaUtilAnterior('2026-06-04', SAO_PAULO), '2026-06-03');
+  assert.equal(proximoDiaUtil(new Date(2026, 11, 25), SAO_PAULO), '2026-12-28');
+});
+
+test('enesimoDiaUtil', () => {
+  // maio/2026: 01 (sexta) é feriado, 02 é sábado
+  assert.equal(enesimoDiaUtil(2026, 5, 1, SAO_PAULO), '2026-05-04');
+  assert.equal(enesimoDiaUtil(2026, 5, 5, SAO_PAULO), '2026-05-08');
+  assert.equal(enesimoDiaUtil(2026, 12, -1, SAO_PAULO), '2026-12-31');
+  assert.throws(() => enesimoDiaUtil(2026, 5, 30, SAO_PAULO), /tem só 20 dias úteis/);
+  assert.throws(() => enesimoDiaUtil(2026, 5, 0, SAO_PAULO), RangeError);
+  assert.throws(() => enesimoDiaUtil(2026, 13, 1, SAO_PAULO), RangeError);
+});
+
+test('opção sabadoUtil (quinto dia útil do salário)', () => {
+  assert.equal(ehDiaUtil('2026-06-06', SAO_PAULO, { sabadoUtil: true }), true);
+  assert.equal(ehDiaUtil('2026-06-07', SAO_PAULO, { sabadoUtil: true }), false); // domingo
+  assert.equal(ehDiaUtil('2026-07-11', SAO_PAULO, { sabadoUtil: true }), true);
+  assert.equal(enesimoDiaUtil(2026, 5, 5, SAO_PAULO, { sabadoUtil: true }), '2026-05-07');
+  assert.equal(diasUteis('2026-01-01', '2026-01-31', SAO_PAULO, { sabadoUtil: true }), 26);
+  assert.equal(somarDiasUteis('2026-06-05', 1, SAO_PAULO, { sabadoUtil: true }), '2026-06-06');
+  assert.equal(proximoDiaUtil('2026-06-06', SAO_PAULO, { sabadoUtil: true }), '2026-06-06');
 });
 
 test('município sem dados', () => {

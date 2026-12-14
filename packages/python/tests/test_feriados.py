@@ -17,6 +17,10 @@ from feriados_municipais_br import (
     municipios_disponiveis,
     pascoa,
     somar_dias_uteis,
+    listar_dias_uteis,
+    proximo_dia_util,
+    dia_util_anterior,
+    enesimo_dia_util,
 )
 
 SAO_PAULO = 3550308
@@ -107,3 +111,40 @@ def test_dia_da_semana_no_mes():
                 for ordem in (1, 2, 3, 4):
                     assert dia_da_semana_no_mes(ano, mes, nome, ordem) == datas[ordem - 1]
                 assert dia_da_semana_no_mes(ano, mes, nome, -1) == datas[-1]
+
+
+def test_listar_proximo_e_anterior():
+    # 04/06/2026 é Corpus Christi em São Paulo; 06 e 07 são fim de semana
+    assert listar_dias_uteis("2026-06-03", "2026-06-08", SAO_PAULO) == [
+        date(2026, 6, 3), date(2026, 6, 5), date(2026, 6, 8)
+    ]
+    assert listar_dias_uteis("2026-06-08", "2026-06-03", SAO_PAULO) == []
+    assert proximo_dia_util("2026-06-03", SAO_PAULO) == date(2026, 6, 3)
+    assert proximo_dia_util("2026-06-04", SAO_PAULO) == date(2026, 6, 5)
+    assert proximo_dia_util("2026-06-06", SAO_PAULO) == date(2026, 6, 8)
+    assert dia_util_anterior("2026-06-07", SAO_PAULO) == date(2026, 6, 5)
+    assert dia_util_anterior(date(2026, 6, 4), SAO_PAULO) == date(2026, 6, 3)
+    assert proximo_dia_util(date(2026, 12, 25), SAO_PAULO) == date(2026, 12, 28)
+
+
+def test_enesimo_dia_util():
+    # maio/2026: 01 (sexta) é feriado, 02 é sábado
+    assert enesimo_dia_util(2026, 5, 1, SAO_PAULO) == date(2026, 5, 4)
+    assert enesimo_dia_util(2026, 5, 5, SAO_PAULO) == date(2026, 5, 8)
+    assert enesimo_dia_util(2026, 12, -1, SAO_PAULO) == date(2026, 12, 31)
+    with pytest.raises(ValueError, match="tem só 20 dias úteis"):
+        enesimo_dia_util(2026, 5, 30, SAO_PAULO)
+    with pytest.raises(ValueError):
+        enesimo_dia_util(2026, 5, 0, SAO_PAULO)
+    with pytest.raises(ValueError):
+        enesimo_dia_util(2026, 13, 1, SAO_PAULO)
+
+
+def test_sabado_util():
+    # quinto dia útil do salário: o sábado conta (CLT, art. 459)
+    assert eh_dia_util("2026-06-06", SAO_PAULO, sabado_util=True)
+    assert not eh_dia_util("2026-06-07", SAO_PAULO, sabado_util=True)
+    assert enesimo_dia_util(2026, 5, 5, SAO_PAULO, sabado_util=True) == date(2026, 5, 7)
+    assert dias_uteis("2026-01-01", "2026-01-31", SAO_PAULO, sabado_util=True) == 26
+    assert somar_dias_uteis("2026-06-05", 1, SAO_PAULO, sabado_util=True) == date(2026, 6, 6)
+    assert proximo_dia_util("2026-06-06", SAO_PAULO, sabado_util=True) == date(2026, 6, 6)

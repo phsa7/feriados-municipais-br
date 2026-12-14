@@ -60,8 +60,14 @@ The function names are in Portuguese:
 | `ehDiaUtil(data, ibge)` | `eh_dia_util(data, ibge)` | Is it a business day (Mon–Fri, not a holiday)? |
 | `diasUteis(inicio, fim, ibge)` | `dias_uteis(inicio, fim, ibge)` | Number of business days in a range |
 | `somarDiasUteis(data, n, ibge)` | `somar_dias_uteis(data, n, ibge)` | Add (or subtract) n business days |
+| `listarDiasUteis(inicio, fim, ibge)` | `listar_dias_uteis(inicio, fim, ibge)` | List the business days in a range |
+| `proximoDiaUtil(data, ibge)` | `proximo_dia_util(data, ibge)` | The date itself if it is a business day, else the next one |
+| `diaUtilAnterior(data, ibge)` | `dia_util_anterior(data, ibge)` | The date itself if it is a business day, else the previous one |
+| `enesimoDiaUtil(ano, mes, n, ibge)` | `enesimo_dia_util(ano, mes, n, ibge)` | The nth business day of a month (`-1` = last) |
 | `municipiosDisponiveis()` | `municipios_disponiveis()` | Municipalities that have data |
 | `estadosDisponiveis()` | `estados_disponiveis()` | States that have state-holiday data |
+
+Every business-day function takes an optional last argument: `{ sabadoUtil: true }` in JS, `sabado_util=True` in Python, to count Saturdays as business days (as in the Brazilian "fifth business day" salary rule). The default is Monday to Friday.
 
 Municipalities without data raise an error (`RangeError` in JS, `MunicipioSemDados` in Python) instead of silently returning national holidays only.
 

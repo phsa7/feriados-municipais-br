@@ -25,6 +25,10 @@ __all__ = [
     "eh_dia_util",
     "dias_uteis",
     "somar_dias_uteis",
+    "listar_dias_uteis",
+    "proximo_dia_util",
+    "dia_util_anterior",
+    "enesimo_dia_util",
     "VERSAO_DADOS",
 ]
 
@@ -210,30 +214,86 @@ def eh_feriado(data: Data, ibge: Union[int, str]) -> bool:
     return d in _datas_feriado(int(ibge), d.year)
 
 
-def eh_dia_util(data: Data, ibge: Union[int, str]) -> bool:
-    """True se a data é de segunda a sexta e não é feriado nacional, estadual ou municipal."""
-    d = _data(data)
-    return d.weekday() < 5 and not eh_feriado(d, ibge)
+def _conta_como_util(d: date, ibge: Union[int, str], sabado_util: bool = False) -> bool:
+    """Decide se um dia conta como útil.
+
+    É o único lugar com essa regra: as funções de dia útil passam por aqui,
+    e novas opções entram só neste ponto.
+    """
+    dia = d.weekday()
+    if dia == 6 or (dia == 5 and not sabado_util):
+        return False
+    return not eh_feriado(d, ibge)
 
 
-def dias_uteis(inicio: Data, fim: Data, ibge: Union[int, str]) -> int:
-    """Quantidade de dias úteis entre inicio e fim, incluindo as duas pontas."""
+def eh_dia_util(data: Data, ibge: Union[int, str], *, sabado_util: bool = False) -> bool:
+    """True se a data é dia útil: de segunda a sexta (ou também sábado, com sabado_util=True)
+    e não é feriado nacional, estadual ou municipal."""
+    return _conta_como_util(_data(data), ibge, sabado_util)
+
+
+def listar_dias_uteis(
+    inicio: Data, fim: Data, ibge: Union[int, str], *, sabado_util: bool = False
+) -> List[date]:
+    """Lista dos dias úteis entre inicio e fim, incluindo as duas pontas."""
     d, f = _data(inicio), _data(fim)
-    total = 0
+    lista = []
     while d <= f:
-        if eh_dia_util(d, ibge):
-            total += 1
+        if _conta_como_util(d, ibge, sabado_util):
+            lista.append(d)
         d += timedelta(days=1)
-    return total
+    return lista
 
 
-def somar_dias_uteis(data: Data, n: int, ibge: Union[int, str]) -> date:
+def dias_uteis(inicio: Data, fim: Data, ibge: Union[int, str], *, sabado_util: bool = False) -> int:
+    """Quantidade de dias úteis entre inicio e fim, incluindo as duas pontas."""
+    return len(listar_dias_uteis(inicio, fim, ibge, sabado_util=sabado_util))
+
+
+def somar_dias_uteis(data: Data, n: int, ibge: Union[int, str], *, sabado_util: bool = False) -> date:
     """Soma (ou subtrai, se negativo) n dias úteis a partir da data."""
     d = _data(data)
     passo = timedelta(days=-1 if n < 0 else 1)
     faltam = abs(n)
     while faltam > 0:
         d += passo
-        if eh_dia_util(d, ibge):
+        if _conta_como_util(d, ibge, sabado_util):
             faltam -= 1
     return d
+
+
+def proximo_dia_util(data: Data, ibge: Union[int, str], *, sabado_util: bool = False) -> date:
+    """A própria data, se for dia útil; senão, o próximo dia útil."""
+    d = _data(data)
+    while not _conta_como_util(d, ibge, sabado_util):
+        d += timedelta(days=1)
+    return d
+
+
+def dia_util_anterior(data: Data, ibge: Union[int, str], *, sabado_util: bool = False) -> date:
+    """A própria data, se for dia útil; senão, o dia útil anterior."""
+    d = _data(data)
+    while not _conta_como_util(d, ibge, sabado_util):
+        d -= timedelta(days=1)
+    return d
+
+
+def enesimo_dia_util(
+    ano: int, mes: int, n: int, ibge: Union[int, str], *, sabado_util: bool = False
+) -> date:
+    """O n-ésimo dia útil do mês (n = 1, 2, ...), ou contado do fim com n negativo (-1 = último).
+
+    Ex.: quinto dia útil para pagar o salário (CLT, art. 459), em que o sábado conta como útil:
+    enesimo_dia_util(2026, 2, 5, 3550308, sabado_util=True).
+    Lança ValueError se o mês não tiver tantos dias úteis.
+    """
+    if n == 0:
+        raise ValueError("n deve ser diferente de zero")
+    if not 1 <= mes <= 12:
+        raise ValueError(f"Mês inválido: {mes}")
+    inicio = date(ano, mes, 1)
+    fim = (date(ano + 1, 1, 1) if mes == 12 else date(ano, mes + 1, 1)) - timedelta(days=1)
+    lista = listar_dias_uteis(inicio, fim, ibge, sabado_util=sabado_util)
+    if abs(n) > len(lista):
+        raise ValueError(f"{ano}-{mes:02d} tem só {len(lista)} dias úteis")
+    return lista[n - 1] if n > 0 else lista[n]
