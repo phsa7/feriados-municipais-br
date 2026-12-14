@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 4305108,
+  "municipio": "Caxias do Sul",
+  "uf": "RS",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 7.970/2015, art. 1º",
+        "url": "https://www.camaracaxias.rs.gov.br/noticias/index/10388",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-14",
+        "observacao": "Segundo a Câmara Municipal (notícia de 05/08/2015 sobre o PL 67/2015, que virou a Lei nº 7.970/2015), o art. 1º estabelece como feriados religiosos Sexta-Feira Santa, Festa do Corpo de Deus, Finados e N. S. de Caravaggio (26 de maio), atualizando a Lei nº 3.130/1987. O calendário 2026 do TRF4 cita a Lei 7.970/2015 para 26/05 e Corpus Christi."
+      }
+    },
+    {
+      "nome": "Nossa Senhora de Caravaggio",
+      "data": "05-26",
+      "fonte": {
+        "norma": "Lei Municipal nº 7.970/2015, art. 1º",
+        "url": "https://www.trf4.jus.br/trf4/controlador.php?acao=calendario_feriados_listar&selOrgao=2",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O calendário de feriados 2026 do TRF4 (Justiça Federal do RS) lista esta data em Caxias do Sul e cita a Lei Municipal nº 7.970/2015. Segundo a Câmara Municipal (PL 67/2015), o art. 1º dessa lei lista Sexta-Feira Santa, Corpo de Deus, Finados e N. S. de Caravaggio (26/05)."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 7.970/2015, art. 1º",
+        "url": "https://www.trf4.jus.br/trf4/controlador.php?acao=calendario_feriados_listar&selOrgao=2",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O calendário de feriados 2026 do TRF4 (Justiça Federal do RS) lista esta data em Caxias do Sul e cita a Lei Municipal nº 7.970/2015. Segundo a Câmara Municipal (PL 67/2015), o art. 1º dessa lei lista Sexta-Feira Santa, Corpo de Deus, Finados e N. S. de Caravaggio (26/05)."
+      }
+    }
+  ]
+}
