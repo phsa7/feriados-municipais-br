@@ -71,6 +71,23 @@ Every business-day function takes an optional last argument: `{ sabadoUtil: true
 
 Municipalities without data raise an error (`RangeError` in JS, `MunicipioSemDados` in Python) instead of silently returning national holidays only.
 
+### Optional days off (*pontos facultativos*)
+
+A *ponto facultativo* is not a holiday: each public body decides whether to open. They are **off by default** and never appear in `feriados()`. The federal ones (Carnival, Ash Wednesday until 2 p.m., Corpus Christi, Public Servant Day, Christmas Eve and New Year's Eve afternoons, etc.) come from the yearly Ministry of Management (MGI) ordinance in the Diário Oficial da União, cited as the source of each date, in [`data/pontos-facultativos/federal.json`](data/pontos-facultativos/federal.json). They apply to the federal public administration; states, cities and companies follow their own rules.
+
+```js
+pontosFacultativos(2026);                                          // [{ data: '2026-02-16', nome: 'Carnaval', periodo: null, ... }, ...]
+ehDiaUtil('2026-02-16', 3550308, { pontosFacultativos: true });    // false (default: true)
+ehDiaUtil('2026-02-18', 3550308, { pontosFacultativos: 'integral' }); // true: half days still count
+```
+
+```python
+pontos_facultativos(2026)
+eh_dia_util("2026-02-16", 3550308, pontos_facultativos=True)       # False
+```
+
+The option works in every business-day function and combines with `sabadoUtil`. Years without data raise an error instead of answering wrong; `anosComPontosFacultativos()` / `anos_com_pontos_facultativos()` lists the available years.
+
 ### `holidays` (Python) and `date-holidays` (JS) integration
 
 Already using one of these libraries? Add a city's holidays without switching.
@@ -132,7 +149,7 @@ Fixed holidays use `data` (`MM-DD`); movable ones use `pascoa` (days relative to
 
 - Municipal holidays defined by law are included, including Good Friday when the municipal law declares it (Federal Law 9.093/1995).
 - The libraries combine **national**, **state** and **municipal** holidays. State holidays are being added state by state.
-- Optional days off (*pontos facultativos*) are not included.
+- Optional days off (*pontos facultativos*) are not holidays and are off by default. The federal ones can be turned on as an option (see below).
 
 ## Contributing
 

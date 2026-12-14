@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/phsa7/feriados-municipais-br/schema/pontos-facultativos.schema.json",
+  "title": "Pontos facultativos de uma esfera de governo, ano a ano",
+  "description": "Ponto facultativo não é feriado: o órgão público decide se abre. As datas mudam todo ano e vêm de um ato publicado para aquele ano (portaria ou decreto), por isso ficam em datas completas, agrupadas por ano.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["esfera", "abrangencia", "anos"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "esfera": { "enum": ["federal"], "description": "Por enquanto só os pontos facultativos federais" },
+    "abrangencia": { "type": "string", "description": "A quem o ato se aplica" },
+    "anos": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/ano" }
+    }
+  },
+  "$defs": {
+    "ano": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ano", "fonte", "pontos"],
+      "properties": {
+        "ano": { "type": "integer", "minimum": 2000 },
+        "fonte": { "$ref": "municipio.schema.json#/$defs/fonte", "description": "Ato que fixa os pontos facultativos do ano" },
+        "pontos": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/ponto" } }
+      }
+    },
+    "ponto": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["data", "nome"],
+      "properties": {
+        "data": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "AAAA-MM-DD, no mesmo ano do grupo" },
+        "nome": { "type": "string", "minLength": 3 },
+        "periodo": { "$ref": "#/$defs/periodo" },
+        "fonte": { "$ref": "municipio.schema.json#/$defs/fonte", "description": "Só quando a data vem de um ato diferente do ato do ano, ex.: uma portaria que alterou a original" }
+      }
+    },
+    "periodo": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Sem este campo, o ponto facultativo vale o dia inteiro. { \"ate\": \"14:00\" } = até as 14h (expediente começa às 14h); { \"apos\": \"13:00\" } = a partir das 13h.",
+      "minProperties": 1,
+      "maxProperties": 1,
+      "properties": {
+        "ate": { "type": "string", "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$" },
+        "apos": { "type": "string", "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$" }
+      }
+    }
+  }
+}

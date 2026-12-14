@@ -1,0 +1,77 @@
+{
+  "$schema": "../../schema/pontos-facultativos.schema.json",
+  "esfera": "federal",
+  "abrangencia": "Administração pública federal direta, autárquica e fundacional. Estados, municípios e empresas privadas seguem as próprias regras.",
+  "anos": [
+    {
+      "ano": 2024,
+      "fonte": {
+        "norma": "Portaria MGI nº 8.617, de 26 de dezembro de 2023 (DOU de 28/12/2023, Seção 1, p. 148)",
+        "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-sudeste/hc-ufu/acesso-a-informacao/institucional/calendariogovernofederal2024.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Cópia da página do DOU publicada pela Ebserh."
+      },
+      "pontos": [
+        { "data": "2024-02-12", "nome": "Carnaval" },
+        { "data": "2024-02-13", "nome": "Carnaval" },
+        { "data": "2024-02-14", "nome": "Quarta-feira de Cinzas", "periodo": { "ate": "14:00" } },
+        { "data": "2024-05-30", "nome": "Corpus Christi" },
+        { "data": "2024-05-31", "nome": "Ponto facultativo após Corpus Christi" },
+        { "data": "2024-10-28", "nome": "Dia do Servidor Público federal" },
+        { "data": "2024-12-24", "nome": "Véspera de Natal", "periodo": { "apos": "14:00" } },
+        { "data": "2024-12-31", "nome": "Véspera de Ano Novo", "periodo": { "apos": "14:00" } }
+      ]
+    },
+    {
+      "ano": 2025,
+      "fonte": {
+        "norma": "Portaria MGI nº 9.783, de 27 de dezembro de 2024 (DOU de 30/12/2024)",
+        "url": "https://www.in.gov.br/en/web/dou/-/portaria-mgi-n-9.783-de-27-de-dezembro-de-2024-604395869",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Fica de fora o 2 de maio (Portaria MGI nº 3.197/2025), que só valeu onde estado ou município também decretou ponto facultativo."
+      },
+      "pontos": [
+        { "data": "2025-03-03", "nome": "Carnaval" },
+        { "data": "2025-03-04", "nome": "Carnaval" },
+        { "data": "2025-03-05", "nome": "Quarta-feira de Cinzas", "periodo": { "ate": "14:00" } },
+        { "data": "2025-06-19", "nome": "Corpus Christi" },
+        { "data": "2025-06-20", "nome": "Ponto facultativo após Corpus Christi" },
+        { "data": "2025-10-27", "nome": "Dia do Servidor Público federal (28/10, comemorado em 27/10)" },
+        { "data": "2025-12-24", "nome": "Véspera de Natal", "periodo": { "apos": "13:00" } },
+        { "data": "2025-12-31", "nome": "Véspera de Ano Novo", "periodo": { "apos": "13:00" } }
+      ]
+    },
+    {
+      "ano": 2026,
+      "fonte": {
+        "norma": "Portaria MGI nº 11.460, de 29 de dezembro de 2025 (DOU de 30/12/2025, Seção 1, p. 59)",
+        "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-11.460-de-29-de-dezembro-de-2025-678388627",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14"
+      },
+      "pontos": [
+        { "data": "2026-02-16", "nome": "Carnaval" },
+        { "data": "2026-02-17", "nome": "Carnaval" },
+        { "data": "2026-02-18", "nome": "Quarta-feira de Cinzas", "periodo": { "ate": "14:00" } },
+        { "data": "2026-04-20", "nome": "Ponto facultativo antes de Tiradentes" },
+        { "data": "2026-06-04", "nome": "Corpus Christi" },
+        { "data": "2026-06-05", "nome": "Ponto facultativo após Corpus Christi" },
+        {
+          "data": "2026-10-30",
+          "nome": "Dia do Servidor Público federal (28/10, comemorado em 30/10)",
+          "fonte": {
+            "norma": "Portaria MGI nº 8.821, de 26 de outubro de 2026 (DOU de 27/10/2026, Seção 1, p. 42), que altera a Portaria MGI nº 11.460/2025",
+            "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/outubro/ponto-facultativo-do-dia-do-servidor-publico-sera-transferido-para-30-de-outubro",
+            "verificacao": "documento_oficial",
+            "consultado_em": "2026-12-14",
+            "observacao": "A portaria original marcava o ponto facultativo em 28/10; a alteração o passou para 30/10."
+          }
+        },
+        { "data": "2026-12-24", "nome": "Véspera de Natal", "periodo": { "apos": "13:00" } },
+        { "data": "2026-12-31", "nome": "Véspera de Ano Novo", "periodo": { "apos": "13:00" } }
+      ]
+    }
+  ]
+}

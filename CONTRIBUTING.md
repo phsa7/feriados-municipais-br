@@ -119,6 +119,10 @@ Dicas de busca:
 
 Cada UF tem um arquivo `data/estados/UF.json` (ex.: [`data/estados/SP.json`](data/estados/SP.json)), no mesmo formato dos municípios, trocando `ibge` e `municipio` por `uf` e `estado` (nome por extenso). Normalmente é a data magna do estado, definida em lei estadual. A fonte ideal é o site da Assembleia Legislativa (`.leg.br` ou `al.XX.gov.br`).
 
+## Pontos facultativos federais
+
+Ficam em [`data/pontos-facultativos/federal.json`](data/pontos-facultativos/federal.json), um bloco por ano, com datas completas (`AAAA-MM-DD`), porque mudam todo ano. A fonte é a portaria do Ministério da Gestão (MGI) publicada no Diário Oficial da União (`in.gov.br`), normalmente em dezembro do ano anterior. Para meio período use `"periodo": { "ate": "14:00" }` ou `"periodo": { "apos": "13:00" }`. Se uma portaria posterior mudar uma data, troque a data e ponha a portaria nova no campo `fonte` do próprio ponto. Pontos facultativos que só valem em alguns lugares ficam de fora (cite-os na `observacao` do ano). O schema está em [schema/pontos-facultativos.schema.json](schema/pontos-facultativos.schema.json).
+
 ## Outras formas de ajudar
 
 - **Melhorar uma fonte.** Veja [Melhorar uma fonte, passo a passo](#melhorar-uma-fonte-passo-a-passo).

@@ -106,19 +106,80 @@ function validarFeriados(doc, rel, erro) {
     if (vistos.has(chave)) erro(`${onde}: feriado repetido na mesma data`);
     vistos.add(chave);
 
-    const fonte = f.fonte;
-    if (typeof fonte !== 'object' || fonte === null) return erro(`${onde}: "fonte" é obrigatória (norma, url, verificacao, consultado_em)`);
-    extras(fonte, CHAVES_FONTE, `${onde}.fonte`, erro);
-    texto(fonte.norma, 'norma', `${onde}.fonte`, erro);
-    texto(fonte.observacao, 'observacao', `${onde}.fonte`, erro);
-    if (problemasUrl(fonte.url).length === 0 && !dominioPermitido(fonte.url)) {
-      avisos.push(`${rel}: ${onde}: fonte em domínio fora da lista permitida (${new URL(fonte.url).hostname}); confira a lei em site oficial`);
-    }
-    if (typeof fonte.norma !== 'string' || fonte.norma.trim().length < 5) erro(`${onde}: "fonte.norma" deve citar a lei, ex.: "Lei nº 1.234, de 1º de janeiro de 2000"`);
-    for (const problema of problemasUrl(fonte.url)) erro(`${onde}: "fonte.url" ${problema}`);
-    if (!VERIFICACOES.has(fonte.verificacao)) erro(`${onde}: "fonte.verificacao" deve ser texto_da_lei, documento_oficial ou secundaria`);
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(fonte.consultado_em)) || Number.isNaN(Date.parse(fonte.consultado_em))) erro(`${onde}: "fonte.consultado_em" deve ser uma data AAAA-MM-DD`);
-    if ('observacao' in fonte && typeof fonte.observacao !== 'string') erro(`${onde}: "fonte.observacao" deve ser texto`);
+    validarFonte(f.fonte, onde, rel, erro);
+  });
+}
+
+function validarFonte(fonte, onde, rel, erro) {
+  if (typeof fonte !== 'object' || fonte === null) return erro(`${onde}: "fonte" é obrigatória (norma, url, verificacao, consultado_em)`);
+  extras(fonte, CHAVES_FONTE, `${onde}.fonte`, erro);
+  texto(fonte.norma, 'norma', `${onde}.fonte`, erro);
+  texto(fonte.observacao, 'observacao', `${onde}.fonte`, erro);
+  if (problemasUrl(fonte.url).length === 0 && !dominioPermitido(fonte.url)) {
+    avisos.push(`${rel}: ${onde}: fonte em domínio fora da lista permitida (${new URL(fonte.url).hostname}); confira a lei em site oficial`);
+  }
+  if (typeof fonte.norma !== 'string' || fonte.norma.trim().length < 5) erro(`${onde}: "fonte.norma" deve citar a lei, ex.: "Lei nº 1.234, de 1º de janeiro de 2000"`);
+  for (const problema of problemasUrl(fonte.url)) erro(`${onde}: "fonte.url" ${problema}`);
+  if (!VERIFICACOES.has(fonte.verificacao)) erro(`${onde}: "fonte.verificacao" deve ser texto_da_lei, documento_oficial ou secundaria`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(fonte.consultado_em)) || Number.isNaN(Date.parse(fonte.consultado_em))) erro(`${onde}: "fonte.consultado_em" deve ser uma data AAAA-MM-DD`);
+  if ('observacao' in fonte && typeof fonte.observacao !== 'string') erro(`${onde}: "fonte.observacao" deve ser texto`);
+}
+
+// Pontos facultativos: data/pontos-facultativos/federal.json (datas completas, agrupadas por ano).
+const DIR_PONTOS = join(ROOT, 'data', 'pontos-facultativos');
+const ESFERAS_PONTOS = new Set(['federal']);
+const CHAVES_PONTOS = new Set(['$schema', 'esfera', 'abrangencia', 'anos']);
+const CHAVES_ANO = new Set(['ano', 'fonte', 'pontos']);
+const CHAVES_PONTO = new Set(['data', 'nome', 'periodo', 'fonte']);
+const HORA = /^([01][0-9]|2[0-3]):[0-5][0-9]$/;
+const arquivosPontos = existsSync(DIR_PONTOS) ? readdirSync(DIR_PONTOS).sort() : [];
+for (const nome of arquivosPontos) {
+  const caminho = join(DIR_PONTOS, nome);
+  const rel = relative(ROOT, caminho);
+  const erro = (msg) => erros.push(`${rel}: ${msg}`);
+  const m = /^([a-z]+)\.json$/.exec(nome);
+  if (!m || !ESFERAS_PONTOS.has(m[1])) { erro('por enquanto só existe data/pontos-facultativos/federal.json'); continue; }
+  let doc;
+  try { doc = JSON.parse(readFileSync(caminho, 'utf8')); } catch (e) { erro(`JSON inválido (${e.message})`); continue; }
+  if (typeof doc !== 'object' || doc === null || Array.isArray(doc)) { erro('o arquivo deve conter um objeto'); continue; }
+  extras(doc, CHAVES_PONTOS, 'raiz', erro);
+  if (doc.esfera !== m[1]) erro(`"esfera" deve ser "${m[1]}"`);
+  if (typeof doc.abrangencia !== 'string' || doc.abrangencia.length < 5) erro('"abrangencia" é obrigatória');
+  else if (doc.abrangencia.length > LIMITES.observacao || PROIBIDOS.test(doc.abrangencia)) erro('"abrangencia" é longa demais ou tem caracteres não permitidos');
+  if (!Array.isArray(doc.anos) || doc.anos.length === 0) { erro('"anos" deve ser uma lista com pelo menos um ano'); continue; }
+  const anosVistos = new Set();
+  doc.anos.forEach((a, i) => {
+    const ondeAno = `anos[${i}]${a && a.ano ? ` (${a.ano})` : ''}`;
+    if (typeof a !== 'object' || a === null) return erro(`${ondeAno}: deve ser um objeto`);
+    extras(a, CHAVES_ANO, ondeAno, erro);
+    if (!Number.isInteger(a.ano) || a.ano < 2000) return erro(`${ondeAno}: "ano" deve ser um ano`);
+    if (anosVistos.has(a.ano)) erro(`${ondeAno}: ano repetido`);
+    if (i > 0 && a.ano < doc.anos[i - 1].ano) erro(`${ondeAno}: os anos devem estar em ordem crescente`);
+    anosVistos.add(a.ano);
+    validarFonte(a.fonte, ondeAno, rel, erro);
+    if (!Array.isArray(a.pontos) || a.pontos.length === 0) return erro(`${ondeAno}: "pontos" deve ser uma lista com pelo menos um ponto facultativo`);
+    const datas = new Set();
+    a.pontos.forEach((p, j) => {
+      const onde = `${ondeAno}.pontos[${j}]${p && p.nome ? ` (${p.nome})` : ''}`;
+      if (typeof p !== 'object' || p === null) return erro(`${onde}: deve ser um objeto`);
+      extras(p, CHAVES_PONTO, onde, erro);
+      texto(p.nome, 'nome', onde, erro);
+      if (typeof p.nome !== 'string' || p.nome.trim().length < 3) erro(`${onde}: "nome" é obrigatório`);
+      const d = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(p.data));
+      if (!d || +d[2] < 1 || +d[2] > 12 || +d[3] < 1 || +d[3] > new Date(Date.UTC(+d[1], +d[2], 0)).getUTCDate()) erro(`${onde}: "data" deve ser uma data válida AAAA-MM-DD`);
+      else if (+d[1] !== a.ano) erro(`${onde}: "data" deve ser do ano ${a.ano}`);
+      if (datas.has(p.data)) erro(`${onde}: data repetida`);
+      if (j > 0 && String(p.data) < String(a.pontos[j - 1].data)) erro(`${onde}: os pontos devem estar em ordem de data`);
+      datas.add(p.data);
+      if ('periodo' in p) {
+        const per = p.periodo;
+        const chaves = per && typeof per === 'object' && !Array.isArray(per) ? Object.keys(per) : [];
+        if (chaves.length !== 1 || !['ate', 'apos'].includes(chaves[0]) || !HORA.test(String(per[chaves[0]]))) {
+          erro(`${onde}: "periodo" deve ser { "ate": "HH:MM" } ou { "apos": "HH:MM" }`);
+        }
+      }
+      if ('fonte' in p) validarFonte(p.fonte, onde, rel, erro);
+    });
   });
 }
 
@@ -131,4 +192,4 @@ if (erros.length) {
   if (process.env.GITHUB_ACTIONS) for (const e of erros) console.log(`::error::${e}`);
   process.exit(1);
 }
-console.log(`OK: ${arquivos.length} município(s) e ${estados.length} estado(s) válidos.`);
+console.log(`OK: ${arquivos.length} município(s), ${estados.length} estado(s) e ${arquivosPontos.length} arquivo(s) de pontos facultativos válidos.`);

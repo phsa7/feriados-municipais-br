@@ -77,6 +77,40 @@ enesimo_dia_util(2026, 5, 5, 3550308, sabado_util=True)   # date(2026, 5, 7)
 
 A opção `sabadoUtil` (JS) / `sabado_util=True` (Python) vale para todas as funções de dia útil e faz o sábado contar como dia útil, como na regra do quinto dia útil do salário ([Instrução Normativa SRT nº 1/1989](https://www.normasbrasil.com.br/norma/instrucao-normativa-1-1989_73538.html)). O padrão é segunda a sexta.
 
+### Pontos facultativos (opcional)
+
+Ponto facultativo não é feriado: o órgão público decide se abre. Por isso, **por padrão eles não entram** em `feriados()` nem nas contas de dia útil. Quem precisa deles (RH de órgão público, sistemas jurídicos, quem atende o governo federal) liga a opção.
+
+Por enquanto a base traz os **pontos facultativos federais** (Carnaval, Quarta-feira de Cinzas até as 14h, Corpus Christi, Dia do Servidor, vésperas de Natal e Ano Novo etc.), tirados da portaria anual do Ministério da Gestão (MGI) publicada no Diário Oficial da União, com a portaria como fonte de cada data. Eles valem para a administração pública federal; estados, municípios e empresas seguem as próprias regras. Os dados ficam em [`data/pontos-facultativos/federal.json`](https://github.com/phsa7/feriados-municipais-br/blob/main/data/pontos-facultativos/federal.json).
+
+```js
+import { pontosFacultativos, ehDiaUtil, diasUteis } from 'feriados-municipais-br';
+
+pontosFacultativos(2026);
+// [{ data: '2026-02-16', nome: 'Carnaval', esfera: 'federal', tipo: 'ponto_facultativo', periodo: null,
+//    fonte: { norma: 'Portaria MGI nº 11.460, de 29 de dezembro de 2025 ...', url: 'https://www.in.gov.br/...' } },
+//  { data: '2026-02-18', nome: 'Quarta-feira de Cinzas', periodo: { ate: '14:00' }, ... }, ...]
+
+ehDiaUtil('2026-02-16', 3550308);                                   // true (padrão)
+ehDiaUtil('2026-02-16', 3550308, { pontosFacultativos: true });     // false
+diasUteis('2026-02-01', '2026-02-28', 3550308, { pontosFacultativos: true });       // 17 (em vez de 20)
+ehDiaUtil('2026-02-18', 3550308, { pontosFacultativos: 'integral' });              // true (meio período conta)
+```
+
+```python
+from feriados_municipais_br import pontos_facultativos, eh_dia_util
+
+pontos_facultativos(2026)
+eh_dia_util("2026-02-16", 3550308, pontos_facultativos=True)        # False
+eh_dia_util("2026-02-18", 3550308, pontos_facultativos="integral")  # True
+```
+
+- `pontosFacultativos: true` (ou `'todos'`): nenhum ponto facultativo conta como dia útil.
+- `pontosFacultativos: 'integral'`: só os de dia inteiro deixam de contar; os de meio período (Quarta-feira de Cinzas até as 14h, vésperas a partir das 13h) continuam dia útil.
+- A opção vale para todas as funções de dia útil e combina com `sabadoUtil`.
+- O governo publica a portaria de cada ano por volta de dezembro do ano anterior. Para um ano ainda sem dados, `pontosFacultativos(ano)` e a opção lançam erro em vez de responder errado; `anosComPontosFacultativos()` (`anos_com_pontos_facultativos()` em Python) lista os anos disponíveis.
+- Mudanças feitas depois da portaria (como a troca do Dia do Servidor de 2026 para 30/10) entram com a fonte da portaria que alterou. Os horários especiais em dias de jogos da Copa não são pontos facultativos e ficam de fora.
+
 ### Integração com `holidays` (Python) e `date-holidays` (JS)
 
 Já usa uma dessas bibliotecas? Acrescente os feriados da cidade sem trocar de biblioteca.
@@ -134,7 +168,7 @@ Feriados fixos usam `data` (`MM-DD`); móveis usam `pascoa` (dias em relação a
 
 - Entram feriados municipais definidos em lei, inclusive a Sexta-feira Santa quando a lei municipal a declara (Lei Federal nº 9.093/1995).
 - As bibliotecas somam feriados **nacionais**, **estaduais** e **municipais**. Os estaduais estão sendo cadastrados UF por UF: veja quais já existem com `estadosDisponiveis()` e ajude com o seu estado.
-- Pontos facultativos não entram.
+- Pontos facultativos não são feriados e ficam fora por padrão. Os federais podem ser ligados como opção (veja [Pontos facultativos](#pontos-facultativos-opcional)).
 
 ## Exemplos
 

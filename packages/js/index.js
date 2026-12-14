@@ -158,15 +158,66 @@ export function ehFeriado(data, ibge) {
   return datasFeriado(ibge, Number(d.slice(0, 4))).has(d);
 }
 
+// ---- Pontos facultativos (opcionais) ----
+// Ponto facultativo não é feriado: o órgão decide se abre. As datas vêm de um ato publicado
+// para cada ano (portaria federal), por isso só existem para os anos já cadastrados.
+
+/** Anos com pontos facultativos federais cadastrados, em ordem crescente. */
+export function anosComPontosFacultativos() {
+  return (base.pontos_facultativos?.federal?.anos ?? []).map((a) => a.ano);
+}
+
+/**
+ * Pontos facultativos federais de um ano (Carnaval, Quarta-feira de Cinzas, Corpus Christi,
+ * vésperas de Natal e Ano Novo etc.), em ordem de data. Lança erro se o ano ainda não tiver
+ * dados (veja anosComPontosFacultativos()).
+ */
+export function pontosFacultativos(ano) {
+  const fed = base.pontos_facultativos?.federal;
+  const a = fed?.anos.find((x) => x.ano === Number(ano));
+  if (!a) {
+    throw new RangeError(`Ainda não temos os pontos facultativos federais de ${ano}: o governo publica a portaria de cada ano por volta de dezembro do ano anterior. Contribua: https://github.com/phsa7/feriados-municipais-br`);
+  }
+  return a.pontos.map((p) => ({
+    data: p.data,
+    nome: p.nome,
+    esfera: 'federal',
+    tipo: 'ponto_facultativo',
+    periodo: p.periodo ? { ...p.periodo } : null,
+    fonte: p.fonte ?? a.fonte,
+  }));
+}
+
+const cachePontos = new Map();
+function datasPontoFacultativo(ano, modo) {
+  const chave = `${ano}:${modo}`;
+  if (!cachePontos.has(chave)) {
+    const lista = pontosFacultativos(ano).filter((p) => modo === 'todos' || p.periodo === null);
+    cachePontos.set(chave, new Set(lista.map((p) => p.data)));
+  }
+  return cachePontos.get(chave);
+}
+
+function modoPontos(valor) {
+  if (valor === undefined || valor === false) return null;
+  if (valor === true || valor === 'todos') return 'todos';
+  if (valor === 'integral') return 'integral';
+  throw new TypeError("pontosFacultativos deve ser true, false, 'todos' ou 'integral'");
+}
+
 /**
  * Decide se um dia conta como útil. É o único lugar com essa regra: as funções de dia útil
  * abaixo passam por aqui, e novas opções entram só neste ponto.
- * Opções: sabadoUtil (sábado conta como dia útil; padrão false).
+ * Opções: sabadoUtil (sábado conta como dia útil; padrão false) e pontosFacultativos
+ * (true ou 'todos' = pontos facultativos federais não contam como dia útil; 'integral' = só os
+ * de dia inteiro não contam, e os de meio período, como a Quarta-feira de Cinzas, contam; padrão false).
  */
 function contaComoUtil(d, ibge, opcoes = {}) {
   const s = diaDaSemana(d);
   if (s === 0 || (s === 6 && !opcoes.sabadoUtil)) return false;
-  return !ehFeriado(d, ibge);
+  if (ehFeriado(d, ibge)) return false;
+  const modo = modoPontos(opcoes.pontosFacultativos);
+  return !(modo && datasPontoFacultativo(Number(d.slice(0, 4)), modo).has(d));
 }
 
 /**

@@ -17,8 +17,15 @@ for (const nome of existsSync(dirEstados) ? readdirSync(dirEstados).sort() : [])
   const { $schema, ...doc } = JSON.parse(readFileSync(join(dirEstados, nome), 'utf8'));
   estados[doc.uf] = doc;
 }
+// Pontos facultativos (opcionais): data/pontos-facultativos/<esfera>.json
+const pontos_facultativos = {};
+const dirPontos = join(ROOT, 'data', 'pontos-facultativos');
+for (const nome of existsSync(dirPontos) ? readdirSync(dirPontos).sort() : []) {
+  const { $schema, ...doc } = JSON.parse(readFileSync(join(dirPontos, nome), 'utf8'));
+  pontos_facultativos[doc.esfera] = doc;
+}
 const versao = JSON.parse(readFileSync(join(ROOT, 'packages', 'js', 'package.json'), 'utf8')).version;
-const pacote = { versao_dados: versao, licenca: 'CC0-1.0', fonte: 'https://github.com/phsa7/feriados-municipais-br', estados, municipios };
+const pacote = { versao_dados: versao, licenca: 'CC0-1.0', fonte: 'https://github.com/phsa7/feriados-municipais-br', estados, municipios, pontos_facultativos };
 const json = JSON.stringify(pacote);
 
 const dist = join(ROOT, 'dist');
@@ -27,6 +34,8 @@ mkdirSync(join(dist, 'api', 'v1', 'municipios'), { recursive: true });
 mkdirSync(join(dist, 'api', 'v1', 'estados'), { recursive: true });
 for (const doc of Object.values(estados)) writeFileSync(join(dist, 'api', 'v1', 'estados', `${doc.uf}.json`), JSON.stringify(doc));
 writeFileSync(join(dist, 'feriados.json'), json);
+mkdirSync(join(dist, 'api', 'v1', 'pontos-facultativos'), { recursive: true });
+for (const doc of Object.values(pontos_facultativos)) writeFileSync(join(dist, 'api', 'v1', 'pontos-facultativos', `${doc.esfera}.json`), JSON.stringify(doc));
 writeFileSync(join(dist, 'api', 'v1', 'municipios.json'), JSON.stringify(
   Object.values(municipios).map(({ ibge, municipio, uf, feriados }) => ({ ibge, municipio, uf, feriados: feriados.length })),
 ));

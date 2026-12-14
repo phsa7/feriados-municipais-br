@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 from datetime import date, timedelta
 from functools import lru_cache
 from importlib.resources import files
-from typing import Any, Dict, List, Optional, Union
+from typing import Any, Dict, List, Literal, Optional, Union
 
 __all__ = [
     "Feriado",
@@ -29,6 +29,10 @@ __all__ = [
     "proximo_dia_util",
     "dia_util_anterior",
     "enesimo_dia_util",
+    "PontoFacultativo",
+    "PontosFacultativosSemDados",
+    "pontos_facultativos",
+    "anos_com_pontos_facultativos",
     "VERSAO_DADOS",
 ]
 
@@ -214,72 +218,153 @@ def eh_feriado(data: Data, ibge: Union[int, str]) -> bool:
     return d in _datas_feriado(int(ibge), d.year)
 
 
-def _conta_como_util(d: date, ibge: Union[int, str], sabado_util: bool = False) -> bool:
+# ---- Pontos facultativos (opcionais) ----
+# Ponto facultativo não é feriado: o órgão decide se abre. As datas vêm de um ato publicado
+# para cada ano (portaria federal), por isso só existem para os anos já cadastrados.
+
+
+class PontosFacultativosSemDados(LookupError):
+    """O ano ainda não tem pontos facultativos cadastrados."""
+
+
+@dataclass(frozen=True)
+class PontoFacultativo:
+    data: date
+    nome: str
+    esfera: str  # "federal"
+    # None = dia inteiro; {"ate": "14:00"} = até as 14h; {"apos": "13:00"} = a partir das 13h.
+    periodo: Optional[Dict[str, str]] = field(default=None, compare=False, hash=False)
+    fonte: Dict[str, str] = field(default_factory=dict, compare=False, hash=False)
+    tipo: str = "ponto_facultativo"
+
+
+def anos_com_pontos_facultativos() -> List[int]:
+    """Anos com pontos facultativos federais cadastrados, em ordem crescente."""
+    fed = _BASE.get("pontos_facultativos", {}).get("federal")
+    return [a["ano"] for a in fed["anos"]] if fed else []
+
+
+def pontos_facultativos(ano: int) -> List[PontoFacultativo]:
+    """Pontos facultativos federais do ano (Carnaval, Quarta-feira de Cinzas, Corpus Christi,
+    vésperas de Natal e Ano Novo etc.), em ordem de data.
+
+    Lança PontosFacultativosSemDados se o ano ainda não tiver dados
+    (veja anos_com_pontos_facultativos()).
+    """
+    fed = _BASE.get("pontos_facultativos", {}).get("federal") or {"anos": []}
+    for a in fed["anos"]:
+        if a["ano"] == int(ano):
+            return [
+                PontoFacultativo(
+                    date.fromisoformat(p["data"]),
+                    p["nome"],
+                    "federal",
+                    dict(p["periodo"]) if "periodo" in p else None,
+                    p.get("fonte", a["fonte"]),
+                )
+                for p in a["pontos"]
+            ]
+    raise PontosFacultativosSemDados(
+        f"Ainda não temos os pontos facultativos federais de {ano}: o governo publica a portaria "
+        "de cada ano por volta de dezembro do ano anterior. "
+        "Contribua: https://github.com/phsa7/feriados-municipais-br"
+    )
+
+
+OpcaoPontos = Union[bool, Literal["todos", "integral"]]
+
+
+@lru_cache(maxsize=64)
+def _datas_ponto_facultativo(ano: int, modo: str) -> frozenset:
+    return frozenset(
+        p.data for p in pontos_facultativos(ano) if modo == "todos" or p.periodo is None
+    )
+
+
+def _modo_pontos(valor: OpcaoPontos) -> Optional[str]:
+    if valor is False or valor is None:
+        return None
+    if valor is True or valor == "todos":
+        return "todos"
+    if valor == "integral":
+        return "integral"
+    raise ValueError("pontos_facultativos deve ser True, False, 'todos' ou 'integral'")
+
+
+def _conta_como_util(
+    d: date, ibge: Union[int, str], sabado_util: bool = False, pontos_facultativos: OpcaoPontos = False
+) -> bool:
     """Decide se um dia conta como útil.
 
     É o único lugar com essa regra: as funções de dia útil passam por aqui,
     e novas opções entram só neste ponto.
+    pontos_facultativos: True ou "todos" = pontos facultativos federais não contam como dia útil;
+    "integral" = só os de dia inteiro não contam (os de meio período, como a Quarta-feira de
+    Cinzas, contam); False (padrão) = todos contam.
     """
     dia = d.weekday()
     if dia == 6 or (dia == 5 and not sabado_util):
         return False
-    return not eh_feriado(d, ibge)
+    if eh_feriado(d, ibge):
+        return False
+    modo = _modo_pontos(pontos_facultativos)
+    return not (modo and d in _datas_ponto_facultativo(d.year, modo))
 
 
-def eh_dia_util(data: Data, ibge: Union[int, str], *, sabado_util: bool = False) -> bool:
+def eh_dia_util(data: Data, ibge: Union[int, str], *, sabado_util: bool = False, pontos_facultativos: OpcaoPontos = False) -> bool:
     """True se a data é dia útil: de segunda a sexta (ou também sábado, com sabado_util=True)
     e não é feriado nacional, estadual ou municipal."""
-    return _conta_como_util(_data(data), ibge, sabado_util)
+    return _conta_como_util(_data(data), ibge, sabado_util, pontos_facultativos)
 
 
 def listar_dias_uteis(
-    inicio: Data, fim: Data, ibge: Union[int, str], *, sabado_util: bool = False
+    inicio: Data, fim: Data, ibge: Union[int, str], *, sabado_util: bool = False, pontos_facultativos: OpcaoPontos = False
 ) -> List[date]:
     """Lista dos dias úteis entre inicio e fim, incluindo as duas pontas."""
     d, f = _data(inicio), _data(fim)
     lista = []
     while d <= f:
-        if _conta_como_util(d, ibge, sabado_util):
+        if _conta_como_util(d, ibge, sabado_util, pontos_facultativos):
             lista.append(d)
         d += timedelta(days=1)
     return lista
 
 
-def dias_uteis(inicio: Data, fim: Data, ibge: Union[int, str], *, sabado_util: bool = False) -> int:
+def dias_uteis(inicio: Data, fim: Data, ibge: Union[int, str], *, sabado_util: bool = False, pontos_facultativos: OpcaoPontos = False) -> int:
     """Quantidade de dias úteis entre inicio e fim, incluindo as duas pontas."""
-    return len(listar_dias_uteis(inicio, fim, ibge, sabado_util=sabado_util))
+    return len(listar_dias_uteis(inicio, fim, ibge, sabado_util=sabado_util, pontos_facultativos=pontos_facultativos))
 
 
-def somar_dias_uteis(data: Data, n: int, ibge: Union[int, str], *, sabado_util: bool = False) -> date:
+def somar_dias_uteis(data: Data, n: int, ibge: Union[int, str], *, sabado_util: bool = False, pontos_facultativos: OpcaoPontos = False) -> date:
     """Soma (ou subtrai, se negativo) n dias úteis a partir da data."""
     d = _data(data)
     passo = timedelta(days=-1 if n < 0 else 1)
     faltam = abs(n)
     while faltam > 0:
         d += passo
-        if _conta_como_util(d, ibge, sabado_util):
+        if _conta_como_util(d, ibge, sabado_util, pontos_facultativos):
             faltam -= 1
     return d
 
 
-def proximo_dia_util(data: Data, ibge: Union[int, str], *, sabado_util: bool = False) -> date:
+def proximo_dia_util(data: Data, ibge: Union[int, str], *, sabado_util: bool = False, pontos_facultativos: OpcaoPontos = False) -> date:
     """A própria data, se for dia útil; senão, o próximo dia útil."""
     d = _data(data)
-    while not _conta_como_util(d, ibge, sabado_util):
+    while not _conta_como_util(d, ibge, sabado_util, pontos_facultativos):
         d += timedelta(days=1)
     return d
 
 
-def dia_util_anterior(data: Data, ibge: Union[int, str], *, sabado_util: bool = False) -> date:
+def dia_util_anterior(data: Data, ibge: Union[int, str], *, sabado_util: bool = False, pontos_facultativos: OpcaoPontos = False) -> date:
     """A própria data, se for dia útil; senão, o dia útil anterior."""
     d = _data(data)
-    while not _conta_como_util(d, ibge, sabado_util):
+    while not _conta_como_util(d, ibge, sabado_util, pontos_facultativos):
         d -= timedelta(days=1)
     return d
 
 
 def enesimo_dia_util(
-    ano: int, mes: int, n: int, ibge: Union[int, str], *, sabado_util: bool = False
+    ano: int, mes: int, n: int, ibge: Union[int, str], *, sabado_util: bool = False, pontos_facultativos: OpcaoPontos = False
 ) -> date:
     """O n-ésimo dia útil do mês (n = 1, 2, ...), ou contado do fim com n negativo (-1 = último).
 
@@ -293,7 +378,7 @@ def enesimo_dia_util(
         raise ValueError(f"Mês inválido: {mes}")
     inicio = date(ano, mes, 1)
     fim = (date(ano + 1, 1, 1) if mes == 12 else date(ano, mes + 1, 1)) - timedelta(days=1)
-    lista = listar_dias_uteis(inicio, fim, ibge, sabado_util=sabado_util)
+    lista = listar_dias_uteis(inicio, fim, ibge, sabado_util=sabado_util, pontos_facultativos=pontos_facultativos)
     if abs(n) > len(lista):
         raise ValueError(f"{ano}-{mes:02d} tem só {len(lista)} dias úteis")
     return lista[n - 1] if n > 0 else lista[n]
