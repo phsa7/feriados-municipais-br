@@ -74,5 +74,5 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: node scripts/build.mjs
-      - run: pip install pytest ./packages/python
+      - run: pip install pytest "./packages/python[holidays]"
       - run: pytest packages/python/tests -q

@@ -65,6 +65,36 @@ The function names are in Portuguese:
 
 Municipalities without data raise an error (`RangeError` in JS, `MunicipioSemDados` in Python) instead of silently returning national holidays only.
 
+### `holidays` (Python) and `date-holidays` (JS) integration
+
+Already using one of these libraries? Add a city's holidays without switching.
+
+```python
+# pip install "feriados-municipais-brasil[holidays]"
+from feriados_municipais_br.integracoes import holidays_municipio
+
+sp = holidays_municipio(3550308)          # holidays Brazil(subdiv="SP") + city holidays
+"2026-01-25" in sp                        # True (São Paulo anniversary)
+```
+
+It is a regular `holidays` object: works with pandas (`CustomBusinessDay(holidays=...)`), `numpy.busday_offset` and anything that accepts `holidays`. Years are computed on demand.
+
+```js
+// npm install date-holidays feriados-municipais-br
+import Holidays from 'date-holidays';
+import { adicionarAoDateHolidays } from 'feriados-municipais-br/date-holidays';
+
+const hd = new Holidays('BR', 'SP');
+adicionarAoDateHolidays(hd, 3550308);     // ['01-25', 'easter 60', ...] rules added
+hd.isHoliday(new Date('2026-01-25T12:00:00-03:00'));
+```
+
+Holidays the library already has as public on the same day are kept; the rest are added, with the law from this dataset as the source.
+
+### Subscribe to a calendar (.ics)
+
+Every municipality has a calendar at `https://phsa7.github.io/feriados-municipais-br/api/v1/calendario/{ibge}.ics` with national, state and municipal holidays from last year to two years ahead, and the law for each one in the description. In Google Calendar: **Other calendars > + > From URL** and paste the address (e.g. [São Paulo](https://phsa7.github.io/feriados-municipais-br/api/v1/calendario/3550308.ics)). Outlook and Apple Calendar: "Subscribe to calendar" with the same address. The [project page](https://phsa7.github.io/feriados-municipais-br/) has ready links per city.
+
 ### Examples
 
 Ready-to-use examples in [examples/](examples): court deadlines in business days, an Express API and a Django integration (form validator, template filter, JSON endpoint).
@@ -73,7 +103,7 @@ Ready-to-use examples in [examples/](examples): court deadlines in business days
 
 - One file per state in `data/estados/UF.json` and one per municipality in [`data/municipios/UF/IBGE_CODE.json`](data/municipios).
 - Everything in one JSON: `feriados.json`, published on GitHub Pages and inside the npm package (served by CDNs such as jsDelivr).
-- Static API: `/api/v1/municipios.json` (index), `/api/v1/municipios/{ibge}.json` and `/api/v1/estados/{UF}.json` under `https://phsa7.github.io/feriados-municipais-br`.
+- Static API: `/api/v1/municipios.json` (index), `/api/v1/municipios/{ibge}.json` `/api/v1/estados/{UF}.json` and `/api/v1/calendario/{ibge}.ics` (calendar) under `https://phsa7.github.io/feriados-municipais-br`.
 
 Each holiday looks like this:
 

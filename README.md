@@ -51,6 +51,36 @@ eh_dia_util("2026-06-04", 3550308)                   # False
 dias_uteis("2026-01-01", "2026-01-31", 3550308)      # 21
 ```
 
+### Integração com `holidays` (Python) e `date-holidays` (JS)
+
+Já usa uma dessas bibliotecas? Acrescente os feriados da cidade sem trocar de biblioteca.
+
+```python
+# pip install "feriados-municipais-brasil[holidays]"
+from feriados_municipais_br.integracoes import holidays_municipio
+
+sp = holidays_municipio(3550308)          # holidays Brazil(subdiv="SP") + feriados da cidade
+"2026-01-25" in sp                        # True (Aniversário de São Paulo)
+```
+
+O objeto é um `holidays` normal: funciona com pandas (`CustomBusinessDay(holidays=...)`), `numpy.busday_offset` e tudo que aceita `holidays`. Os anos são calculados sob demanda.
+
+```js
+// npm install date-holidays feriados-municipais-br
+import Holidays from 'date-holidays';
+import { adicionarAoDateHolidays } from 'feriados-municipais-br/date-holidays';
+
+const hd = new Holidays('BR', 'SP');
+adicionarAoDateHolidays(hd, 3550308);     // ['01-25', 'easter 60', ...] regras adicionadas
+hd.isHoliday(new Date('2026-01-25T12:00:00-03:00'));
+```
+
+Feriados que a biblioteca já tem como públicos no mesmo dia ficam como estão; os demais entram com a lei como fonte desta base.
+
+### Calendário para assinar (.ics)
+
+Cada município tem um calendário em `https://phsa7.github.io/feriados-municipais-br/api/v1/calendario/{ibge}.ics`, com os feriados nacionais, estaduais e municipais do ano passado até dois anos à frente, e a lei de cada um na descrição. Para assinar no Google Agenda: **Outras agendas > + > Do URL** e cole o endereço (ex.: [São Paulo](https://phsa7.github.io/feriados-municipais-br/api/v1/calendario/3550308.ics)). No Outlook e no Apple Calendário, use "Assinar calendário" com o mesmo endereço. A [página do projeto](https://phsa7.github.io/feriados-municipais-br/) tem os links prontos por cidade.
+
 ### Exemplos
 
 Exemplos prontos em [examples/](examples): vencimento de prazo processual em dias úteis, API com Express e integração com Django (validador de formulário, filtro de template e endpoint JSON).
@@ -59,7 +89,7 @@ Exemplos prontos em [examples/](examples): vencimento de prazo processual em dia
 
 - Um arquivo por estado em `data/estados/UF.json` e um por município em [`data/municipios/UF/CODIGO_IBGE.json`](data/municipios).
 - Tudo junto em um JSON: `feriados.json`, publicado no GitHub Pages e dentro do pacote npm (servido por CDNs como jsDelivr).
-- API estática: `/api/v1/municipios.json` (índice), `/api/v1/municipios/{ibge}.json` e `/api/v1/estados/{UF}.json`.
+- API estática: `/api/v1/municipios.json` (índice), `/api/v1/municipios/{ibge}.json` `/api/v1/estados/{UF}.json` e `/api/v1/calendario/{ibge}.ics` (calendário).
 
 Formato de cada feriado:
 

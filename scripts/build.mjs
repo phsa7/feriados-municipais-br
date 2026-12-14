@@ -1,9 +1,10 @@
 // Junta todos os municípios em um único JSON e gera a API estática.
-// Saídas: dist/feriados.json, dist/api/v1/*.json e cópias dentro de packages/.
+// Saídas: dist/feriados.json, dist/api/v1/*.json, dist/api/v1/calendario/*.ics e cópias dentro de packages/.
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { readdirSync, existsSync } from 'node:fs';
 import { ROOT, listarArquivos } from './lib.mjs';
+import { gerarIcs } from './ics.mjs';
 
 const municipios = {};
 for (const { caminho } of listarArquivos()) {
@@ -35,4 +36,13 @@ for (const destino of [join(ROOT, 'packages', 'js', 'data'), join(ROOT, 'package
   mkdirSync(destino, { recursive: true });
   writeFileSync(join(destino, 'feriados.json'), json);
 }
+// Calendários .ics: usa a biblioteca JS já com a base recém-gerada.
+const lib = await import(`../packages/js/index.js?v=${Date.now()}`);
+const anoAtual = new Date().getUTCFullYear();
+const anos = [anoAtual - 1, anoAtual, anoAtual + 1, anoAtual + 2];
+mkdirSync(join(dist, 'api', 'v1', 'calendario'), { recursive: true });
+for (const { ibge } of lib.municipiosDisponiveis()) {
+  writeFileSync(join(dist, 'api', 'v1', 'calendario', `${ibge}.ics`), gerarIcs(lib, ibge, anos));
+}
+
 console.log(`Gerado: ${Object.keys(municipios).length} município(s), ${Object.keys(estados).length} estado(s).`);

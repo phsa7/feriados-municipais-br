@@ -18,7 +18,39 @@
   <li><a href="feriados.json"><code>feriados.json</code></a>: base completa</li>
   <li><a href="api/v1/municipios.json"><code>api/v1/municipios.json</code></a>: municípios com dados</li>
   <li><code>api/v1/municipios/{ibge}.json</code>: um município, ex.: <a href="api/v1/municipios/3550308.json">São Paulo</a></li>
+  <li><code>api/v1/calendario/{ibge}.ics</code>: calendário para assinar, ex.: <a href="api/v1/calendario/3550308.ics">São Paulo</a></li>
 </ul>
+<h2>Calendário de feriados da sua cidade</h2>
+<p>Assine e os feriados nacionais, estaduais e municipais aparecem na sua agenda, com a lei de cada um.</p>
+<p>
+  <label for="cidade">Cidade:</label>
+  <select id="cidade"><option value="3550308">São Paulo (SP)</option></select>
+</p>
+<ul>
+  <li><a id="google" href="#">Adicionar ao Google Agenda</a></li>
+  <li><a id="webcal" href="#">Assinar no Apple Calendário ou Outlook</a></li>
+  <li>Endereço para colar em outro app: <code id="url"></code></li>
+</ul>
+<script>
+  const sel = document.getElementById('cidade');
+  const base = new URL('api/v1/calendario/', location.href);
+  function atualizar() {
+    const ics = new URL(`${sel.value}.ics`, base).href;
+    const webcal = ics.replace(/^https?:/, 'webcal:');
+    document.getElementById('url').textContent = ics;
+    document.getElementById('webcal').href = webcal;
+    document.getElementById('google').href = 'https://calendar.google.com/calendar/render?cid=' + encodeURIComponent(webcal);
+  }
+  sel.addEventListener('change', atualizar);
+  atualizar();
+  fetch('api/v1/municipios.json').then((r) => r.json()).then((lista) => {
+    const ord = [...lista, { ibge: 5300108, municipio: 'Brasília', uf: 'DF' }]
+      .filter((m, i, a) => a.findIndex((x) => x.ibge === m.ibge) === i)
+      .sort((a, b) => a.municipio.localeCompare(b.municipio, 'pt-BR'));
+    sel.replaceChildren(...ord.map((m) => new Option(`${m.municipio} (${m.uf})`, m.ibge, false, m.ibge === 3550308)));
+    atualizar();
+  }).catch(() => {});
+</script>
 <p><a href="faltantes/">Municípios que ainda faltam</a> e como ajudar.</p>
 <p>Código, bibliotecas npm e PyPI e guia para adicionar a sua cidade: <a href="https://github.com/phsa7/feriados-municipais-br">github.com/phsa7/feriados-municipais-br</a>.</p>
 </body>

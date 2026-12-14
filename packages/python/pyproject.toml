@@ -17,6 +17,9 @@ classifiers = [
   "Topic :: Office/Business :: Scheduling",
 ]
 
+[project.optional-dependencies]
+holidays = ["holidays>=0.40"]
+
 [project.urls]
 Homepage = "https://github.com/phsa7/feriados-municipais-br"
 Issues = "https://github.com/phsa7/feriados-municipais-br/issues"

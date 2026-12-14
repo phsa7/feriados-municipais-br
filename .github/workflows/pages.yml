@@ -1,11 +1,14 @@
-# API estática em GitHub Pages: /feriados.json e /api/v1/municipios/{ibge}.json
+# API estática em GitHub Pages: /feriados.json, /api/v1/municipios/{ibge}.json e /api/v1/calendario/{ibge}.ics
 # Precisa do repositório público (ou plano pago) e de Settings > Pages > Source = GitHub Actions.
 name: API estática (GitHub Pages)
 
 on:
   push:
     branches: [main]
-    paths: ["data/**", "scripts/**", "site/**"]
+    paths: ["data/**", "scripts/**", "site/**", "packages/js/**"]
+  # Uma vez por mês, para os calendários .ics avançarem de ano mesmo sem mudança nos dados.
+  schedule:
+    - cron: "17 6 1 * *"
   workflow_dispatch:
 
 permissions:

@@ -8,16 +8,20 @@
       "types": "./index.d.ts",
       "default": "./index.js"
     },
-    "./feriados.json": "./data/feriados.json"
+    "./feriados.json": "./data/feriados.json",
+    "./date-holidays": {
+      "types": "./date-holidays.d.ts",
+      "default": "./date-holidays.js"
+    }
   },
   "main": "./index.js",
   "types": "./index.d.ts",
-  "files": ["index.js", "index.d.ts", "data/feriados.json"],
+  "files": ["index.js", "index.d.ts", "date-holidays.js", "date-holidays.d.ts", "data/feriados.json"],
   "engines": { "node": ">=18" },
   "scripts": {
     "test": "node --test"
   },
-  "keywords": ["feriados", "feriados municipais", "dias úteis", "dias uteis", "brasil", "ibge", "holidays", "brazil", "business days"],
+  "keywords": ["feriados", "feriados municipais", "dias úteis", "dias uteis", "brasil", "ibge", "holidays", "brazil", "business days", "date-holidays", "ics", "calendar"],
   "license": "MIT",
   "repository": { "type": "git", "url": "git+https://github.com/phsa7/feriados-municipais-br.git", "directory": "packages/js" },
   "homepage": "https://github.com/phsa7/feriados-municipais-br#readme",
