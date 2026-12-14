@@ -4,6 +4,8 @@ Obrigado por ajudar! O objetivo é ter os feriados municipais de todos os 5.571 
 
 ## Adicionar uma cidade em 5 passos
 
+> **Atalho:** na [lista de municípios que faltam](https://phsa7.github.io/feriados-municipais-br/faltantes/), digite o nome da cidade e clique em *Adicionar no GitHub*. O arquivo abre já criado no lugar certo, com código IBGE, nome e UF preenchidos; você só troca os campos de exemplo pelos feriados e pela lei e abre o PR. Isso substitui os passos 3 e 4 abaixo.
+
 1. **Escolha a cidade.** Veja na [lista de municípios que faltam](https://phsa7.github.io/feriados-municipais-br/faltantes/) se ela ainda falta. Para evitar trabalho em dobro, comente na issue da cidade (se houver) dizendo que vai fazer.
 2. **Ache a lei.** Procure a lei municipal que define os feriados. Bons lugares:
    - site da Câmara Municipal ou da Prefeitura (busca por "feriados municipais");
