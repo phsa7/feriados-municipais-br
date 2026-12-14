@@ -1,0 +1,76 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "AC",
+  "estado": "Acre",
+  "feriados": [
+    {
+      "nome": "Dia do Católico",
+      "data": "01-20",
+      "desde": 2017,
+      "fonte": {
+        "norma": "Lei Estadual nº 3.137, de 2016",
+        "url": "https://www.normasbrasil.com.br/norma/decreto-11610-2024-ac_471689.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Estadual nº 11.610/2024 (feriados de 2025 no Acre) lista esta data como feriado estadual pela Lei Estadual nº 3.137. Texto da lei ainda não conferido."
+      }
+    },
+    {
+      "nome": "Dia do Evangélico",
+      "data": "01-23",
+      "desde": 2005,
+      "fonte": {
+        "norma": "Lei Estadual nº 1.538, de 2004",
+        "url": "https://www.normasbrasil.com.br/norma/decreto-11610-2024-ac_471689.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Estadual nº 11.610/2024 (feriados de 2025 no Acre) lista esta data como feriado estadual pela Lei Estadual nº 1.538. Texto da lei ainda não conferido. O decreto menciona também a Lei nº 2.126/2009 sobre a data da comemoração; conferir."
+      }
+    },
+    {
+      "nome": "Dia Internacional da Mulher",
+      "data": "03-08",
+      "desde": 2002,
+      "fonte": {
+        "norma": "Lei Estadual nº 1.411, de 2001",
+        "url": "https://www.normasbrasil.com.br/norma/decreto-11610-2024-ac_471689.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Estadual nº 11.610/2024 (feriados de 2025 no Acre) lista esta data como feriado estadual pela Lei Estadual nº 1.411. Texto da lei ainda não conferido."
+      }
+    },
+    {
+      "nome": "Aniversário do Estado do Acre",
+      "data": "06-15",
+      "fonte": {
+        "norma": "Lei Estadual nº 14, de 1964",
+        "url": "https://www.normasbrasil.com.br/norma/decreto-11610-2024-ac_471689.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Estadual nº 11.610/2024 (feriados de 2025 no Acre) lista esta data como feriado estadual pela Lei Estadual nº 14. Texto da lei ainda não conferido."
+      }
+    },
+    {
+      "nome": "Dia da Amazônia",
+      "data": "09-05",
+      "fonte": {
+        "norma": "Lei Estadual nº 243, de 1968",
+        "url": "https://www.normasbrasil.com.br/norma/decreto-11610-2024-ac_471689.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Estadual nº 11.610/2024 (feriados de 2025 no Acre) lista esta data como feriado estadual pela Lei Estadual nº 243. Texto da lei ainda não conferido."
+      }
+    },
+    {
+      "nome": "Tratado de Petrópolis",
+      "data": "11-17",
+      "fonte": {
+        "norma": "Lei Estadual nº 57, de 1965",
+        "url": "https://www.normasbrasil.com.br/norma/decreto-11610-2024-ac_471689.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Estadual nº 11.610/2024 (feriados de 2025 no Acre) lista esta data como feriado estadual pela Lei Estadual nº 57. Texto da lei ainda não conferido."
+      }
+    }
+  ]
+}
