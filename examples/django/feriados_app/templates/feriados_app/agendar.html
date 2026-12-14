@@ -1,0 +1,15 @@
+{% load feriados %}<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><title>Agendar</title></head>
+<body>
+  <h1>Agendar visita</h1>
+  <p>Se você pedir hoje, entregamos até {{ hoje|mais_dias_uteis:5|date:"d/m/Y" }} (5 dias úteis).</p>
+  {% if agendado %}
+    <p>Agendado para {{ agendado.data|date:"d/m/Y" }}, {{ agendado.nome }}.</p>
+  {% endif %}
+  <form method="post">{% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Agendar</button>
+  </form>
+</body>
+</html>

@@ -78,6 +78,10 @@ Feriados fixos usam `data` (`MM-DD`); móveis usam `pascoa` (dias em relação a
 - As bibliotecas somam feriados **nacionais**, **estaduais** e **municipais**. Os estaduais estão sendo cadastrados UF por UF: veja quais já existem com `estadosDisponiveis()` e ajude com o seu estado.
 - Pontos facultativos não entram.
 
+## Exemplos
+
+Exemplos prontos (prazo processual em dias úteis, Express, Django) em [examples/](https://github.com/phsa7/feriados-municipais-br/tree/main/examples). Documentação em inglês: [README.en.md](https://github.com/phsa7/feriados-municipais-br/blob/main/README.en.md).
+
 ## Contribuir
 
 Toda ajuda conta, principalmente adicionar a sua cidade. Leia o [guia de contribuição](https://github.com/phsa7/feriados-municipais-br/blob/main/CONTRIBUTING.md). A validação automática confere schema, código IBGE, nome do município e presença de fonte em cada pull request.

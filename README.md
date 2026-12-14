@@ -1,5 +1,7 @@
 # Feriados municipais do Brasil
 
+**Português** · [English](README.en.md)
+
 Base de dados aberta dos **feriados municipais** do Brasil, por **código IBGE**, em que **cada feriado cita a lei que o institui**. Vem com bibliotecas para JavaScript e Python que calculam feriados e dias úteis.
 
 [![Validar](https://github.com/phsa7/feriados-municipais-br/actions/workflows/validar.yml/badge.svg)](https://github.com/phsa7/feriados-municipais-br/actions/workflows/validar.yml)
@@ -48,6 +50,10 @@ feriados(3550308, 2026)
 eh_dia_util("2026-06-04", 3550308)                   # False
 dias_uteis("2026-01-01", "2026-01-31", 3550308)      # 21
 ```
+
+### Exemplos
+
+Exemplos prontos em [examples/](examples): vencimento de prazo processual em dias úteis, API com Express e integração com Django (validador de formulário, filtro de template e endpoint JSON).
 
 ### Dados puros
 
