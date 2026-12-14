@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3534401,
+  "municipio": "Osasco",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Emancipação da Cidade de Osasco",
+      "data": "02-19",
+      "fonte": {
+        "norma": "Decreto Municipal nº 14.952, de 9 de dezembro de 2025, art. 2º",
+        "url": "https://osasco.sp.gov.br/wp-content/uploads/2025/12/iomo-2937.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Municipal nº 14.952/2025 (Imprensa Oficial do Município de Osasco nº 2.937), art. 2º, lista esta data como feriado municipal em 2026, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 14.952, de 9 de dezembro de 2025, art. 2º",
+        "url": "https://osasco.sp.gov.br/wp-content/uploads/2025/12/iomo-2937.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Municipal nº 14.952/2025 (Imprensa Oficial do Município de Osasco nº 2.937), art. 2º, lista esta data como feriado municipal em 2026, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 14.952, de 9 de dezembro de 2025, art. 2º",
+        "url": "https://osasco.sp.gov.br/wp-content/uploads/2025/12/iomo-2937.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Municipal nº 14.952/2025 (Imprensa Oficial do Município de Osasco nº 2.937), art. 2º, lista esta data como feriado municipal em 2026, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Santo Antônio, padroeiro de Osasco",
+      "data": "06-13",
+      "fonte": {
+        "norma": "Decreto Municipal nº 14.952, de 9 de dezembro de 2025, art. 2º",
+        "url": "https://osasco.sp.gov.br/wp-content/uploads/2025/12/iomo-2937.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Municipal nº 14.952/2025 (Imprensa Oficial do Município de Osasco nº 2.937), art. 2º, lista esta data como feriado municipal em 2026, sem citar a lei."
+      }
+    }
+  ]
+}

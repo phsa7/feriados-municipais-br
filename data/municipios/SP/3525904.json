@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3525904,
+  "municipio": "Jundiaí",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 35.682, de 6 de novembro de 2025, art. 1º",
+        "url": "https://jundiai.sp.gov.br/a-cidade/wp-content/uploads/sites/31/2025/12/sei_2738970_decreto_n__35-682__de_06_de_novembro_de_2025-1.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Municipal nº 35.682/2025 (feriados e pontos facultativos de 2026) lista esta data entre os feriados locais de Jundiaí, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 35.682, de 6 de novembro de 2025, art. 1º",
+        "url": "https://jundiai.sp.gov.br/a-cidade/wp-content/uploads/sites/31/2025/12/sei_2738970_decreto_n__35-682__de_06_de_novembro_de_2025-1.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Municipal nº 35.682/2025 (feriados e pontos facultativos de 2026) lista esta data entre os feriados locais de Jundiaí, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Nossa Senhora do Desterro, padroeira de Jundiaí",
+      "data": "08-15",
+      "fonte": {
+        "norma": "Decreto Municipal nº 35.682, de 6 de novembro de 2025, art. 1º",
+        "url": "https://jundiai.sp.gov.br/a-cidade/wp-content/uploads/sites/31/2025/12/sei_2738970_decreto_n__35-682__de_06_de_novembro_de_2025-1.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Municipal nº 35.682/2025 (feriados e pontos facultativos de 2026) lista esta data entre os feriados locais de Jundiaí, sem citar a lei."
+      }
+    }
+  ]
+}
