@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3538709,
+  "municipio": "Piracicaba",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.470/1967",
+        "url": "https://piracicaba.sp.gov.br/servicos/calendario-de-feriados-e-pontos-facultativos-2026/",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Calendário de Feriados e Pontos Facultativos 2026 publicado pela Prefeitura de Piracicaba lista esta data como feriado municipal e cita a Lei Municipal nº 1.470/1967 como base. Texto da lei não conferido."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.470/1967",
+        "url": "https://piracicaba.sp.gov.br/servicos/calendario-de-feriados-e-pontos-facultativos-2026/",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Calendário de Feriados e Pontos Facultativos 2026 publicado pela Prefeitura de Piracicaba lista esta data como feriado municipal e cita a Lei Municipal nº 1.470/1967 como base. Texto da lei não conferido."
+      }
+    },
+    {
+      "nome": "Santo Antônio, padroeiro de Piracicaba",
+      "data": "06-13",
+      "fonte": {
+        "norma": "Lei Municipal nº 1.925/1972",
+        "url": "https://piracicaba.sp.gov.br/servicos/calendario-de-feriados-e-pontos-facultativos-2026/",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Calendário de Feriados e Pontos Facultativos 2026 publicado pela Prefeitura de Piracicaba lista esta data como feriado municipal e cita a Lei Municipal nº 1.925/1972 como base. Texto da lei não conferido."
+      }
+    },
+    {
+      "nome": "Imaculada Conceição",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Lei Municipal nº 1.470/1967",
+        "url": "https://piracicaba.sp.gov.br/servicos/calendario-de-feriados-e-pontos-facultativos-2026/",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Calendário de Feriados e Pontos Facultativos 2026 publicado pela Prefeitura de Piracicaba lista esta data como feriado municipal e cita a Lei Municipal nº 1.470/1967 como base. Texto da lei não conferido."
+      }
+    }
+  ]
+}

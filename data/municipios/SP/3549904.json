@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3549904,
+  "municipio": "São José dos Campos",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "São José, padroeiro do município",
+      "data": "03-19",
+      "desde": 2013,
+      "fonte": {
+        "norma": "Lei Municipal nº 8.821, de 27 de novembro de 2012, art. 1º",
+        "url": "https://servicos.sjc.sp.gov.br/Legislacao/Arquivos/Leis/2012/LE_2012_00008821.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Art. 1º: \"Institui o dia 19 de março feriado municipal em homenagem ao Padroeiro São José no Município de São José dos Campos.\" Art. 2º: o feriado é insuscetível de transferência de data."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Calendário de expediente 2026 da Secretaria de Gestão Administrativa e Finanças; Lei Municipal nº 1.324/1967",
+        "url": "https://www.sjc.sp.gov.br/media/m1gkuocv/expediente-2026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O calendário de expediente 2026 da Prefeitura lista esta data como feriado municipal. A Lei Municipal nº 1.324, de 23/02/1967 (cópia digitalizada em servicos.sjc.sp.gov.br), art. 1º, declara feriados locais Sexta-feira Santa, Corpus Christi, a data de fundação da cidade e 02/11 (a leitura do dia de julho no scan não é nítida)."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Calendário de expediente 2026 da Secretaria de Gestão Administrativa e Finanças; Lei Municipal nº 1.324/1967",
+        "url": "https://www.sjc.sp.gov.br/media/m1gkuocv/expediente-2026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O calendário de expediente 2026 da Prefeitura lista esta data como feriado municipal. A Lei Municipal nº 1.324, de 23/02/1967 (cópia digitalizada em servicos.sjc.sp.gov.br), art. 1º, declara feriados locais Sexta-feira Santa, Corpus Christi, a data de fundação da cidade e 02/11 (a leitura do dia de julho no scan não é nítida)."
+      }
+    },
+    {
+      "nome": "Aniversário de São José dos Campos",
+      "data": "07-27",
+      "fonte": {
+        "norma": "Calendário de expediente 2026 da Secretaria de Gestão Administrativa e Finanças; Lei Municipal nº 1.324/1967",
+        "url": "https://www.sjc.sp.gov.br/media/m1gkuocv/expediente-2026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O calendário de expediente 2026 da Prefeitura lista esta data como feriado municipal. A Lei Municipal nº 1.324, de 23/02/1967 (cópia digitalizada em servicos.sjc.sp.gov.br), art. 1º, declara feriados locais Sexta-feira Santa, Corpus Christi, a data de fundação da cidade e 02/11 (a leitura do dia de julho no scan não é nítida)."
+      }
+    }
+  ]
+}

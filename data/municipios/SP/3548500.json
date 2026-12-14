@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3548500,
+  "municipio": "Santos",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Aniversário de Santos",
+      "data": "01-26",
+      "fonte": {
+        "norma": "Decreto Municipal nº 11.111, de 22 de dezembro de 2025, Anexo Único; Lei Orgânica do Município, art. 245 (Emenda nº 49/2006)",
+        "url": "https://egov.santos.sp.gov.br/legis/documents/11769/view",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Municipal nº 11.111/2025 (Calendário de Feriados e Pontos Facultativos de 2026), Anexo Único, lista esta data como feriado municipal. A notícia oficial da Prefeitura de 19/05/2006 informa que o art. 245 da Lei Orgânica, com a redação da Emenda nº 49/2006, declara feriados municipais 26/01, Sexta-feira Santa, Corpus Christi e 08/09."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 11.111, de 22 de dezembro de 2025, Anexo Único; Lei Orgânica do Município, art. 245 (Emenda nº 49/2006)",
+        "url": "https://egov.santos.sp.gov.br/legis/documents/11769/view",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Municipal nº 11.111/2025 (Calendário de Feriados e Pontos Facultativos de 2026), Anexo Único, lista esta data como feriado municipal. A notícia oficial da Prefeitura de 19/05/2006 informa que o art. 245 da Lei Orgânica, com a redação da Emenda nº 49/2006, declara feriados municipais 26/01, Sexta-feira Santa, Corpus Christi e 08/09."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "desde": 2006,
+      "fonte": {
+        "norma": "Decreto Municipal nº 11.111, de 22 de dezembro de 2025, Anexo Único; Lei Orgânica do Município, art. 245 (Emenda nº 49/2006)",
+        "url": "https://egov.santos.sp.gov.br/legis/documents/11769/view",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Municipal nº 11.111/2025 (Calendário de Feriados e Pontos Facultativos de 2026), Anexo Único, lista esta data como feriado municipal. A notícia oficial da Prefeitura de 19/05/2006 informa que o art. 245 da Lei Orgânica, com a redação da Emenda nº 49/2006, declara feriados municipais 26/01, Sexta-feira Santa, Corpus Christi e 08/09."
+      }
+    },
+    {
+      "nome": "Nossa Senhora do Monte Serrat, padroeira de Santos",
+      "data": "09-08",
+      "fonte": {
+        "norma": "Decreto Municipal nº 11.111, de 22 de dezembro de 2025, Anexo Único; Lei Orgânica do Município, art. 245 (Emenda nº 49/2006)",
+        "url": "https://egov.santos.sp.gov.br/legis/documents/11769/view",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Municipal nº 11.111/2025 (Calendário de Feriados e Pontos Facultativos de 2026), Anexo Único, lista esta data como feriado municipal. A notícia oficial da Prefeitura de 19/05/2006 informa que o art. 245 da Lei Orgânica, com a redação da Emenda nº 49/2006, declara feriados municipais 26/01, Sexta-feira Santa, Corpus Christi e 08/09."
+      }
+    }
+  ]
+}
