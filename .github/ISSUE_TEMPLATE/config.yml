@@ -2,4 +2,10 @@ blank_issues_enabled: true
 contact_links:
   - name: Como contribuir
     url: https://github.com/phsa7/feriados-municipais-br/blob/main/CONTRIBUTING.md
-    about: Guia passo a passo para adicionar a sua cidade direto pelo navegador.
+    about: Guia passo a passo para adicionar a sua cidade ou melhorar uma fonte direto pelo navegador.
+  - name: Issues para começar
+    url: https://github.com/phsa7/feriados-municipais-br/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
+    about: Tarefas com passo a passo e link para o arquivo certo. Boas para a primeira contribuição.
+  - name: Municípios que faltam
+    url: https://phsa7.github.io/feriados-municipais-br/faltantes/
+    about: Busque a sua cidade e crie o arquivo já preenchido com código IBGE, nome e UF.

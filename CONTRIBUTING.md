@@ -1,20 +1,44 @@
 # Como contribuir
 
-Obrigado por ajudar! O objetivo é ter os feriados municipais de todos os 5.571 municípios do Brasil, **cada um com a lei que o institui**. A forma mais útil de contribuir é adicionar a sua cidade, e dá para fazer tudo pelo navegador, sem instalar nada.
+Obrigado por ajudar! O objetivo é ter os feriados municipais de todos os 5.571 municípios do Brasil, **cada um com a lei que o institui**. Quase tudo dá para fazer pelo navegador, sem instalar nada e sem saber programar.
+
+## Por onde começar
+
+| Tarefa | Tempo médio | Precisa programar? | Onde achar |
+|---|---|---|---|
+| **Melhorar uma fonte**: trocar o link de um feriado pelo texto da lei | 15 a 30 min | Não | Issues [`melhorar fonte`](https://github.com/phsa7/feriados-municipais-br/issues?q=is%3Aissue+is%3Aopen+label%3A%22melhorar+fonte%22) |
+| **Adicionar uma cidade** | 30 a 60 min | Não | Issues [`nova cidade`](https://github.com/phsa7/feriados-municipais-br/issues?q=is%3Aissue+is%3Aopen+label%3A%22nova+cidade%22) ou qualquer cidade da [lista de faltantes](https://phsa7.github.io/feriados-municipais-br/faltantes/) |
+| **Adicionar os feriados de um estado** | 30 a 60 min | Não | Issues [`feriado estadual`](https://github.com/phsa7/feriados-municipais-br/issues?q=is%3Aissue+is%3Aopen+label%3A%22feriado+estadual%22) |
+| **Bibliotecas** JavaScript e Python | varia | Sim | Pasta [`packages/`](packages/) |
+
+Todas as issues marcadas como [`good first issue`](https://github.com/phsa7/feriados-municipais-br/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) têm um passo a passo e um link que abre o arquivo certo já pronto para editar. Se é a sua primeira contribuição, comece por uma delas.
+
+### Pegando uma issue
+
+1. Comente na issue que vai fazer (ex.: "vou pegar"). Assim ninguém faz o mesmo trabalho.
+2. Se não conseguir terminar, tudo bem: comente o que achou. Uma issue sem PR uma semana depois do comentário fica livre para outra pessoa.
+3. Achou só parte? Mande o PR com o que conseguiu e escreva `Refs #número` na descrição. `Closes #número` fica para quando a issue estiver toda resolvida.
+
+## Melhorar uma fonte, passo a passo
+
+Muitos feriados entraram com base em um decreto ou num calendário de tribunal que **cita** a lei, mas sem o link para o texto da própria lei. Esses feriados têm `verificacao` igual a `documento_oficial` ou `secundaria`, e cada cidade nessa situação tem uma issue.
+
+1. **Abra a issue** e veja a lista de feriados a conferir, com a norma citada e a fonte atual.
+2. **Ache o texto da lei** (veja [Onde achar a lei](#onde-achar-a-lei)). A `observacao` de cada feriado, no arquivo, conta o que já foi tentado.
+3. **Confira** se a lei declara a data como **feriado** (não ponto facultativo) e se continua valendo, sem revogação nem alteração por lei mais nova.
+4. **Edite o arquivo pelo navegador**: use o link *Abra o arquivo para edição* da issue, ou abra o arquivo no GitHub e clique no ícone de lápis (*Edit this file*). Na primeira vez, o GitHub cria uma cópia do repositório (fork) na sua conta; é normal.
+5. Em cada feriado conferido, troque `fonte.url` pelo link da lei, ajuste `fonte.norma` (número, data e artigo), mude `verificacao` para `"texto_da_lei"` e ponha a data de hoje em `consultado_em`.
+6. Clique em *Commit changes*, depois em *Propose changes* e em *Create pull request*. O modelo de PR já vem preenchido com o que precisa.
 
 ## Adicionar uma cidade em 5 passos
 
 > **Atalho:** na [lista de municípios que faltam](https://phsa7.github.io/feriados-municipais-br/faltantes/), digite o nome da cidade e clique em *Adicionar no GitHub*. O arquivo abre já criado no lugar certo, com código IBGE, nome e UF preenchidos; você só troca os campos de exemplo pelos feriados e pela lei e abre o PR. Isso substitui os passos 3 e 4 abaixo.
 
 1. **Escolha a cidade.** Veja na [lista de municípios que faltam](https://phsa7.github.io/feriados-municipais-br/faltantes/) se ela ainda falta. Para evitar trabalho em dobro, comente na issue da cidade (se houver) dizendo que vai fazer.
-2. **Ache a lei.** Procure a lei municipal que define os feriados. Bons lugares:
-   - site da Câmara Municipal ou da Prefeitura (busca por "feriados municipais");
-   - Diário Oficial do município;
-   - [leismunicipais.com.br](https://leismunicipais.com.br);
-   - calendários de feriados de tribunais (TJ, TRT, TRF, TRE), que costumam citar a lei de cada comarca.
+2. **Ache a lei.** Procure a lei municipal que define os feriados (veja [Onde achar a lei](#onde-achar-a-lei)).
 3. **Ache o código IBGE.** Procure a cidade em [data/ibge/municipios.csv](data/ibge/municipios.csv). Ex.: Campinas é `3509502`, UF `SP`.
 4. **Crie o arquivo.** No GitHub, abra a pasta `data/municipios/SUA_UF/` e clique em *Add file > Create new file*. Nomeie como `CODIGO_IBGE.json` (ex.: `data/municipios/SP/3509502.json`). Use o modelo abaixo.
-5. **Abra o PR.** O GitHub cria um fork e um pull request para você. A validação automática roda em instantes e, se algo estiver errado, a mensagem diz exatamente o quê.
+5. **Abra o PR.** Clique em *Commit changes > Propose changes > Create pull request*. O GitHub cria um fork e o pull request para você. A validação automática roda em um ou dois minutos (veja [Depois de abrir o PR](#depois-de-abrir-o-pr)).
 
 ## Modelo de arquivo
 
@@ -66,6 +90,23 @@ Obrigado por ajudar! O objetivo é ter os feriados municipais de todos os 5.571 
 | `fonte.consultado_em` | Dia em que você conferiu o link, `AAAA-MM-DD`. |
 | `fonte.observacao` | Opcional. Qualquer contexto útil. |
 
+## Onde achar a lei
+
+Comece pelos sites oficiais. Eles são as fontes que valem como `texto_da_lei`:
+
+- **Câmara Municipal.** Muitas têm um sistema de legislação com busca por número e ano. Os endereços costumam terminar em `.leg.br` (ex.: `camara.SUACIDADE.sp.leg.br`, `sapl.SUACIDADE.uf.leg.br`).
+- **Prefeitura** e **Diário Oficial do Município** (`.gov.br`). Às vezes a lei está no portal de legislação da Prefeitura, e não no da Câmara.
+- **[leismunicipais.com.br](https://leismunicipais.com.br)**, que reúne leis de muitos municípios.
+- Para **estados**: o site da Assembleia Legislativa (`al.XX.gov.br` ou `.leg.br`) ou o portal de legislação do governo estadual.
+
+Dicas de busca:
+
+- Busque pelo número e ano da lei com a palavra feriado, ex.: `"lei nº 3.902" 1970 feriado Campinas`. Experimente também sem o ponto (`3902`) e com o ano completo.
+- Se não souber o número, busque `feriados municipais` com o nome da cidade no site da Câmara, ou procure o decreto anual de feriados da Prefeitura: ele costuma citar as leis.
+- Calendários de tribunais (TJ, TRT, TRF, TRE) listam os feriados de cada comarca e às vezes citam a lei. Eles valem como `documento_oficial` e são uma boa pista para achar o número da lei.
+- Leis antigas às vezes só existem em PDF digitalizado (imagem). Tudo bem: se o PDF é oficial e dá para ler a data, ele vale como `texto_da_lei`.
+- Não achou a lei online? Comente na issue onde procurou. Isso também é uma contribuição e evita que outra pessoa repita a busca.
+
 ## Regras de qualidade
 
 - **Só feriados, não pontos facultativos.** Aniversário da cidade só entra se a lei diz que é feriado.
@@ -80,9 +121,25 @@ Cada UF tem um arquivo `data/estados/UF.json` (ex.: [`data/estados/SP.json`](dat
 
 ## Outras formas de ajudar
 
-- **Melhorar uma fonte.** Feriados com `verificacao: "secundaria"` ou `"documento_oficial"` precisam de um link para o texto da lei. Trocar por `texto_da_lei` é uma ótima primeira contribuição. Cada cidade nessa situação tem uma issue com o rótulo [`melhorar fonte`](https://github.com/phsa7/feriados-municipais-br/labels/melhorar%20fonte).
+- **Melhorar uma fonte.** Veja [Melhorar uma fonte, passo a passo](#melhorar-uma-fonte-passo-a-passo).
 - **Corrigir** algo errado ou revogado (abra uma issue *Corrigir feriado*).
 - **Bibliotecas** em `packages/` (JavaScript e Python): testes, novas funções, novas linguagens.
+
+## Depois de abrir o PR
+
+1. **Validação automática.** O check *Dados (schema, IBGE e fontes)* roda em um ou dois minutos. Se aparecer um ❌, clique em *Details*: a mensagem diz o arquivo, o campo e o que está errado (ex.: data fora do formato `MM-DD`, `consultado_em` fora do formato `AAAA-MM-DD`, nome da cidade diferente do nome oficial do IBGE).
+2. **Corrigir.** Na aba *Files changed* do PR, clique nos três pontinhos do arquivo e em *Edit file*. Salve com *Commit changes* no mesmo branch: o PR é atualizado e a validação roda de novo. Não precisa abrir outro PR.
+3. **Revisão.** Alguém confere as fontes seguindo a [política de revisão](docs/REVISAO.md). Se faltar algo, você recebe um comentário no PR explicando o quê.
+4. **Merge.** Quando entra, você recebe um agradecimento no PR e aparece na lista de contribuidores do README.
+
+## Contribuindo com código
+
+As bibliotecas ficam em `packages/js` e `packages/python` e leem os mesmos dados gerados por `scripts/build.mjs`.
+
+- Para mudanças grandes, abra uma issue antes para combinar a ideia.
+- Mantenha as duas bibliotecas com o mesmo comportamento: se mudar uma regra numa, mude na outra e cubra com testes nas duas.
+- Os scripts em `scripts/` não usam dependências externas; prefira manter assim.
+- Rode os testes antes de abrir o PR (veja abaixo).
 
 ## Rodando localmente (opcional)
 

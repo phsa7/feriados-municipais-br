@@ -116,7 +116,7 @@ Feriados fixos usam `data` (`MM-DD`); móveis usam `pascoa` (dias em relação a
 
 ## Contribuir
 
-Toda ajuda conta, principalmente adicionar a sua cidade. Leia o [guia de contribuição](CONTRIBUTING.md). A validação automática confere schema, código IBGE, nome do município e presença de fonte em cada pull request.
+Toda ajuda conta, e não precisa saber programar: dá para fazer tudo pelo navegador. Para começar, escolha uma issue [`good first issue`](https://github.com/phsa7/feriados-municipais-br/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22): cada uma tem passo a passo e link para o arquivo certo. A mais rápida é trocar a fonte de um feriado pelo texto da lei (15 a 30 minutos). Leia o [guia de contribuição](CONTRIBUTING.md). A validação automática confere schema, código IBGE, nome do município e presença de fonte em cada pull request.
 
 ## Contribuidores
 

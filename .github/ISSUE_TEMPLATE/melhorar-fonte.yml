@@ -1,0 +1,33 @@
+name: Melhorar fonte
+description: Achou o texto da lei de um feriado que hoje cita só um decreto, calendário ou notícia? Conte aqui.
+title: "[Fonte] NOME (UF)"
+labels: ["melhorar fonte", "good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Se você já sabe o que mudar, o caminho mais rápido é editar o arquivo e abrir o PR direto (veja [Melhorar uma fonte, passo a passo](https://github.com/phsa7/feriados-municipais-br/blob/main/CONTRIBUTING.md#melhorar-uma-fonte-passo-a-passo)). Use este formulário se preferir só mandar o link, ou se procurou e não achou a lei.
+        Antes de abrir, veja se já existe uma issue [`melhorar fonte`](https://github.com/phsa7/feriados-municipais-br/issues?q=is%3Aissue+is%3Aopen+label%3A%22melhorar+fonte%22) para a cidade ou o estado. Se existir, comente lá.
+  - type: input
+    id: lugar
+    attributes:
+      label: Município ou estado (UF)
+      placeholder: "Ex.: Curitiba (PR)"
+    validations:
+      required: true
+  - type: textarea
+    id: feriados
+    attributes:
+      label: Feriado(s)
+      description: Quais feriados essa lei cobre.
+      placeholder: "Sexta-feira Santa, Corpus Christi"
+    validations:
+      required: true
+  - type: textarea
+    id: lei
+    attributes:
+      label: Lei e link para o texto
+      description: Número, data e artigo, e o link em site oficial. Se não achou, conte onde procurou.
+      placeholder: "Lei Municipal nº 3.015, de 24 de agosto de 1967, art. 1º — https://..."
+    validations:
+      required: true
