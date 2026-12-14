@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "TO",
+  "estado": "Tocantins",
+  "feriados": [
+    {
+      "nome": "Dia do Senhor do Bonfim",
+      "data": "08-15",
+      "desde": 2025,
+      "fonte": {
+        "norma": "Lei Estadual nº 4.509, de 25 de setembro de 2024",
+        "url": "https://trf1.jus.br/sjto/conteudo/impressos/1697-Portaria_SJTO_Diref_21993179.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria SJTO-DIREF nº 1/2025 (Justiça Federal no Tocantins) lista 15 de agosto como feriado estadual com base na Lei nº 4.509/2024. Texto da lei ainda não conferido."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Natividade, padroeira do Tocantins",
+      "data": "09-08",
+      "fonte": {
+        "norma": "Lei Estadual nº 627, de 28 de dezembro de 1993",
+        "url": "https://trf1.jus.br/sjto/conteudo/impressos/1697-Portaria_SJTO_Diref_21993179.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria SJTO-DIREF nº 1/2025 lista 8 de setembro como feriado com base na Lei Estadual nº 627/1993. Texto da lei ainda não conferido."
+      }
+    },
+    {
+      "nome": "Criação do Estado do Tocantins",
+      "data": "10-05",
+      "fonte": {
+        "norma": "Lei Estadual nº 98, de 17 de novembro de 1989",
+        "url": "https://trf1.jus.br/sjto/conteudo/impressos/1697-Portaria_SJTO_Diref_21993179.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria SJTO-DIREF nº 1/2025 lista 5 de outubro (criação do estado e promulgação da Constituição) como feriado com base na Lei Estadual nº 98/1989. Texto da lei ainda não conferido."
+      }
+    }
+  ]
+}

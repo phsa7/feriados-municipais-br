@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "MA",
+  "estado": "Maranhão",
+  "feriados": [
+    {
+      "nome": "Adesão do Maranhão à Independência do Brasil",
+      "data": "07-28",
+      "desde": 1965,
+      "fonte": {
+        "norma": "Lei Estadual nº 2.457, publicada no Diário Oficial de 7 de outubro de 1964",
+        "url": "https://www.mpma.mp.br/28-de-julho-adesao-do-maranhao-a-independencia-do-brasil/",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "Página do MPMA diz que o governador declarou feriado estadual o 28 de julho sancionando a Lei nº 2.457/1964. O TJMA também lista a data como dia sem expediente em 2026. Texto da lei ainda não conferido."
+      }
+    }
+  ]
+}

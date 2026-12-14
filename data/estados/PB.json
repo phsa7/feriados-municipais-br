@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "PB",
+  "estado": "Paraíba",
+  "feriados": [
+    {
+      "nome": "Data Magna da Paraíba (Fundação do Estado)",
+      "data": "08-05",
+      "fonte": {
+        "norma": "Lei Estadual nº 10.601, de 16 de dezembro de 2015",
+        "url": "https://www.tjpb.jus.br/sites/default/files/legislacao/ATO_CONJUNTO_No_04_16102025.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Ato Conjunto TJPB/PGJ/DPG nº 04/2025 (calendário de 2026) lista 5 de agosto como feriado estadual com base na Lei Estadual nº 10.601/2015. Texto da lei ainda não conferido."
+      }
+    }
+  ]
+}

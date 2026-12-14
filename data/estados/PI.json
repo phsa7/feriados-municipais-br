@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "PI",
+  "estado": "Piauí",
+  "feriados": [
+    {
+      "nome": "Dia do Piauí",
+      "data": "10-19",
+      "fonte": {
+        "norma": "Lei Estadual nº 176, de 1937, c/c Lei Federal nº 9.093/1995",
+        "url": "https://www.tre-pi.jus.br/legislacao/portarias-normativas-tre-pi/portarias-2025/arquivos-2025/portaria-presidencia-tre-pi-no-479-2025",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria TRE-PI nº 479/2025 (feriados de 2026), art. 1º, X, lista 19 de outubro como Dia do Piauí com essa base. Texto da lei ainda não conferido."
+      }
+    }
+  ]
+}

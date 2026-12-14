@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "feriados": [
+    {
+      "nome": "Criação do Estado de Mato Grosso do Sul",
+      "data": "10-11",
+      "fonte": {
+        "norma": "Decreto Estadual \"E\" nº 46, de 24 de novembro de 2025, anexo",
+        "url": "https://agenciadenoticias.ms.gov.br/wp-content/uploads/2025/11/Lista-feriados.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O decreto de feriados de 2026 do Governo de MS lista 11 de outubro como Criação do Estado (feriado estadual). A lei que criou o feriado ainda não foi localizada."
+      }
+    }
+  ]
+}
