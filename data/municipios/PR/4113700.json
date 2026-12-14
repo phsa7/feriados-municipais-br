@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 4113700,
+  "municipio": "Londrina",
+  "uf": "PR",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 13.903, de 27 de dezembro de 2024, art. 4º",
+        "url": "https://portal.londrina.pr.gov.br/feriados-pontos-facultativos",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A página oficial de feriados da Prefeitura de Londrina transcreve o art. 4º da Lei Municipal nº 13.903/2024 (\"São considerados feriados as seguintes datas\") e lista esta data. Texto integral da lei não conferido."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 13.903, de 27 de dezembro de 2024, art. 4º",
+        "url": "https://portal.londrina.pr.gov.br/feriados-pontos-facultativos",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A página oficial de feriados da Prefeitura de Londrina transcreve o art. 4º da Lei Municipal nº 13.903/2024 (\"São considerados feriados as seguintes datas\") e lista esta data. Texto integral da lei não conferido."
+      }
+    },
+    {
+      "nome": "Sagrado Coração de Jesus, padroeiro de Londrina",
+      "pascoa": 68,
+      "fonte": {
+        "norma": "Lei Municipal nº 13.903, de 27 de dezembro de 2024, art. 4º; Decreto Municipal nº 30/2026",
+        "url": "https://repositorio.londrina.pr.gov.br/index.php/menu-governo/feriados-e-pontos-facultativos/72371-sei-17468050-smg-decreto-municipal-30/file",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "Feriado móvel na sexta-feira da semana seguinte a Corpus Christi (Páscoa + 68 dias). O Decreto Municipal nº 30/2026, art. 2º, fixa 12/06/2026 como o feriado religioso do padroeiro; a página oficial de feriados cita a Lei nº 13.903/2024, art. 4º."
+      }
+    },
+    {
+      "nome": "Aniversário de Londrina",
+      "data": "12-10",
+      "fonte": {
+        "norma": "Lei Municipal nº 13.903, de 27 de dezembro de 2024, art. 4º",
+        "url": "https://portal.londrina.pr.gov.br/feriados-pontos-facultativos",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A página oficial de feriados da Prefeitura de Londrina transcreve o art. 4º da Lei Municipal nº 13.903/2024 (\"São considerados feriados as seguintes datas\") e lista esta data. Texto integral da lei não conferido."
+      }
+    }
+  ]
+}

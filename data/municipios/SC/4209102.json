@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 4209102,
+  "municipio": "Joinville",
+  "uf": "SC",
+  "feriados": [
+    {
+      "nome": "Aniversário de Joinville",
+      "data": "03-09",
+      "fonte": {
+        "norma": "Lei Municipal nº 2.576/1991",
+        "url": "https://www.joinville.sc.gov.br/publicacoes/calendario-de-feriados-e-pontos-facultativos-do-municipio-de-joinville-2026/",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Calendário de Feriados e Pontos Facultativos 2026 publicado pela Prefeitura de Joinville lista esta data como feriado e cita a Lei Municipal nº 2.576/1991. Texto da lei não conferido."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 2.576/1991",
+        "url": "https://www.joinville.sc.gov.br/publicacoes/calendario-de-feriados-e-pontos-facultativos-do-municipio-de-joinville-2026/",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Calendário de Feriados e Pontos Facultativos 2026 publicado pela Prefeitura de Joinville lista esta data como feriado e cita a Lei Municipal nº 2.576/1991. Texto da lei não conferido."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 2.576/1991; Lei nº 484/1958",
+        "url": "https://www.joinville.sc.gov.br/publicacoes/calendario-de-feriados-e-pontos-facultativos-do-municipio-de-joinville-2026/",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Calendário de Feriados e Pontos Facultativos 2026 publicado pela Prefeitura de Joinville lista esta data como feriado e cita a Lei Municipal nº 2.576/1991 e a Lei nº 484/1958. Texto das leis não conferido."
+      }
+    }
+  ]
+}

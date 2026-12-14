@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 1500800,
+  "municipio": "Ananindeua",
+  "uf": "PA",
+  "feriados": [
+    {
+      "nome": "Aniversário de Ananindeua",
+      "data": "01-03",
+      "fonte": {
+        "norma": "Decreto Municipal nº 3.380, de 7 de janeiro de 2026",
+        "url": "https://www.ananindeua.pa.gov.br/midias/legislacao/2569_decreto_n_3.380_de_07_de_janeiro_de_2026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Municipal nº 3.380/2026 lista 3 de janeiro como feriado municipal e cita nos considerandos a Lei Municipal nº 584/1975 como base."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 3.380, de 7 de janeiro de 2026",
+        "url": "https://www.ananindeua.pa.gov.br/midias/legislacao/2569_decreto_n_3.380_de_07_de_janeiro_de_2026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Municipal nº 3.380/2026 (feriados e pontos facultativos de 2026) lista esta data como feriado municipal. Nos considerandos, cita a Lei Municipal nº 2.162/2005 (feriados religiosos), sem indicar as datas."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 3.380, de 7 de janeiro de 2026",
+        "url": "https://www.ananindeua.pa.gov.br/midias/legislacao/2569_decreto_n_3.380_de_07_de_janeiro_de_2026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Municipal nº 3.380/2026 (feriados e pontos facultativos de 2026) lista esta data como feriado municipal. Nos considerandos, cita a Lei Municipal nº 2.162/2005 (feriados religiosos), sem indicar as datas."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Conceição",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Decreto Municipal nº 3.380, de 7 de janeiro de 2026",
+        "url": "https://www.ananindeua.pa.gov.br/midias/legislacao/2569_decreto_n_3.380_de_07_de_janeiro_de_2026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O Decreto Municipal nº 3.380/2026 (feriados e pontos facultativos de 2026) lista esta data como feriado municipal. Nos considerandos, cita a Lei Municipal nº 2.162/2005 (feriados religiosos), sem indicar as datas."
+      }
+    }
+  ]
+}
