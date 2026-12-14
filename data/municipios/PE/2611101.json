@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2611101,
+  "municipio": "Petrolina",
+  "uf": "PE",
+  "feriados": [
+    {
+      "nome": "Sexta-feira da Paixão",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 013, de 3 de fevereiro de 2026 (calendário de feriados de 2026)",
+        "url": "https://petrolina.pe.gov.br/wp-content/uploads/2020/06/Feriados-2026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O decreto lista a data como feriado em 2026. A Portaria nº 126/DF/2026 da JFPE atribui os feriados municipais de Petrolina à Lei Municipal nº 2.361, de 12 de abril de 2011, e lista as mesmas cinco datas. Texto da lei ainda não conferido."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 013, de 3 de fevereiro de 2026 (calendário de feriados de 2026)",
+        "url": "https://petrolina.pe.gov.br/wp-content/uploads/2020/06/Feriados-2026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O decreto lista a data como feriado em 2026. A Portaria nº 126/DF/2026 da JFPE atribui os feriados municipais de Petrolina à Lei Municipal nº 2.361, de 12 de abril de 2011, e lista as mesmas cinco datas. Texto da lei ainda não conferido."
+      }
+    },
+    {
+      "nome": "Dia de São João",
+      "data": "06-24",
+      "fonte": {
+        "norma": "Decreto Municipal nº 013, de 3 de fevereiro de 2026 (calendário de feriados de 2026)",
+        "url": "https://petrolina.pe.gov.br/wp-content/uploads/2020/06/Feriados-2026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O decreto lista a data como feriado em 2026. A Portaria nº 126/DF/2026 da JFPE atribui os feriados municipais de Petrolina à Lei Municipal nº 2.361, de 12 de abril de 2011, e lista as mesmas cinco datas. Texto da lei ainda não conferido."
+      }
+    },
+    {
+      "nome": "Nossa Senhora Rainha dos Anjos, padroeira de Petrolina",
+      "data": "08-15",
+      "fonte": {
+        "norma": "Decreto Municipal nº 013, de 3 de fevereiro de 2026 (calendário de feriados de 2026)",
+        "url": "https://petrolina.pe.gov.br/wp-content/uploads/2020/06/Feriados-2026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O decreto lista a data como feriado em 2026. A Portaria nº 126/DF/2026 da JFPE atribui os feriados municipais de Petrolina à Lei Municipal nº 2.361, de 12 de abril de 2011, e lista as mesmas cinco datas. Texto da lei ainda não conferido."
+      }
+    },
+    {
+      "nome": "Emancipação Política de Petrolina",
+      "data": "09-21",
+      "fonte": {
+        "norma": "Decreto Municipal nº 013, de 3 de fevereiro de 2026 (calendário de feriados de 2026)",
+        "url": "https://petrolina.pe.gov.br/wp-content/uploads/2020/06/Feriados-2026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O decreto lista a data como feriado em 2026. A Portaria nº 126/DF/2026 da JFPE atribui os feriados municipais de Petrolina à Lei Municipal nº 2.361, de 12 de abril de 2011, e lista as mesmas cinco datas. Texto da lei ainda não conferido."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2607901,
+  "municipio": "Jaboatão dos Guararapes",
+  "uf": "PE",
+  "feriados": [
+    {
+      "nome": "Santo Amaro, padroeiro de Jaboatão dos Guararapes",
+      "data": "01-15",
+      "fonte": {
+        "norma": "Lei Municipal nº 1.247, de 15 de dezembro de 2015",
+        "url": "https://www.jfpe.jus.br/index.php/feriados.html?view=article&id=217%3Aferiadossubsecoes&catid=274",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A página de feriados nas subseções da JFPE (Portaria nº 126/DF, de 18/06/2026) cita esta lei para os feriados de Jaboatão dos Guararapes. Texto da lei ainda não conferido. A lista do TJPE (atualizada em 14/01/2026) também traz esta data."
+      }
+    },
+    {
+      "nome": "Sexta-feira da Paixão",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.247, de 15 de dezembro de 2015",
+        "url": "https://www.jfpe.jus.br/index.php/feriados.html?view=article&id=217%3Aferiadossubsecoes&catid=274",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A página de feriados nas subseções da JFPE (Portaria nº 126/DF, de 18/06/2026) cita esta lei para os feriados de Jaboatão dos Guararapes. Texto da lei ainda não conferido."
+      }
+    },
+    {
+      "nome": "Nossa Senhora dos Prazeres",
+      "pascoa": 8,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.247, de 15 de dezembro de 2015",
+        "url": "https://www.jfpe.jus.br/index.php/feriados.html?view=article&id=217%3Aferiadossubsecoes&catid=274",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A página de feriados nas subseções da JFPE (Portaria nº 126/DF, de 18/06/2026) cita esta lei para os feriados de Jaboatão dos Guararapes. Texto da lei ainda não conferido. Feriado móvel: segunda-feira depois do segundo domingo da Páscoa (Páscoa + 8 dias)."
+      }
+    },
+    {
+      "nome": "Fundação do Município",
+      "data": "05-04",
+      "fonte": {
+        "norma": "Lei Municipal nº 1.247, de 15 de dezembro de 2015",
+        "url": "https://www.jfpe.jus.br/index.php/feriados.html?view=article&id=217%3Aferiadossubsecoes&catid=274",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A página de feriados nas subseções da JFPE (Portaria nº 126/DF, de 18/06/2026) cita esta lei para os feriados de Jaboatão dos Guararapes. Texto da lei ainda não conferido. A lista do TJPE (atualizada em 14/01/2026) também traz esta data."
+      }
+    },
+    {
+      "nome": "Dia de São João",
+      "data": "06-24",
+      "fonte": {
+        "norma": "Lei Municipal nº 1.247, de 15 de dezembro de 2015",
+        "url": "https://www.jfpe.jus.br/index.php/feriados.html?view=article&id=217%3Aferiadossubsecoes&catid=274",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A página de feriados nas subseções da JFPE (Portaria nº 126/DF, de 18/06/2026) cita esta lei para os feriados de Jaboatão dos Guararapes. Texto da lei ainda não conferido. A lista do TJPE (atualizada em 14/01/2026) também traz esta data."
+      }
+    }
+  ]
+}

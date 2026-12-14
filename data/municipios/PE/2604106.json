@@ -1,0 +1,64 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2604106,
+  "municipio": "Caruaru",
+  "uf": "PE",
+  "feriados": [
+    {
+      "nome": "Sexta-feira da Paixão",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 2.959, de 19 de junho de 1985, art. 1º",
+        "url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/1985/6499/lei_2.959_de_junho_de_1985_-_declara_feriado_nos_dias_18_de_maio_24_de_junho_e_15_de_setembro.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "O art. 1º diz: \"São feriados municipais os dias 18 de maio, 24 de junho, 15 de setembro e a Sexta-Feira da Paixão.\" A Portaria nº 126/DF/2026 da JFPE (feriados nas subseções) lista as mesmas quatro datas para Caruaru."
+      }
+    },
+    {
+      "nome": "Emancipação Política de Caruaru",
+      "data": "05-18",
+      "fonte": {
+        "norma": "Lei Municipal nº 2.959, de 19 de junho de 1985, art. 1º",
+        "url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/1985/6499/lei_2.959_de_junho_de_1985_-_declara_feriado_nos_dias_18_de_maio_24_de_junho_e_15_de_setembro.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "O art. 1º diz: \"São feriados municipais os dias 18 de maio, 24 de junho, 15 de setembro e a Sexta-Feira da Paixão.\" A Portaria nº 126/DF/2026 da JFPE (feriados nas subseções) lista as mesmas quatro datas para Caruaru."
+      }
+    },
+    {
+      "nome": "Dia de São João",
+      "data": "06-24",
+      "fonte": {
+        "norma": "Lei Municipal nº 2.959, de 19 de junho de 1985, art. 1º",
+        "url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/1985/6499/lei_2.959_de_junho_de_1985_-_declara_feriado_nos_dias_18_de_maio_24_de_junho_e_15_de_setembro.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "O art. 1º diz: \"São feriados municipais os dias 18 de maio, 24 de junho, 15 de setembro e a Sexta-Feira da Paixão.\" A Portaria nº 126/DF/2026 da JFPE (feriados nas subseções) lista as mesmas quatro datas para Caruaru."
+      }
+    },
+    {
+      "nome": "Nossa Senhora das Dores, padroeira de Caruaru",
+      "data": "09-15",
+      "fonte": {
+        "norma": "Lei Municipal nº 2.959, de 19 de junho de 1985, art. 1º",
+        "url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/1985/6499/lei_2.959_de_junho_de_1985_-_declara_feriado_nos_dias_18_de_maio_24_de_junho_e_15_de_setembro.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "O art. 1º diz: \"São feriados municipais os dias 18 de maio, 24 de junho, 15 de setembro e a Sexta-Feira da Paixão.\" A Portaria nº 126/DF/2026 da JFPE (feriados nas subseções) lista as mesmas quatro datas para Caruaru."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "desde": 2025,
+      "fonte": {
+        "norma": "Lei Municipal nº 7.334, de 23 de dezembro de 2024, art. 1º",
+        "url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9888/lei_7334_-_projeto_de_lei_9995_-_corpus_christi.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "O art. 1º declara feriado municipal o dia de Corpus Christi. No mesmo dia, a Lei nº 7.333/2024 revogou a Lei nº 3.564/1993, que fazia do dia 29 de junho (São Pedro) feriado municipal; por isso 29/06 não entra. A lista do TJPE (atualizada em 14/01/2026) ainda traz 29/06 e não traz Corpus Christi."
+      }
+    }
+  ]
+}
