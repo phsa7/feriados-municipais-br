@@ -57,7 +57,8 @@ Obrigado por ajudar! O objetivo é ter os feriados municipais de todos os 5.571 
 | `municipio`, `uf` | Nome e UF exatamente como em `municipios.csv`. |
 | `feriados[].nome` | Nome do feriado. |
 | `feriados[].data` | Feriado de data fixa, no formato `MM-DD`. Ex.: `"12-08"`. |
-| `feriados[].pascoa` | Feriado móvel, em dias a partir do Domingo de Páscoa. Sexta-feira Santa = `-2`, Corpus Christi = `60`, terça de Carnaval = `-47`. Use `data` **ou** `pascoa`, nunca os dois. |
+| `feriados[].pascoa` | Feriado móvel, em dias a partir do Domingo de Páscoa. Sexta-feira Santa = `-2`, Corpus Christi = `60`, terça de Carnaval = `-47`. Use só um entre `data`, `pascoa` e `dia_da_semana`. |
+| `feriados[].dia_da_semana` | Feriado num dia da semana de um mês, ex.: segunda segunda-feira de maio = `{ "mes": 5, "dia": "segunda", "ordem": 2 }`. `dia`: `domingo`, `segunda`, `terca`, `quarta`, `quinta`, `sexta` ou `sabado`. `ordem`: `1` a `4`, ou `-1` para a última do mês. |
 | `feriados[].desde` / `ate` | Opcional. Ano em que o feriado passou a valer ou deixou de valer. |
 | `fonte.norma` | Número e data da lei (e artigo, se puder). |
 | `fonte.url` | Link onde a lei pode ser conferida. |

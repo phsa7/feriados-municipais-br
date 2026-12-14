@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  pascoa, feriados, feriadosEstaduais, estadosDisponiveis, feriadosMunicipais, feriadosNacionais, ehFeriado, ehDiaUtil, diasUteis, somarDiasUteis, municipio, municipiosDisponiveis,
+  pascoa, diaDaSemanaNoMes, feriados, feriadosEstaduais, estadosDisponiveis, feriadosMunicipais, feriadosNacionais, ehFeriado, ehDiaUtil, diasUteis, somarDiasUteis, municipio, municipiosDisponiveis,
 } from '../index.js';
 
 const SAO_PAULO = 3550308;
@@ -76,4 +76,26 @@ test('Brasília usa os feriados distritais do DF', () => {
   assert.equal(ehDiaUtil('2026-06-04', BRASILIA), false);
   assert.equal(ehDiaUtil('2026-04-03', BRASILIA), false);
   assert.equal(ehDiaUtil('2026-11-30', SAO_PAULO), true);
+});
+
+test('diaDaSemanaNoMes', () => {
+  assert.equal(diaDaSemanaNoMes(2026, 5, 'segunda', 2), '2026-05-11');
+  assert.equal(diaDaSemanaNoMes(2027, 5, 'segunda', 2), '2027-05-10');
+  assert.equal(diaDaSemanaNoMes(2026, 1, 'domingo', 1), '2026-01-04');
+  assert.equal(diaDaSemanaNoMes(2026, 5, 'segunda', -1), '2026-05-25');
+  assert.equal(diaDaSemanaNoMes(2026, 12, 'quinta', -1), '2026-12-31');
+  assert.equal(diaDaSemanaNoMes(2028, 2, 'sexta', -1), '2028-02-25');
+  assert.throws(() => diaDaSemanaNoMes(2026, 5, 'feriado', 1), RangeError);
+  assert.throws(() => diaDaSemanaNoMes(2026, 5, 'segunda', 5), RangeError);
+  // confere contra força bruta em vários anos
+  const nomes = ['domingo', 'segunda', 'terca', 'quarta', 'quinta', 'sexta', 'sabado'];
+  for (let ano = 2020; ano <= 2035; ano++) for (let mes = 1; mes <= 12; mes++) for (const dia of nomes) {
+    const datas = [];
+    for (let d = 1; d <= 31; d++) {
+      const t = new Date(Date.UTC(ano, mes - 1, d));
+      if (t.getUTCMonth() === mes - 1 && nomes[t.getUTCDay()] === dia) datas.push(t.toISOString().slice(0, 10));
+    }
+    for (const ordem of [1, 2, 3, 4]) assert.equal(diaDaSemanaNoMes(ano, mes, dia, ordem), datas[ordem - 1]);
+    assert.equal(diaDaSemanaNoMes(ano, mes, dia, -1), datas.at(-1));
+  }
 });

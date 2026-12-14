@@ -23,7 +23,7 @@ Título, descrição, comentários e campos de texto do JSON servem para descrev
 6. Quando a fonte não é o texto da lei, confirmar com uma **segunda fonte independente** (calendário do tribunal da comarca ou decreto anual da prefeitura) e verificar se a lei não foi revogada ou alterada.
 7. **Duas fontes de órgãos diferentes** são obrigatórias para remover um feriado ou mudar a data de um feriado existente.
 8. A Lei Federal nº 9.093/1995 limita os feriados religiosos municipais a quatro, incluindo a Sexta-feira Santa, e permite aos estados a data magna fixada em lei estadual. Mais que isso indica erro, ponto facultativo ou lei específica que precisa ser citada.
-9. Datas móveis: conferir o deslocamento (`pascoa: -2` Sexta-feira Santa, `60` Corpus Christi, `-47` terça de Carnaval).
+9. Datas móveis: conferir o deslocamento (`pascoa: -2` Sexta-feira Santa, `60` Corpus Christi, `-47` terça de Carnaval) e as regras de `dia_da_semana` (mês, dia e ordem iguais aos da lei; confira a data calculada no calendário do ano).
 
 ## 4. Fontes que ainda não são o texto da lei
 

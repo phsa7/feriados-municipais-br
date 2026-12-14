@@ -76,7 +76,7 @@ Formato de cada feriado:
 }
 ```
 
-Feriados fixos usam `data` (`MM-DD`); móveis usam `pascoa` (dias em relação ao Domingo de Páscoa). O campo `verificacao` diz o quão direta é a fonte: `texto_da_lei`, `documento_oficial` (ex.: calendário de tribunal que cita a lei) ou `secundaria`. O schema completo está em [schema/municipio.schema.json](schema/municipio.schema.json).
+Feriados fixos usam `data` (`MM-DD`); móveis usam `pascoa` (dias em relação ao Domingo de Páscoa); os que caem num dia da semana usam `dia_da_semana` (ex.: segunda segunda-feira de maio = `{ "mes": 5, "dia": "segunda", "ordem": 2 }`, com `ordem` de 1 a 4 ou -1 para a última). O campo `verificacao` diz o quão direta é a fonte: `texto_da_lei`, `documento_oficial` (ex.: calendário de tribunal que cita a lei) ou `secundaria`. O schema completo está em [schema/municipio.schema.json](schema/municipio.schema.json).
 
 ## O que entra e o que não entra
 

@@ -21,14 +21,26 @@
       "type": "object",
       "additionalProperties": false,
       "required": ["nome", "fonte"],
-      "oneOf": [{ "required": ["data"] }, { "required": ["pascoa"] }],
+      "oneOf": [{ "required": ["data"] }, { "required": ["pascoa"] }, { "required": ["dia_da_semana"] }],
       "properties": {
         "nome": { "type": "string", "minLength": 3 },
         "data": { "type": "string", "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$", "description": "Feriado de data fixa, no formato MM-DD" },
         "pascoa": { "type": "integer", "minimum": -60, "maximum": 70, "description": "Feriado móvel: dias em relação ao Domingo de Páscoa (Sexta-feira Santa = -2, Corpus Christi = 60)" },
+        "dia_da_semana": { "$ref": "#/$defs/dia_da_semana" },
         "desde": { "type": "integer", "minimum": 1800, "description": "Primeiro ano em que o feriado vale" },
         "ate": { "type": "integer", "minimum": 1800, "description": "Último ano em que o feriado vale (se foi revogado)" },
         "fonte": { "$ref": "#/$defs/fonte" }
+      }
+    },
+    "dia_da_semana": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mes", "dia", "ordem"],
+      "description": "Feriado em um dia da semana de um mês, ex.: segunda segunda-feira de maio = { \"mes\": 5, \"dia\": \"segunda\", \"ordem\": 2 }",
+      "properties": {
+        "mes": { "type": "integer", "minimum": 1, "maximum": 12 },
+        "dia": { "enum": ["domingo", "segunda", "terca", "quarta", "quinta", "sexta", "sabado"] },
+        "ordem": { "enum": [1, 2, 3, 4, -1], "description": "1 a 4 = primeira a quarta ocorrência no mês; -1 = última" }
       }
     },
     "fonte": {

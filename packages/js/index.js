@@ -49,6 +49,24 @@ const diaDaSemana = (dataIso) => {
   return new Date(Date.UTC(a, m - 1, d)).getUTCDay();
 };
 
+const DIAS_DA_SEMANA = ['domingo', 'segunda', 'terca', 'quarta', 'quinta', 'sexta', 'sabado'];
+
+/**
+ * Data da n-ésima ocorrência de um dia da semana no mês (ordem 1 a 4, ou -1 para a última).
+ * Ex.: diaDaSemanaNoMes(2026, 5, 'segunda', 2) === '2026-05-11'.
+ */
+export function diaDaSemanaNoMes(ano, mes, dia, ordem) {
+  const alvo = DIAS_DA_SEMANA.indexOf(dia);
+  if (alvo < 0) throw new RangeError(`Dia da semana inválido: ${dia}`);
+  if (ordem === -1) {
+    const ultimo = new Date(Date.UTC(ano, mes, 0));
+    return iso(ano, mes, ultimo.getUTCDate() - ((ultimo.getUTCDay() - alvo + 7) % 7));
+  }
+  if (![1, 2, 3, 4].includes(ordem)) throw new RangeError(`Ordem inválida: ${ordem} (use 1 a 4 ou -1)`);
+  const primeiro = new Date(Date.UTC(ano, mes - 1, 1)).getUTCDay();
+  return iso(ano, mes, 1 + ((alvo - primeiro + 7) % 7) + 7 * (ordem - 1));
+}
+
 const vale = (f, ano) => (f.desde === undefined || ano >= f.desde) && (f.ate === undefined || ano <= f.ate);
 
 // Brasília é o único município do DF e não tem feriados municipais próprios:
@@ -80,10 +98,17 @@ export function estadosDisponiveis() {
   return Object.keys(base.estados ?? {}).sort();
 }
 
+function dataNoAno(f, ano, p) {
+  if (f.data) return `${ano}-${f.data}`;
+  if (f.pascoa !== undefined) return somarDias(p, f.pascoa);
+  const { mes, dia, ordem } = f.dia_da_semana;
+  return diaDaSemanaNoMes(ano, mes, dia, ordem);
+}
+
 const expandir = (lista, ano, esfera) => {
   const p = pascoa(ano);
   return lista.filter((f) => vale(f, ano)).map((f) => ({
-    data: f.data ? `${ano}-${f.data}` : somarDias(p, f.pascoa), nome: f.nome, esfera, fonte: f.fonte,
+    data: dataNoAno(f, ano, p), nome: f.nome, esfera, fonte: f.fonte,
   })).sort((a, b) => a.data.localeCompare(b.data));
 };
 

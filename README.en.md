@@ -90,7 +90,7 @@ Each holiday looks like this:
 }
 ```
 
-Fixed holidays use `data` (`MM-DD`); movable ones use `pascoa` (days relative to Easter Sunday). `verificacao` says how direct the source is: `texto_da_lei` (the law's text), `documento_oficial` (e.g. a court calendar that cites the law) or `secundaria` (secondary). Full schema: [schema/municipio.schema.json](schema/municipio.schema.json).
+Fixed holidays use `data` (`MM-DD`); movable ones use `pascoa` (days relative to Easter Sunday); those tied to a weekday use `dia_da_semana` (e.g. second Monday of May = `{ "mes": 5, "dia": "segunda", "ordem": 2 }`, `ordem` 1 to 4 or -1 for the last one). `verificacao` says how direct the source is: `texto_da_lei` (the law's text), `documento_oficial` (e.g. a court calendar that cites the law) or `secundaria` (secondary). Full schema: [schema/municipio.schema.json](schema/municipio.schema.json).
 
 ## Scope
 

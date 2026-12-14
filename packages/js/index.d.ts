@@ -17,10 +17,21 @@ export interface Feriado {
   fonte: Fonte;
 }
 
+export type DiaDaSemana = 'domingo' | 'segunda' | 'terca' | 'quarta' | 'quinta' | 'sexta' | 'sabado';
+
+export interface RegraDiaDaSemana {
+  /** 1 a 12 */
+  mes: number;
+  dia: DiaDaSemana;
+  /** 1 a 4 = primeira a quarta ocorrência no mês; -1 = última. */
+  ordem: 1 | 2 | 3 | 4 | -1;
+}
+
 export interface FeriadoCadastrado {
   nome: string;
   data?: string;
   pascoa?: number;
+  dia_da_semana?: RegraDiaDaSemana;
   desde?: number;
   ate?: number;
   fonte: Required<Pick<Fonte, 'norma' | 'url' | 'verificacao' | 'consultado_em'>> & Pick<Fonte, 'observacao'>;
@@ -34,6 +45,7 @@ export interface Municipio {
 }
 
 export function pascoa(ano: number): string;
+export function diaDaSemanaNoMes(ano: number, mes: number, dia: DiaDaSemana, ordem: 1 | 2 | 3 | 4 | -1): string;
 export function municipio(ibge: number | string): Municipio | null;
 export function municipiosDisponiveis(): Array<Pick<Municipio, 'ibge' | 'municipio' | 'uf'>>;
 export function feriadosNacionais(ano: number): Feriado[];

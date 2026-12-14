@@ -13,6 +13,7 @@ __all__ = [
     "Feriado",
     "MunicipioSemDados",
     "pascoa",
+    "dia_da_semana_no_mes",
     "municipio",
     "municipios_disponiveis",
     "feriados_nacionais",
@@ -81,6 +82,27 @@ def pascoa(ano: int) -> date:
     return date(ano, mes, dia)
 
 
+_DIAS_DA_SEMANA = ["segunda", "terca", "quarta", "quinta", "sexta", "sabado", "domingo"]
+
+
+def dia_da_semana_no_mes(ano: int, mes: int, dia: str, ordem: int) -> date:
+    """N-ésima ocorrência de um dia da semana no mês (ordem 1 a 4, ou -1 para a última).
+
+    Ex.: dia_da_semana_no_mes(2026, 5, "segunda", 2) == date(2026, 5, 11).
+    """
+    if dia not in _DIAS_DA_SEMANA:
+        raise ValueError(f"Dia da semana inválido: {dia}")
+    alvo = _DIAS_DA_SEMANA.index(dia)
+    if ordem == -1:
+        proximo = date(ano + (mes == 12), mes % 12 + 1, 1)
+        ultimo = proximo - timedelta(days=1)
+        return ultimo - timedelta(days=(ultimo.weekday() - alvo) % 7)
+    if ordem not in (1, 2, 3, 4):
+        raise ValueError(f"Ordem inválida: {ordem} (use 1 a 4 ou -1)")
+    primeiro = date(ano, mes, 1)
+    return primeiro + timedelta(days=(alvo - primeiro.weekday()) % 7 + 7 * (ordem - 1))
+
+
 def _vale(desde: Optional[int], ate: Optional[int], ano: int) -> bool:
     return (desde is None or ano >= desde) and (ate is None or ano <= ate)
 
@@ -123,8 +145,11 @@ def _expandir(lista: List[Dict[str, Any]], ano: int, esfera: str) -> List[Feriad
         if "data" in f:
             mes, dia = (int(x) for x in f["data"].split("-"))
             d = date(ano, mes, dia)
-        else:
+        elif "pascoa" in f:
             d = p + timedelta(days=f["pascoa"])
+        else:
+            r = f["dia_da_semana"]
+            d = dia_da_semana_no_mes(ano, r["mes"], r["dia"], r["ordem"])
         saida.append(Feriado(d, f["nome"], esfera, f["fonte"]))
     return sorted(saida, key=lambda x: x.data)
 

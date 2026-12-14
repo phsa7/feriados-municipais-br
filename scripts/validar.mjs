@@ -8,7 +8,10 @@ const erros = [];
 const UFS = { RO: 'Rondônia', AC: 'Acre', AM: 'Amazonas', RR: 'Roraima', PA: 'Pará', AP: 'Amapá', TO: 'Tocantins', MA: 'Maranhão', PI: 'Piauí', CE: 'Ceará', RN: 'Rio Grande do Norte', PB: 'Paraíba', PE: 'Pernambuco', AL: 'Alagoas', SE: 'Sergipe', BA: 'Bahia', MG: 'Minas Gerais', ES: 'Espírito Santo', RJ: 'Rio de Janeiro', SP: 'São Paulo', PR: 'Paraná', SC: 'Santa Catarina', RS: 'Rio Grande do Sul', MS: 'Mato Grosso do Sul', MT: 'Mato Grosso', GO: 'Goiás', DF: 'Distrito Federal' };
 const CHAVES_ESTADO = new Set(['$schema', 'uf', 'estado', 'feriados']);
 const CHAVES_MUNICIPIO = new Set(['$schema', 'ibge', 'municipio', 'uf', 'feriados']);
-const CHAVES_FERIADO = new Set(['nome', 'data', 'pascoa', 'desde', 'ate', 'fonte']);
+const CHAVES_FERIADO = new Set(['nome', 'data', 'pascoa', 'dia_da_semana', 'desde', 'ate', 'fonte']);
+const CHAVES_DIA_DA_SEMANA = new Set(['mes', 'dia', 'ordem']);
+const DIAS_DA_SEMANA = new Set(['domingo', 'segunda', 'terca', 'quarta', 'quinta', 'sexta', 'sabado']);
+const ORDENS = new Set([1, 2, 3, 4, -1]);
 const CHAVES_FONTE = new Set(['norma', 'url', 'verificacao', 'consultado_em', 'observacao']);
 const VERIFICACOES = new Set(['texto_da_lei', 'documento_oficial', 'secundaria']);
 const DIAS_NO_MES = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
@@ -79,16 +82,27 @@ function validarFeriados(doc, rel, erro) {
     extras(f, CHAVES_FERIADO, onde, erro);
     texto(f.nome, 'nome', onde, erro);
     if (typeof f.nome !== 'string' || f.nome.trim().length < 3) erro(`${onde}: "nome" é obrigatório`);
-    const temData = 'data' in f, temPascoa = 'pascoa' in f;
-    if (temData === temPascoa) erro(`${onde}: informe exatamente um entre "data" (MM-DD) e "pascoa" (dias em relação à Páscoa)`);
+    const temData = 'data' in f, temPascoa = 'pascoa' in f, temSemana = 'dia_da_semana' in f;
+    if (temData + temPascoa + temSemana !== 1) erro(`${onde}: informe exatamente um entre "data" (MM-DD), "pascoa" (dias em relação à Páscoa) e "dia_da_semana" ({ mes, dia, ordem })`);
     if (temData) {
       const m = /^(\d{2})-(\d{2})$/.exec(String(f.data));
       if (!m || +m[1] < 1 || +m[1] > 12 || +m[2] < 1 || +m[2] > DIAS_NO_MES[+m[1] - 1]) erro(`${onde}: "data" deve estar no formato MM-DD e ser uma data válida`);
     }
     if (temPascoa && (!Number.isInteger(f.pascoa) || f.pascoa < -60 || f.pascoa > 70)) erro(`${onde}: "pascoa" deve ser um inteiro entre -60 e 70`);
+    if (temSemana) {
+      const s = f.dia_da_semana;
+      if (typeof s !== 'object' || s === null || Array.isArray(s)) erro(`${onde}: "dia_da_semana" deve ser um objeto { mes, dia, ordem }`);
+      else {
+        extras(s, CHAVES_DIA_DA_SEMANA, `${onde}.dia_da_semana`, erro);
+        if (!Number.isInteger(s.mes) || s.mes < 1 || s.mes > 12) erro(`${onde}: "dia_da_semana.mes" deve ser um inteiro de 1 a 12`);
+        if (!DIAS_DA_SEMANA.has(s.dia)) erro(`${onde}: "dia_da_semana.dia" deve ser domingo, segunda, terca, quarta, quinta, sexta ou sabado`);
+        if (!ORDENS.has(s.ordem)) erro(`${onde}: "dia_da_semana.ordem" deve ser 1, 2, 3, 4 ou -1 (última do mês)`);
+      }
+    }
     for (const k of ['desde', 'ate']) if (k in f && (!Number.isInteger(f[k]) || f[k] < 1800)) erro(`${onde}: "${k}" deve ser um ano`);
     if ('desde' in f && 'ate' in f && f.ate < f.desde) erro(`${onde}: "ate" não pode ser anterior a "desde"`);
-    const chave = temData ? `d${f.data}` : `p${f.pascoa}`;
+    const s = f.dia_da_semana ?? {};
+    const chave = temData ? `d${f.data}` : temPascoa ? `p${f.pascoa}` : `s${s.mes}-${s.dia}-${s.ordem}`;
     if (vistos.has(chave)) erro(`${onde}: feriado repetido na mesma data`);
     vistos.add(chave);
 

@@ -1,9 +1,10 @@
-from datetime import date
+from datetime import date, timedelta
 
 import pytest
 
 from feriados_municipais_br import (
     MunicipioSemDados,
+    dia_da_semana_no_mes,
     dias_uteis,
     estados_disponiveis,
     feriados_estaduais,
@@ -81,3 +82,28 @@ def test_brasilia_usa_feriados_do_df():
     assert {f.data for f in feriados(brasilia, 2026)} >= {date(2026, 11, 30), date(2026, 6, 4), date(2026, 4, 3)}
     assert not eh_dia_util("2026-11-30", brasilia)
     assert not eh_dia_util("2026-06-04", brasilia)
+
+
+def test_dia_da_semana_no_mes():
+    assert dia_da_semana_no_mes(2026, 5, "segunda", 2) == date(2026, 5, 11)
+    assert dia_da_semana_no_mes(2027, 5, "segunda", 2) == date(2027, 5, 10)
+    assert dia_da_semana_no_mes(2026, 1, "domingo", 1) == date(2026, 1, 4)
+    assert dia_da_semana_no_mes(2026, 5, "segunda", -1) == date(2026, 5, 25)
+    assert dia_da_semana_no_mes(2026, 12, "quinta", -1) == date(2026, 12, 31)
+    assert dia_da_semana_no_mes(2028, 2, "sexta", -1) == date(2028, 2, 25)
+    with pytest.raises(ValueError):
+        dia_da_semana_no_mes(2026, 5, "feriado", 1)
+    with pytest.raises(ValueError):
+        dia_da_semana_no_mes(2026, 5, "segunda", 5)
+    nomes = ["segunda", "terca", "quarta", "quinta", "sexta", "sabado", "domingo"]
+    for ano in range(2020, 2036):
+        for mes in range(1, 13):
+            d = date(ano, mes, 1)
+            por_dia = {n: [] for n in nomes}
+            while d.month == mes:
+                por_dia[nomes[d.weekday()]].append(d)
+                d += timedelta(days=1)
+            for nome, datas in por_dia.items():
+                for ordem in (1, 2, 3, 4):
+                    assert dia_da_semana_no_mes(ano, mes, nome, ordem) == datas[ordem - 1]
+                assert dia_da_semana_no_mes(ano, mes, nome, -1) == datas[-1]
