@@ -52,3 +52,17 @@ test('adicionarAoDateHolidays mantém feriado público existente e adiciona os d
 test('adicionarAoDateHolidays recusa objeto que não é date-holidays', () => {
   assert.throws(() => adicionarAoDateHolidays({}, SAO_PAULO), TypeError);
 });
+
+test('regraDateHolidays converte dia da semana do mês', async () => {
+  const { regraDateHolidays } = await import('../date-holidays.js');
+  const semana = (mes, dia, ordem) => regraDateHolidays({ nome: 'X', dia_da_semana: { mes, dia, ordem } });
+  assert.equal(semana(5, 'segunda', 2), '2nd monday in May');
+  assert.equal(semana(8, 'domingo', 1), '1st sunday in August');
+  assert.equal(semana(11, 'quinta', 4), '4th thursday in November');
+  assert.equal(semana(5, 'segunda', -1), 'monday before 06-01');
+  assert.equal(semana(12, 'sexta', -1), 'friday before 01-01');
+  assert.equal(regraDateHolidays({ nome: 'X', dia_da_semana: { mes: 5, dia: 'segunda', ordem: 2 }, desde: 2020, ate: 2030 }),
+    '2nd monday in May since 2020 prior to 2031');
+  assert.throws(() => semana(5, 'feriado', 2), TypeError);
+  assert.throws(() => semana(13, 'segunda', 2), TypeError);
+});

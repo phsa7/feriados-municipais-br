@@ -58,6 +58,7 @@ const DIAS_DA_SEMANA = ['domingo', 'segunda', 'terca', 'quarta', 'quinta', 'sext
 export function diaDaSemanaNoMes(ano, mes, dia, ordem) {
   const alvo = DIAS_DA_SEMANA.indexOf(dia);
   if (alvo < 0) throw new RangeError(`Dia da semana inválido: ${dia}`);
+  if (!Number.isInteger(mes) || mes < 1 || mes > 12) throw new RangeError(`Mês inválido: ${mes} (use 1 a 12)`);
   if (ordem === -1) {
     const ultimo = new Date(Date.UTC(ano, mes, 0));
     return iso(ano, mes, ultimo.getUTCDate() - ((ultimo.getUTCDay() - alvo + 7) % 7));

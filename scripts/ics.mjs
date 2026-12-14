@@ -6,7 +6,7 @@ const REPO = 'https://github.com/phsa7/feriados-municipais-br';
 const ESFERA = { nacional: 'Feriado nacional', estadual: 'Feriado estadual', municipal: 'Feriado municipal' };
 
 /** Escapa texto conforme RFC 5545 (3.3.11). */
-export const escapar = (t) => String(t).replace(/\\/g, '\\\\').replace(/;/g, '\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
+export const escapar = (t) => String(t).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
 
 /** Quebra linhas com mais de 75 octetos (RFC 5545, 3.1), sem partir caracteres UTF-8. */
 export function dobrar(linha) {

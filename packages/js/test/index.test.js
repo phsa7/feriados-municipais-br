@@ -135,3 +135,8 @@ test('diaDaSemanaNoMes', () => {
     assert.equal(diaDaSemanaNoMes(ano, mes, dia, -1), datas.at(-1));
   }
 });
+
+test('diaDaSemanaNoMes recusa mês inválido', () => {
+  assert.throws(() => diaDaSemanaNoMes(2026, 13, 'segunda', -1), RangeError);
+  assert.throws(() => diaDaSemanaNoMes(2026, 0, 'segunda', 1), RangeError);
+});

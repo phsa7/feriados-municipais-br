@@ -4,7 +4,7 @@ import * as lib from '../index.js';
 import { gerarIcs, dobrar, escapar } from '../../../scripts/ics.mjs';
 
 test('escapar segue a RFC 5545', () => {
-  assert.equal(escapar('a, b; c\\d\ne'), 'a\\, b\; c\\\\d\\ne');
+  assert.equal(escapar('a, b; c\\d\ne'), 'a\\, b\\; c\\\\d\\ne');
 });
 
 test('dobrar limita linhas a 75 octetos sem partir UTF-8', () => {
@@ -21,4 +21,8 @@ test('gerarIcs produz um VEVENT de dia inteiro por feriado', () => {
   assert.ok(ics.includes('DTSTART;VALUE=DATE:20260125\r\nDTEND;VALUE=DATE:20260126'));
   assert.ok(ics.includes('UID:2026-01-25-3550308@feriados-municipais-br'));
   assert.ok(ics.includes('X-WR-CALNAME:Feriados de São Paulo (SP)'));
+});
+
+test('escapar põe barra antes do ponto e vírgula', () => {
+  assert.equal(escapar('Lei nº 1; art. 2'), 'Lei nº 1\\; art. 2');
 });

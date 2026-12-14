@@ -102,9 +102,11 @@ function validarFeriados(doc, rel, erro) {
     for (const k of ['desde', 'ate']) if (k in f && (!Number.isInteger(f[k]) || f[k] < 1800)) erro(`${onde}: "${k}" deve ser um ano`);
     if ('desde' in f && 'ate' in f && f.ate < f.desde) erro(`${onde}: "ate" não pode ser anterior a "desde"`);
     const s = f.dia_da_semana ?? {};
-    const chave = temData ? `d${f.data}` : temPascoa ? `p${f.pascoa}` : `s${s.mes}-${s.dia}-${s.ordem}`;
-    if (vistos.has(chave)) erro(`${onde}: feriado repetido na mesma data`);
-    vistos.add(chave);
+    if (temData + temPascoa + temSemana === 1) {
+      const chave = temData ? `d${f.data}` : temPascoa ? `p${f.pascoa}` : `s${s.mes}-${s.dia}-${s.ordem}`;
+      if (vistos.has(chave)) erro(`${onde}: feriado repetido na mesma data`);
+      vistos.add(chave);
+    }
 
     const fonte = f.fonte;
     if (typeof fonte !== 'object' || fonte === null) return erro(`${onde}: "fonte" é obrigatória (norma, url, verificacao, consultado_em)`);
