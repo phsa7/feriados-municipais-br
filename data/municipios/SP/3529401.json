@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3529401,
+  "municipio": "Mauá",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Portaria nº 08, de 12 de janeiro de 2026, da Mesa da Câmara Municipal de Mauá",
+        "url": "https://dom.maua.sp.gov.br/public/docs/4bca91237f0a1e6e7d49c8b8529516c4.pdf",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria nº 08/2026 da Câmara Municipal de Mauá lista 03/04/2026 (Paixão de Cristo) como feriado, rotulado como nacional. A Sexta-feira Santa não é feriado nacional por lei federal; incluída porque o município a observa, mas a lei municipal ainda não foi achada."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Portaria nº 08, de 12 de janeiro de 2026, da Mesa da Câmara Municipal de Mauá",
+        "url": "https://dom.maua.sp.gov.br/public/docs/4bca91237f0a1e6e7d49c8b8529516c4.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria nº 08/2026 da Mesa da Câmara Municipal de Mauá (Diário Oficial do Município) lista esta data como feriado municipal em 2026, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Aniversário de Mauá",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Portaria nº 08, de 12 de janeiro de 2026, da Mesa da Câmara Municipal de Mauá",
+        "url": "https://dom.maua.sp.gov.br/public/docs/4bca91237f0a1e6e7d49c8b8529516c4.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria nº 08/2026 da Mesa da Câmara Municipal de Mauá (Diário Oficial do Município) lista esta data como feriado municipal em 2026, sem citar a lei."
+      }
+    }
+  ]
+}
