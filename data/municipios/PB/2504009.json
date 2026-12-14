@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2504009,
+  "municipio": "Campina Grande",
+  "uf": "PB",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 7.197, de 4 de junho de 2019, art. 1º, I",
+        "url": "https://sapl.campinagrande.pb.leg.br/norma/7960",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da lei no SAPL da Câmara Municipal de Campina Grande. A lei revogou as Leis nº 17/1967, 482/1970, 4.775/2009, 6.498/2016 e 7.074/2018."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 7.197, de 4 de junho de 2019, art. 1º, II",
+        "url": "https://sapl.campinagrande.pb.leg.br/norma/7960",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da lei no SAPL da Câmara Municipal de Campina Grande. A lei revogou as Leis nº 17/1967, 482/1970, 4.775/2009, 6.498/2016 e 7.074/2018."
+      }
+    },
+    {
+      "nome": "São João",
+      "data": "06-24",
+      "fonte": {
+        "norma": "Lei Municipal nº 7.197, de 4 de junho de 2019, art. 1º, IV",
+        "url": "https://sapl.campinagrande.pb.leg.br/norma/7960",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da lei no SAPL da Câmara Municipal de Campina Grande. A lei revogou as Leis nº 17/1967, 482/1970, 4.775/2009, 6.498/2016 e 7.074/2018."
+      }
+    },
+    {
+      "nome": "Dia da Consciência Negra",
+      "data": "11-20",
+      "fonte": {
+        "norma": "Lei Municipal nº 9.240, de 1º de julho de 2024, art. 1º",
+        "url": "https://sapl.campinagrande.pb.leg.br/norma/1000086",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da lei no SAPL da Câmara Municipal de Campina Grande."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Conceição, padroeira",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Lei Municipal nº 7.197, de 4 de junho de 2019, art. 1º, III",
+        "url": "https://sapl.campinagrande.pb.leg.br/norma/7960",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da lei no SAPL da Câmara Municipal de Campina Grande. A lei revogou as Leis nº 17/1967, 482/1970, 4.775/2009, 6.498/2016 e 7.074/2018."
+      }
+    }
+  ]
+}

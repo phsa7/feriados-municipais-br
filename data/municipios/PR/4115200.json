@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 4115200,
+  "municipio": "Maringá",
+  "uf": "PR",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 512, de 22 de março de 1967, art. 1º, alínea a",
+        "url": "https://sapl.cmm.pr.gov.br/norma/2292",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Digitalização da lei no SAPL da Câmara Municipal de Maringá. Alterada pelas Leis nº 598/1968, 856/1971, 2.061/1986, 3.541/1994, 4.659/1998 e 4.709/1998, que não mexeram na Sexta-feira Santa nem em Corpus Christi."
+      }
+    },
+    {
+      "nome": "Aniversário de Maringá",
+      "data": "05-10",
+      "fonte": {
+        "norma": "Lei Municipal nº 5.719, de 3 de maio de 2002, art. 1º",
+        "url": "https://sapl.cmm.pr.gov.br/norma/7500",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Lei nº 12.155/2026, que passaria o feriado para a segunda segunda-feira de maio, foi suspensa por liminar do TJPR em abril de 2026; o TRT9 (notícia de 11/05/2026) e o calendário 2026 do TRF4 mantêm 10/05. A Lei nº 8.045/2008 também previa a segunda segunda-feira, salvo quando 10/05 cai em domingo: confira se ela vale antes de usar anos anteriores a 2026."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 512, de 22 de março de 1967, art. 1º, alínea c (\"Corpo de Deus\")",
+        "url": "https://sapl.cmm.pr.gov.br/norma/2292",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Digitalização da lei no SAPL da Câmara Municipal de Maringá. Alterada pelas Leis nº 598/1968, 856/1971, 2.061/1986, 3.541/1994, 4.659/1998 e 4.709/1998, que não mexeram na Sexta-feira Santa nem em Corpus Christi."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Glória, padroeira de Maringá",
+      "data": "08-15",
+      "fonte": {
+        "norma": "Lei Municipal nº 512, de 22 de março de 1967, art. 1º, alínea d, incluída pela Lei nº 4.709, de 20 de novembro de 1998",
+        "url": "https://sapl.cmm.pr.gov.br/norma/6490",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Lei nº 4.659/1998 tinha revogado a alínea d e tornado a data ponto facultativo; a Lei nº 4.709/1998 a restabeleceu como feriado e revogou a Lei nº 4.659/1998."
+      }
+    }
+  ]
+}

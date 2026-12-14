@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 5201108,
+  "municipio": "Anápolis",
+  "uf": "GO",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 93, de 19 de fevereiro de 1968, art. 1º",
+        "url": "https://sapl.anapolis.go.leg.br/norma/3929",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da lei no SAPL da Câmara Municipal de Anápolis."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 93, de 19 de fevereiro de 1968, art. 1º",
+        "url": "https://sapl.anapolis.go.leg.br/norma/3929",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da lei no SAPL da Câmara Municipal de Anápolis."
+      }
+    },
+    {
+      "nome": "Sant'Ana, padroeira de Anápolis",
+      "data": "07-26",
+      "fonte": {
+        "norma": "Lei Municipal nº 2.901, de 23 de setembro de 2002, art. 1º",
+        "url": "https://sapl.anapolis.go.leg.br/norma/1280",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da lei no SAPL da Câmara Municipal de Anápolis."
+      }
+    },
+    {
+      "nome": "Santo Inácio de Loyola e Aniversário da Cidade",
+      "data": "07-31",
+      "fonte": {
+        "norma": "Lei Municipal nº 93, de 19 de fevereiro de 1968, art. 1º",
+        "url": "https://sapl.anapolis.go.leg.br/norma/3929",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da lei no SAPL da Câmara Municipal de Anápolis."
+      }
+    },
+    {
+      "nome": "Finados",
+      "data": "11-02",
+      "fonte": {
+        "norma": "Lei Municipal nº 93, de 19 de fevereiro de 1968, art. 1º",
+        "url": "https://sapl.anapolis.go.leg.br/norma/3929",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da lei no SAPL da Câmara Municipal de Anápolis."
+      }
+    }
+  ]
+}

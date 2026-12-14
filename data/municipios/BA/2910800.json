@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2910800,
+  "municipio": "Feira de Santana",
+  "uf": "BA",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 764, de 9 de maio de 1974, art. 1º, com a redação da Lei nº 851, de 23 de outubro de 1978",
+        "url": "https://www.feiradesantana.ba.gov.br/arquivos/lei851.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da Lei nº 851/1978 publicado pela Prefeitura de Feira de Santana, anexo à página oficial de feriados municipais de 2026."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 764, de 9 de maio de 1974, art. 1º, com a redação da Lei nº 851, de 23 de outubro de 1978",
+        "url": "https://www.feiradesantana.ba.gov.br/arquivos/lei851.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da Lei nº 851/1978 publicado pela Prefeitura de Feira de Santana, anexo à página oficial de feriados municipais de 2026."
+      }
+    },
+    {
+      "nome": "São João",
+      "data": "06-24",
+      "fonte": {
+        "norma": "Lei Municipal nº 764, de 9 de maio de 1974, art. 1º, com a redação da Lei nº 851, de 23 de outubro de 1978",
+        "url": "https://www.feiradesantana.ba.gov.br/arquivos/lei851.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da Lei nº 851/1978 publicado pela Prefeitura de Feira de Santana, anexo à página oficial de feriados municipais de 2026."
+      }
+    },
+    {
+      "nome": "Senhora Sant'Ana, padroeira",
+      "data": "07-26",
+      "fonte": {
+        "norma": "Lei Municipal nº 764, de 9 de maio de 1974, art. 1º, com a redação da Lei nº 851, de 23 de outubro de 1978",
+        "url": "https://www.feiradesantana.ba.gov.br/arquivos/lei851.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Texto da Lei nº 851/1978 publicado pela Prefeitura de Feira de Santana, anexo à página oficial de feriados municipais de 2026."
+      }
+    }
+  ]
+}
