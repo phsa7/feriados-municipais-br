@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 from dataclasses import dataclass, field
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from functools import lru_cache
 from importlib.resources import files
 from typing import Any, Dict, List, Literal, Optional, Union
@@ -70,6 +70,8 @@ class Feriado:
 
 
 def _data(valor: Data) -> date:
+    if isinstance(valor, datetime):
+        return valor.date()
     if isinstance(valor, date):
         return valor
     return date.fromisoformat(valor)
@@ -218,6 +220,10 @@ def eh_feriado(data: Data, ibge: Union[int, str]) -> bool:
     return d in _datas_feriado(int(ibge), d.year)
 
 
+def _eh_inteiro(n: Any) -> bool:
+    return isinstance(n, int) and not isinstance(n, bool)
+
+
 # ---- Pontos facultativos (opcionais) ----
 # Ponto facultativo não é feriado: o órgão decide se abre. As datas vêm de um ato publicado
 # para cada ano (portaria federal), por isso só existem para os anos já cadastrados.
@@ -337,6 +343,8 @@ def dias_uteis(inicio: Data, fim: Data, ibge: Union[int, str], *, sabado_util: b
 
 def somar_dias_uteis(data: Data, n: int, ibge: Union[int, str], *, sabado_util: bool = False, pontos_facultativos: OpcaoPontos = False) -> date:
     """Soma (ou subtrai, se negativo) n dias úteis a partir da data."""
+    if not _eh_inteiro(n):
+        raise TypeError("n deve ser um número inteiro")
     d = _data(data)
     passo = timedelta(days=-1 if n < 0 else 1)
     faltam = abs(n)
@@ -372,9 +380,11 @@ def enesimo_dia_util(
     enesimo_dia_util(2026, 2, 5, 3550308, sabado_util=True).
     Lança ValueError se o mês não tiver tantos dias úteis.
     """
-    if n == 0:
-        raise ValueError("n deve ser diferente de zero")
-    if not 1 <= mes <= 12:
+    if not _eh_inteiro(n) or n == 0:
+        raise ValueError("n deve ser um inteiro diferente de zero")
+    if not _eh_inteiro(ano) or not 1 <= ano <= 9999:
+        raise ValueError(f"Ano inválido: {ano}")
+    if not _eh_inteiro(mes) or not 1 <= mes <= 12:
         raise ValueError(f"Mês inválido: {mes}")
     inicio = date(ano, mes, 1)
     fim = (date(ano + 1, 1, 1) if mes == 12 else date(ano, mes + 1, 1)) - timedelta(days=1)

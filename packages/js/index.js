@@ -212,11 +212,11 @@ function modoPontos(valor) {
  * (true ou 'todos' = pontos facultativos federais não contam como dia útil; 'integral' = só os
  * de dia inteiro não contam, e os de meio período, como a Quarta-feira de Cinzas, contam; padrão false).
  */
-function contaComoUtil(d, ibge, opcoes = {}) {
+function contaComoUtil(d, ibge, opcoes) {
   const s = diaDaSemana(d);
-  if (s === 0 || (s === 6 && !opcoes.sabadoUtil)) return false;
+  if (s === 0 || (s === 6 && !opcoes?.sabadoUtil)) return false;
   if (ehFeriado(d, ibge)) return false;
-  const modo = modoPontos(opcoes.pontosFacultativos);
+  const modo = modoPontos(opcoes?.pontosFacultativos);
   return !(modo && datasPontoFacultativo(Number(d.slice(0, 4)), modo).has(d));
 }
 
@@ -280,7 +280,8 @@ export function diaUtilAnterior(data, ibge, opcoes) {
  */
 export function enesimoDiaUtil(ano, mes, n, ibge, opcoes) {
   if (!Number.isInteger(n) || n === 0) throw new RangeError('n deve ser um inteiro diferente de zero');
-  if (!Number.isInteger(mes) || mes < 1 || mes > 12) throw new RangeError(`Mês inválido: ${mes}`);
+  if (!Number.isInteger(ano) || ano < 1000 || ano > 9999) throw new RangeError(`Ano inválido: ${ano} (use um número de 4 dígitos)`);
+  if (!Number.isInteger(mes) || mes < 1 || mes > 12) throw new RangeError(`Mês inválido: ${JSON.stringify(mes)} (use um número de 1 a 12)`);
   const ultimo = new Date(Date.UTC(ano, mes, 0)).getUTCDate();
   const lista = listarDiasUteis(iso(ano, mes, 1), iso(ano, mes, ultimo), ibge, opcoes);
   const d = n > 0 ? lista[n - 1] : lista[lista.length + n];
