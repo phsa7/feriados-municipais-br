@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "MG",
+  "estado": "Minas Gerais",
+  "feriados": [
+    {
+      "nome": "Data Magna de Minas Gerais",
+      "data": "04-21",
+      "fonte": {
+        "norma": "Constituição do Estado de Minas Gerais, art. 256",
+        "url": "https://www8.tjmg.jus.br/institucional/at/pdf/pc17982026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria Conjunta TJMG/CGJ nº 1.798/2026, art. 1º, V, lista 21 de abril: Tiradentes e Data Magna do Estado de Minas Gerais, citando o art. 256 da Constituição Estadual. Coincide com o feriado nacional de Tiradentes."
+      }
+    }
+  ]
+}

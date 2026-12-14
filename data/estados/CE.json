@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "CE",
+  "estado": "Ceará",
+  "feriados": [
+    {
+      "nome": "Data Magna do Ceará (Abolição da escravatura no Ceará)",
+      "data": "03-25",
+      "desde": 2012,
+      "fonte": {
+        "norma": "Constituição do Estado do Ceará, com a Emenda Constitucional nº 73/2011 (DOE de 6 de dezembro de 2011)",
+        "url": "https://portal.tjce.jus.br/uploads/2026/04/PORT-FERIADOS-E-PONTO-FACULTATIVO-2026-1776690769.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria TJCE nº 2.924/2025 lista 25 de março como feriado estadual (Data Magna) com base na EC estadual nº 73/2011. O 19 de março (São José) aparece só como ponto facultativo."
+      }
+    }
+  ]
+}

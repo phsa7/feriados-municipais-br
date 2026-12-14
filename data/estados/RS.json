@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "RS",
+  "estado": "Rio Grande do Sul",
+  "feriados": [
+    {
+      "nome": "Revolução Farroupilha",
+      "data": "09-20",
+      "fonte": {
+        "norma": "Lei Federal nº 9.093/1995, art. 1º, II; Decreto Estadual nº 36.180/1995",
+        "url": "https://www.trt4.jus.br/portais/documento-ato/1065334/Texto%20Compilado%20Portaria%208%20de%202025%20Calend%C3%A1rio%20Oficial.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria TRT4 nº 8/2025 (calendário oficial, texto compilado) lista 20 de setembro como feriado estadual com essa base. O Decreto Estadual nº 56.699/2022 também o chama de Data Magna Estadual."
+      }
+    }
+  ]
+}

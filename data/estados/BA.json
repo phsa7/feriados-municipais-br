@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "BA",
+  "estado": "Bahia",
+  "feriados": [
+    {
+      "nome": "Independência da Bahia",
+      "data": "07-02",
+      "fonte": {
+        "norma": "Constituição do Estado da Bahia, art. 6º, § 3º",
+        "url": "https://www.tjba.jus.br/primeiravice/wp-content/uploads/2018/02/constituicaoestadualbahia.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-14",
+        "observacao": "Art. 6º, § 3º: O Dois de Julho, data magna da Bahia e da consolidação da Independência do Brasil, é feriado em todo território do Estado."
+      }
+    }
+  ]
+}

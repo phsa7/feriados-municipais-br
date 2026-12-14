@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "PE",
+  "estado": "Pernambuco",
+  "feriados": [
+    {
+      "nome": "Data Magna de Pernambuco (Revolução Pernambucana de 1817)",
+      "data": "03-06",
+      "desde": 2018,
+      "fonte": {
+        "norma": "Lei Estadual nº 16.241, de 2017",
+        "url": "https://www.tre-pe.jus.br/institucional/feriados",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria TRE-PE nº 46/2026 lista 6 de março como Data Magna de Pernambuco com base na Lei Estadual 16.241/2017. Texto da lei ainda não conferido."
+      }
+    }
+  ]
+}

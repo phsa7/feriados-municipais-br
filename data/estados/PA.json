@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "PA",
+  "estado": "Pará",
+  "feriados": [
+    {
+      "nome": "Adesão do Pará à Independência do Brasil",
+      "data": "08-15",
+      "fonte": {
+        "norma": "Decreto Estadual nº 5.122, de 19 de dezembro de 2025, art. 1º",
+        "url": "https://www.normasbrasil.com.br/norma/decreto-5122-2025-pa_488293.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O decreto do calendário de 2026 lista 15 de agosto como adesão do Grão-Pará à independência do Brasil, feriado estadual. A lei que criou o feriado ainda não foi localizada."
+      }
+    }
+  ]
+}
