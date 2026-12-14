@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3106705,
+  "municipio": "Betim",
+  "uf": "MG",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Portaria Conjunta TJMG/CGJ nº 1.798/2026, Anexo Único",
+        "url": "https://www8.tjmg.jus.br/institucional/at/pdf/pc17982026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "A Portaria Conjunta TJMG/CGJ nº 1.798/2026 (Anexo Único) lista a Paixão de Cristo como feriado municipal desta cidade, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 4.731/2008",
+        "url": "https://portal.trt3.jus.br/internet/institucional/calendario/feriados-locais-1/anexo-unico-portaria-trt3-segp-991-de-3-de-novembro-de-2025-ass.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O anexo da Portaria TRT3/SEGP nº 991/2025 (feriados locais de 2026) cita esta norma para a data; a Portaria Conjunta TJMG/CGJ nº 1.798/2026 também lista o feriado. Texto da norma ainda não conferido."
+      }
+    },
+    {
+      "nome": "Nossa Senhora do Carmo, padroeira do município",
+      "data": "07-16",
+      "fonte": {
+        "norma": "Lei Municipal nº 99/1952",
+        "url": "https://portal.trt3.jus.br/internet/institucional/calendario/feriados-locais-1/anexo-unico-portaria-trt3-segp-991-de-3-de-novembro-de-2025-ass.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-14",
+        "observacao": "O anexo da Portaria TRT3/SEGP nº 991/2025 (feriados locais de 2026) cita esta norma para a data; a Portaria Conjunta TJMG/CGJ nº 1.798/2026 também lista o feriado. Texto da norma ainda não conferido."
+      }
+    }
+  ]
+}
