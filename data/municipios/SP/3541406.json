@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3541406,
+  "municipio": "Presidente Prudente",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "São Sebastião, padroeiro de Presidente Prudente",
+      "data": "01-20",
+      "fonte": {
+        "norma": "Decreto Municipal nº 37.274, de 4 de dezembro de 2025 (calendário de feriados de 2026)",
+        "url": "https://diario.presidenteprudente.sp.gov.br/uploads/caderno/26907/bEsm1tUTjqVczZx3Dh0Ycc5RGpNqSsXf.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O decreto lista a data como feriado municipal em 2026, sem citar a lei que o institui."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 37.274, de 4 de dezembro de 2025 (calendário de feriados de 2026)",
+        "url": "https://diario.presidenteprudente.sp.gov.br/uploads/caderno/26907/bEsm1tUTjqVczZx3Dh0Ycc5RGpNqSsXf.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O decreto lista a data como feriado municipal em 2026, sem citar a lei que o institui."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 37.274, de 4 de dezembro de 2025 (calendário de feriados de 2026)",
+        "url": "https://diario.presidenteprudente.sp.gov.br/uploads/caderno/26907/bEsm1tUTjqVczZx3Dh0Ycc5RGpNqSsXf.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O decreto lista a data como feriado municipal em 2026, sem citar a lei que o institui."
+      }
+    },
+    {
+      "nome": "Fundação de Presidente Prudente",
+      "data": "09-14",
+      "fonte": {
+        "norma": "Decreto Municipal nº 37.274, de 4 de dezembro de 2025 (calendário de feriados de 2026)",
+        "url": "https://diario.presidenteprudente.sp.gov.br/uploads/caderno/26907/bEsm1tUTjqVczZx3Dh0Ycc5RGpNqSsXf.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O decreto lista a data como feriado municipal em 2026, sem citar a lei que o institui."
+      }
+    },
+    {
+      "nome": "Imaculada Conceição",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Decreto Municipal nº 37.274, de 4 de dezembro de 2025 (calendário de feriados de 2026)",
+        "url": "https://diario.presidenteprudente.sp.gov.br/uploads/caderno/26907/bEsm1tUTjqVczZx3Dh0Ycc5RGpNqSsXf.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O decreto lista a data como feriado municipal em 2026, sem citar a lei que o institui."
+      }
+    }
+  ]
+}

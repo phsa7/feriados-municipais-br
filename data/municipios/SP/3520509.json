@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3520509,
+  "municipio": "Indaiatuba",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Nossa Senhora da Candelária, padroeira de Indaiatuba",
+      "data": "02-02",
+      "fonte": {
+        "norma": "Decreto Municipal nº 15.809/2026 (feriados de 2027), com base na Lei Municipal nº 8.241, de 23 de outubro de 2024",
+        "url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36309/",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura reproduz a lista de feriados do Decreto nº 15.809 (2027); o Decreto nº 15.527 (2026) traz as mesmas datas, exceto 9 de dezembro. O texto da Lei nº 8.241/2024 ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 15.809/2026 (feriados de 2027), com base na Lei Municipal nº 8.241, de 23 de outubro de 2024",
+        "url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36309/",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura reproduz a lista de feriados do Decreto nº 15.809 (2027); o Decreto nº 15.527 (2026) traz as mesmas datas, exceto 9 de dezembro. O texto da Lei nº 8.241/2024 ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 15.809/2026 (feriados de 2027), com base na Lei Municipal nº 8.241, de 23 de outubro de 2024",
+        "url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36309/",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura reproduz a lista de feriados do Decreto nº 15.809 (2027); o Decreto nº 15.527 (2026) traz as mesmas datas, exceto 9 de dezembro. O texto da Lei nº 8.241/2024 ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Elevação de Indaiatuba a Freguesia (aniversário da cidade)",
+      "data": "12-09",
+      "desde": 2026,
+      "fonte": {
+        "norma": "Decreto Municipal nº 15.809/2026 (feriados de 2027), com base na Lei Municipal nº 8.241, de 23 de outubro de 2024; alterada em 2026 (Imprensa Oficial nº 3.731, de 2 de outubro de 2026)",
+        "url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36182/",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura: a alteração da Lei nº 8.241/2024 publicada em 2/10/2026 tornou o 9 de dezembro feriado municipal; a Prefeitura não teve expediente em 9/12/2026."
+      }
+    }
+  ]
+}

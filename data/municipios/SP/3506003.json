@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3506003,
+  "municipio": "Bauru",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Calendário oficial de feriados e pontos facultativos de 2026 da Prefeitura Municipal de Bauru",
+        "url": "https://www2.bauru.sp.gov.br/feriados.aspx",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "O calendário da Prefeitura lista 03/04/2026 (Paixão de Cristo) como feriado, rotulado como nacional. A Sexta-feira Santa não é feriado nacional por lei federal; incluída porque o município a observa, mas a lei municipal ainda não foi achada."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Calendário oficial de feriados e pontos facultativos de 2026 da Prefeitura Municipal de Bauru",
+        "url": "https://www2.bauru.sp.gov.br/feriados.aspx",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O calendário da Prefeitura lista a data como feriado municipal em 2026, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Aniversário de Bauru",
+      "data": "08-01",
+      "fonte": {
+        "norma": "Calendário oficial de feriados e pontos facultativos de 2026 da Prefeitura Municipal de Bauru",
+        "url": "https://www2.bauru.sp.gov.br/feriados.aspx",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O calendário da Prefeitura lista a data como feriado municipal em 2026, sem citar a lei."
+      }
+    }
+  ]
+}

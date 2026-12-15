@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3548906,
+  "municipio": "São Carlos",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Portaria nº 2.083, de 15 de dezembro de 2025 (feriados de 2026); feriados religiosos pela Lei Municipal nº 10.257/1990",
+        "url": "https://www.saocarlos.sp.gov.br/index.php/conheca-sao-carlos/115443-feriados.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página oficial de feriados da Prefeitura reproduz a Portaria nº 2.083/2025, que lista a data como feriado municipal em 2026, e cita a Lei nº 10.257/1990 (feriados religiosos); o texto da lei ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Portaria nº 2.083, de 15 de dezembro de 2025 (feriados de 2026); feriados religiosos pela Lei Municipal nº 10.257/1990",
+        "url": "https://www.saocarlos.sp.gov.br/index.php/conheca-sao-carlos/115443-feriados.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página oficial de feriados da Prefeitura reproduz a Portaria nº 2.083/2025, que lista a data como feriado municipal em 2026, e cita a Lei nº 10.257/1990 (feriados religiosos); o texto da lei ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Babilônia",
+      "data": "08-15",
+      "fonte": {
+        "norma": "Portaria nº 2.083, de 15 de dezembro de 2025 (feriados de 2026); feriados religiosos pela Lei Municipal nº 10.257/1990",
+        "url": "https://www.saocarlos.sp.gov.br/index.php/conheca-sao-carlos/115443-feriados.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página oficial de feriados da Prefeitura reproduz a Portaria nº 2.083/2025, que lista a data como feriado municipal em 2026, e cita a Lei nº 10.257/1990 (feriados religiosos); o texto da lei ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Aniversário de São Carlos",
+      "data": "11-04",
+      "fonte": {
+        "norma": "Portaria nº 2.083, de 15 de dezembro de 2025 (feriados de 2026)",
+        "url": "https://www.saocarlos.sp.gov.br/index.php/conheca-sao-carlos/115443-feriados.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A Portaria nº 2.083/2025 lista a data como feriado municipal em 2026, sem citar a lei. O Dia do Professor (15/10) é feriado só para a rede municipal de ensino e ficou de fora."
+      }
+    }
+  ]
+}

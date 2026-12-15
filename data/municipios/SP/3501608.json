@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3501608,
+  "municipio": "Americana",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 939, de 10 de março de 1969, art. 1º (parágrafo único incluído pela Lei nº 2.283/1989)",
+        "url": "https://www.americana.sp.gov.br/legislacao/lei_939_1969.html",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15"
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 939, de 10 de março de 1969, art. 1º (parágrafo único incluído pela Lei nº 2.283/1989)",
+        "url": "https://www.americana.sp.gov.br/legislacao/lei_939_1969.html",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15"
+      }
+    },
+    {
+      "nome": "Santo Antônio, padroeiro de Americana",
+      "data": "06-13",
+      "fonte": {
+        "norma": "Lei Municipal nº 939, de 10 de março de 1969, art. 1º (parágrafo único incluído pela Lei nº 2.283/1989)",
+        "url": "https://www.americana.sp.gov.br/legislacao/lei_939_1969.html",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15"
+      }
+    }
+  ]
+}

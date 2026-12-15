@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3554102,
+  "municipio": "Taubaté",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Elevação de Taubaté à categoria de cidade",
+      "data": "02-05",
+      "fonte": {
+        "norma": "Leis Municipais nº 4.128/2007, nº 4.562/2011 e nº 5.912/2024, citadas na lista oficial de feriados municipais de 2025 da Prefeitura de Taubaté",
+        "url": "https://taubate.sp.gov.br/anexos/FERIADOS_2025.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A lista oficial da Prefeitura lista a data como feriado municipal e cita as Leis nº 4.128/2007, 4.562/2011 e 5.912/2024; o texto das leis ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Leis Municipais nº 4.128/2007, nº 4.562/2011 e nº 5.912/2024, citadas na lista oficial de feriados municipais de 2025 da Prefeitura de Taubaté",
+        "url": "https://taubate.sp.gov.br/anexos/FERIADOS_2025.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A lista oficial da Prefeitura lista a data como feriado municipal e cita as Leis nº 4.128/2007, 4.562/2011 e 5.912/2024; o texto das leis ainda não foi achado."
+      }
+    },
+    {
+      "nome": "São Benedito",
+      "pascoa": 1,
+      "fonte": {
+        "norma": "Leis Municipais nº 4.128/2007, nº 4.562/2011 e nº 5.912/2024, citadas na lista oficial de feriados municipais de 2025 da Prefeitura de Taubaté",
+        "url": "https://taubate.sp.gov.br/anexos/FERIADOS_2025.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A lista oficial da Prefeitura lista a data como feriado municipal e cita as Leis nº 4.128/2007, 4.562/2011 e 5.912/2024; o texto das leis ainda não foi achado. O feriado de São Benedito cai na segunda-feira depois da Páscoa: 21/04/2025 na lista de 2025 e 06/04/2026 na notícia oficial de 2/4/2026 (taubate.sp.gov.br)."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Leis Municipais nº 4.128/2007, nº 4.562/2011 e nº 5.912/2024, citadas na lista oficial de feriados municipais de 2025 da Prefeitura de Taubaté",
+        "url": "https://taubate.sp.gov.br/anexos/FERIADOS_2025.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A lista oficial da Prefeitura lista a data como feriado municipal e cita as Leis nº 4.128/2007, 4.562/2011 e 5.912/2024; o texto das leis ainda não foi achado."
+      }
+    },
+    {
+      "nome": "São Francisco, padroeiro de Taubaté",
+      "data": "10-04",
+      "fonte": {
+        "norma": "Leis Municipais nº 4.128/2007, nº 4.562/2011 e nº 5.912/2024, citadas na lista oficial de feriados municipais de 2025 da Prefeitura de Taubaté",
+        "url": "https://taubate.sp.gov.br/anexos/FERIADOS_2025.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A lista oficial da Prefeitura lista a data como feriado municipal e cita as Leis nº 4.128/2007, 4.562/2011 e 5.912/2024; o texto das leis ainda não foi achado."
+      }
+    }
+  ]
+}

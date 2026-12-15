@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3552502,
+  "municipio": "Suzano",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "São Sebastião",
+      "data": "01-20",
+      "fonte": {
+        "norma": "Lei Municipal nº 4.319, de 9 de outubro de 2009, citada no art. 1º do Decreto Municipal nº 10.013, de 23 de janeiro de 2024",
+        "url": "https://suzano.sp.gov.br/wp-content/uploads/2024/03/10013-GP-FERIADOSEPONTOSFACULTATIVOS2024.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O Decreto nº 10.013/2024 lista a data como feriado municipal \"nos termos da Lei Municipal nº 4.319/2009\"; o texto da lei ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 4.319, de 9 de outubro de 2009, citada no art. 1º do Decreto Municipal nº 10.013, de 23 de janeiro de 2024",
+        "url": "https://suzano.sp.gov.br/wp-content/uploads/2024/03/10013-GP-FERIADOSEPONTOSFACULTATIVOS2024.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O Decreto nº 10.013/2024 lista a data como feriado municipal \"nos termos da Lei Municipal nº 4.319/2009\"; o texto da lei ainda não foi achado. Os considerandos lembram que a Sexta-feira Santa é feriado local desde a criação do município (Lei Estadual nº 233/1948)."
+      }
+    },
+    {
+      "nome": "São Francisco de Paula",
+      "data": "04-02",
+      "fonte": {
+        "norma": "Lei Municipal nº 4.319, de 9 de outubro de 2009, citada no art. 1º do Decreto Municipal nº 10.013, de 23 de janeiro de 2024",
+        "url": "https://suzano.sp.gov.br/wp-content/uploads/2024/03/10013-GP-FERIADOSEPONTOSFACULTATIVOS2024.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O Decreto nº 10.013/2024 lista a data como feriado municipal \"nos termos da Lei Municipal nº 4.319/2009\"; o texto da lei ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 4.319, de 9 de outubro de 2009, citada no art. 1º do Decreto Municipal nº 10.013, de 23 de janeiro de 2024",
+        "url": "https://suzano.sp.gov.br/wp-content/uploads/2024/03/10013-GP-FERIADOSEPONTOSFACULTATIVOS2024.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O Decreto nº 10.013/2024 lista a data como feriado municipal \"nos termos da Lei Municipal nº 4.319/2009\"; o texto da lei ainda não foi achado."
+      }
+    }
+  ]
+}

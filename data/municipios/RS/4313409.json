@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 4313409,
+  "municipio": "Novo Hamburgo",
+  "uf": "RS",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 3.250/2020, citada na página oficial \"Feriados Municipais 2026\" da Prefeitura de Novo Hamburgo",
+        "url": "https://www.novohamburgo.rs.gov.br/feriados",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página da Prefeitura lista a data como feriado municipal e cita a Lei nº 3.250/2020."
+      }
+    },
+    {
+      "nome": "Emancipação de Novo Hamburgo",
+      "data": "04-05",
+      "fonte": {
+        "norma": "Lei Municipal nº 3.250/2020, citada na página oficial \"Feriados Municipais 2026\" da Prefeitura de Novo Hamburgo",
+        "url": "https://www.novohamburgo.rs.gov.br/feriados",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página da Prefeitura lista a data como feriado municipal e cita a Lei nº 3.250/2020; o calendário de 2026 do TRF4 cita a mesma lei."
+      }
+    },
+    {
+      "nome": "Ascensão do Senhor",
+      "pascoa": 39,
+      "fonte": {
+        "norma": "Lei Municipal nº 3.250/2020, citada na página oficial \"Feriados Municipais 2026\" da Prefeitura de Novo Hamburgo",
+        "url": "https://www.novohamburgo.rs.gov.br/feriados",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página da Prefeitura lista a data como feriado municipal e cita a Lei nº 3.250/2020; o calendário de 2026 do TRF4 cita a mesma lei."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 3.250/2020, citada na página oficial \"Feriados Municipais 2026\" da Prefeitura de Novo Hamburgo",
+        "url": "https://www.novohamburgo.rs.gov.br/feriados",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página da Prefeitura lista a data como feriado municipal e cita a Lei nº 3.250/2020; o calendário de 2026 do TRF4 cita a mesma lei."
+      }
+    }
+  ]
+}

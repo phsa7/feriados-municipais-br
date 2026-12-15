@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3519071,
+  "municipio": "Hortolândia",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 5.745, de 7 de novembro de 2025 (Diário Oficial de Hortolândia nº 2610), anexo único",
+        "url": "https://www.hortolandia.sp.gov.br/arquivos/CALEND%C3%81RIOS/DOMH-ED2610-%2007-11-2025.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O decreto lista a data como feriado em 2026, sem citar a lei municipal. A Sexta-feira Santa não é feriado nacional por lei federal; incluída porque o decreto a lista como feriado."
+      }
+    },
+    {
+      "nome": "Aniversário de Hortolândia",
+      "data": "05-19",
+      "fonte": {
+        "norma": "Decreto Municipal nº 5.745, de 7 de novembro de 2025 (Diário Oficial de Hortolândia nº 2610), anexo único",
+        "url": "https://www.hortolandia.sp.gov.br/arquivos/CALEND%C3%81RIOS/DOMH-ED2610-%2007-11-2025.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O decreto lista a data como feriado em 2026, sem citar a lei municipal."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 5.745, de 7 de novembro de 2025 (Diário Oficial de Hortolândia nº 2610), anexo único",
+        "url": "https://www.hortolandia.sp.gov.br/arquivos/CALEND%C3%81RIOS/DOMH-ED2610-%2007-11-2025.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O decreto lista a data como feriado em 2026, sem citar a lei municipal. O mesmo anexo chama de feriado o Dia do Servidor Público (28/10), que vale só para o funcionalismo e por isso ficou de fora."
+      }
+    }
+  ]
+}

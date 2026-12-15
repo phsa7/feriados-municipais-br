@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3516200,
+  "municipio": "Franca",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.547/1967, citada na página oficial de feriados da Prefeitura de Franca",
+        "url": "https://www3.franca.sp.gov.br/noticia/31843/feriados.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página da Prefeitura (calendário de 2025) lista a data como feriado municipal pela Lei nº 1.547/1967; o texto da lei ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.547/1967, citada na página oficial de feriados da Prefeitura de Franca",
+        "url": "https://www3.franca.sp.gov.br/noticia/31843/feriados.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página da Prefeitura (calendário de 2025) lista a data como feriado municipal pela Lei nº 1.547/1967; o texto da lei ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Aniversário de Franca",
+      "data": "11-28",
+      "fonte": {
+        "norma": "Lei Municipal nº 1.547/1967, citada na página oficial de feriados da Prefeitura de Franca",
+        "url": "https://www3.franca.sp.gov.br/noticia/31843/feriados.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página da Prefeitura (calendário de 2025) lista a data como feriado municipal pela Lei nº 1.547/1967; o texto da lei ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Conceição, padroeira de Franca",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Lei Municipal nº 1.547/1967, citada na página oficial de feriados da Prefeitura de Franca",
+        "url": "https://www3.franca.sp.gov.br/noticia/31843/feriados.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página da Prefeitura (calendário de 2025) lista a data como feriado municipal pela Lei nº 1.547/1967; o texto da lei ainda não foi achado."
+      }
+    }
+  ]
+}

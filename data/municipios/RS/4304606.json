@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 4304606,
+  "municipio": "Canoas",
+  "uf": "RS",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lista de feriados e pontos facultativos de 2026 da Prefeitura Municipal de Canoas (Portal do Servidor)",
+        "url": "https://portaldoservidor.canoas.rs.gov.br/saiu-a-lista-de-feriados-e-pontos-facultativos-de-2026/",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "A lista oficial da Prefeitura para 2026 traz 03/04 (Sexta-feira Santa) como feriado, sem citar a lei. A Sexta-feira Santa não é feriado nacional por lei federal."
+      }
+    },
+    {
+      "nome": "Nossa Senhora dos Navegantes",
+      "data": "02-02",
+      "fonte": {
+        "norma": "Lei Municipal nº 1.934/1979, citada no calendário de feriados de 2026 do TRF4 (Rio Grande do Sul)",
+        "url": "https://www.trf4.jus.br/trf4/controlador.php?acao=calendario_feriados_listar&selOrgao=2",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O calendário do TRF4 lista a data como feriado municipal de Canoas e cita a lei; a Prefeitura também a lista como feriado em 2026."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.934/1979, citada no calendário de feriados de 2026 do TRF4 (Rio Grande do Sul)",
+        "url": "https://www.trf4.jus.br/trf4/controlador.php?acao=calendario_feriados_listar&selOrgao=2",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O calendário do TRF4 lista a data como feriado municipal de Canoas e cita a lei; a Prefeitura também a lista como feriado em 2026."
+      }
+    }
+  ]
+}

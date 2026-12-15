@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3505708,
+  "municipio": "Barueri",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 10.264, de 3 de novembro de 2025 (dias sem expediente em 2026), art. 1º",
+        "url": "https://portal.barueri.sp.gov.br/arquivos/sites/sadm/Feriados_de_2026(2).pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O Decreto nº 10.264/2025 lista a data como feriado em 2026, sem citar a lei municipal que o institui. A Sexta-feira Santa não é feriado nacional por lei federal; incluída porque o decreto municipal a lista como feriado."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 10.264, de 3 de novembro de 2025 (dias sem expediente em 2026), art. 1º",
+        "url": "https://portal.barueri.sp.gov.br/arquivos/sites/sadm/Feriados_de_2026(2).pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O Decreto nº 10.264/2025 lista a data como feriado em 2026, sem citar a lei municipal que o institui."
+      }
+    },
+    {
+      "nome": "São João Batista, padroeiro de Barueri",
+      "data": "06-24",
+      "fonte": {
+        "norma": "Decreto Municipal nº 10.264, de 3 de novembro de 2025 (dias sem expediente em 2026), art. 1º",
+        "url": "https://portal.barueri.sp.gov.br/arquivos/sites/sadm/Feriados_de_2026(2).pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O Decreto nº 10.264/2025 lista a data como feriado em 2026, sem citar a lei municipal que o institui. O aniversário da cidade (26 de março) é ponto facultativo, não feriado."
+      }
+    }
+  ]
+}

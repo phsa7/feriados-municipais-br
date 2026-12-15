@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3131307,
+  "municipio": "Ipatinga",
+  "uf": "MG",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Portaria Conjunta TJMG/CGJ nº 1.798/2026, Anexo Único",
+        "url": "https://www8.tjmg.jus.br/institucional/at/pdf/pc17982026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A Portaria Conjunta TJMG/CGJ nº 1.798/2026 lista 3 de abril (Paixão de Cristo) como feriado municipal desta comarca. A Sexta-feira Santa não é feriado nacional por lei federal; a lei municipal ainda não foi achada."
+      }
+    },
+    {
+      "nome": "Emancipação política de Ipatinga",
+      "data": "04-29",
+      "fonte": {
+        "norma": "Portaria Conjunta TJMG/CGJ nº 1.798/2026, Anexo Único",
+        "url": "https://www8.tjmg.jus.br/institucional/at/pdf/pc17982026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A Portaria Conjunta TJMG/CGJ nº 1.798/2026 lista a data como feriado municipal da comarca de Ipatinga em 2026, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Portaria Conjunta TJMG/CGJ nº 1.798/2026, Anexo Único",
+        "url": "https://www8.tjmg.jus.br/institucional/at/pdf/pc17982026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A Portaria Conjunta TJMG/CGJ nº 1.798/2026 lista a data como feriado municipal da comarca de Ipatinga em 2026, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Assunção de Nossa Senhora",
+      "data": "08-15",
+      "fonte": {
+        "norma": "Portaria Conjunta TJMG/CGJ nº 1.798/2026, Anexo Único",
+        "url": "https://www8.tjmg.jus.br/institucional/at/pdf/pc17982026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A Portaria Conjunta TJMG/CGJ nº 1.798/2026 lista a data como feriado municipal da comarca de Ipatinga em 2026, sem citar a lei."
+      }
+    }
+  ]
+}

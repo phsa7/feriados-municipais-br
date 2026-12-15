@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3551009,
+  "municipio": "São Vicente",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Fundação de São Vicente",
+      "data": "01-22",
+      "fonte": {
+        "norma": "Lei Municipal nº 1.332/1967, citada no Calendário Municipal (Decreto nº 6.953/2025) da Prefeitura de São Vicente",
+        "url": "https://www.saovicente.sp.gov.br/institucional/calendario",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O calendário oficial da Prefeitura lista a data como feriado municipal pela Lei nº 1.332/1967 e art. 352 da Lei Orgânica; o texto da lei ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.332/1967, citada no Calendário Municipal (Decreto nº 6.953/2025) da Prefeitura de São Vicente",
+        "url": "https://www.saovicente.sp.gov.br/institucional/calendario",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O calendário oficial da Prefeitura lista a data como feriado municipal pela Lei nº 1.332/1967 e art. 352 da Lei Orgânica; o texto da lei ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.332/1967, citada no Calendário Municipal (Decreto nº 6.953/2025) da Prefeitura de São Vicente",
+        "url": "https://www.saovicente.sp.gov.br/institucional/calendario",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O calendário oficial da Prefeitura lista a data como feriado municipal pela Lei nº 1.332/1967 e art. 352 da Lei Orgânica; o texto da lei ainda não foi achado."
+      }
+    }
+  ]
+}

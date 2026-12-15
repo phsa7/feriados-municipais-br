@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3154606,
+  "municipio": "Ribeirão das Neves",
+  "uf": "MG",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Portaria Conjunta TJMG/CGJ nº 1.798/2026, Anexo Único",
+        "url": "https://www8.tjmg.jus.br/institucional/at/pdf/pc17982026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A Portaria Conjunta TJMG/CGJ nº 1.798/2026 lista 3 de abril (Paixão de Cristo) como feriado municipal desta comarca. A Sexta-feira Santa não é feriado nacional por lei federal; a lei municipal ainda não foi achada."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Orgânica do Município, citada no Anexo Único da Portaria TRT3/SEGP nº 991/2025",
+        "url": "https://portal.trt3.jus.br/internet/institucional/calendario/feriados-locais-1/feriados-locais-2026",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O calendário de feriados locais de 2026 do TRT-3 (Portaria TRT3/SEGP nº 991/2025, Anexo Único) lista a data e cita a norma; a Portaria Conjunta TJMG/CGJ nº 1.798/2026 também lista a data como feriado municipal."
+      }
+    },
+    {
+      "nome": "Nossa Senhora das Neves",
+      "data": "08-05",
+      "fonte": {
+        "norma": "Lei Orgânica do Município, citada no Anexo Único da Portaria TRT3/SEGP nº 991/2025",
+        "url": "https://portal.trt3.jus.br/internet/institucional/calendario/feriados-locais-1/feriados-locais-2026",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O calendário de feriados locais de 2026 do TRT-3 (Portaria TRT3/SEGP nº 991/2025, Anexo Único) lista a data e cita a norma; a Portaria Conjunta TJMG/CGJ nº 1.798/2026 também lista a data como feriado municipal."
+      }
+    },
+    {
+      "nome": "Emancipação política de Ribeirão das Neves",
+      "data": "12-12",
+      "fonte": {
+        "norma": "Lei Orgânica do Município, citada no Anexo Único da Portaria TRT3/SEGP nº 991/2025",
+        "url": "https://portal.trt3.jus.br/internet/institucional/calendario/feriados-locais-1/feriados-locais-2026",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O calendário de feriados locais de 2026 do TRT-3 (Portaria TRT3/SEGP nº 991/2025, Anexo Único) lista a data e cita a norma; a Portaria Conjunta TJMG/CGJ nº 1.798/2026 também lista a data como feriado municipal."
+      }
+    }
+  ]
+}

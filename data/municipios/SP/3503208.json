@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3503208,
+  "municipio": "Araraquara",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.568, de 5 de abril de 1967, citada na página de feriados da Câmara Municipal de Araraquara",
+        "url": "https://www.camara-arq.sp.gov.br/Pagina/Listar/709",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página da Câmara Municipal lista a data como feriado municipal e cita a lei; o texto da lei ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.568, de 5 de abril de 1967, citada na página de feriados da Câmara Municipal de Araraquara",
+        "url": "https://www.camara-arq.sp.gov.br/Pagina/Listar/709",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página da Câmara Municipal lista a data como feriado municipal e cita a lei; o texto da lei ainda não foi achado."
+      }
+    },
+    {
+      "nome": "São Bento, padroeiro de Araraquara",
+      "data": "07-11",
+      "desde": 2024,
+      "fonte": {
+        "norma": "Lei Municipal nº 10.982, de 1º de novembro de 2023, citada na página de feriados da Câmara Municipal de Araraquara",
+        "url": "https://www.camara-arq.sp.gov.br/Pagina/Listar/709",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página da Câmara Municipal lista a data como feriado municipal e cita a lei; o texto da lei ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Aniversário de Araraquara",
+      "data": "08-22",
+      "fonte": {
+        "norma": "Lei Municipal nº 1.568, de 5 de abril de 1967, citada na página de feriados da Câmara Municipal de Araraquara",
+        "url": "https://www.camara-arq.sp.gov.br/Pagina/Listar/709",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página da Câmara Municipal lista a data como feriado municipal e cita a lei; o texto da lei ainda não foi achado."
+      }
+    }
+  ]
+}

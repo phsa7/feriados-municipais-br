@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3526902,
+  "municipio": "Limeira",
+  "uf": "SP",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.038/1968 e alterações, citada na página oficial de feriados municipais de 2026 da Prefeitura de Limeira",
+        "url": "https://www.limeira.sp.gov.br/secretarias/ceprosom/feriados-municipais-e-pontos-facultativos",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página da Prefeitura lista a data como feriado municipal em 2026 e cita a Lei nº 1.038/1968; o texto da lei ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 1.038/1968 e alterações, citada na página oficial de feriados municipais de 2026 da Prefeitura de Limeira",
+        "url": "https://www.limeira.sp.gov.br/secretarias/ceprosom/feriados-municipais-e-pontos-facultativos",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página da Prefeitura lista a data como feriado municipal em 2026 e cita a Lei nº 1.038/1968; o texto da lei ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Nossa Senhora das Dores e aniversário de Limeira",
+      "data": "09-15",
+      "fonte": {
+        "norma": "Lei Municipal nº 1.038/1968 e alterações, citada na página oficial de feriados municipais de 2026 da Prefeitura de Limeira",
+        "url": "https://www.limeira.sp.gov.br/secretarias/ceprosom/feriados-municipais-e-pontos-facultativos",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página da Prefeitura lista a data como feriado municipal em 2026 e cita a Lei nº 1.038/1968; o texto da lei ainda não foi achado."
+      }
+    }
+  ]
+}
