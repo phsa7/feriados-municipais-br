@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "feriados": [
+    {
+      "nome": "Instalação do Estado de Rondônia",
+      "data": "01-04",
+      "fonte": {
+        "norma": "Decreto Estadual nº 31.210, de 2026",
+        "url": "https://rondonia.ro.gov.br/wp-content/uploads/2026/01/Decreto_N__31210_-1_260119_183002.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O decreto de feriados de 2026 do Governo de Rondônia lista 4 de janeiro (Instalação do Estado) como feriado estadual; o Decreto nº 29.900/2024 (2025) faz o mesmo, e o calendário 2026 do TRT-14 (Portaria 1.640/2025) também. Nenhum deles cita a lei que criou o feriado. O Dia do Evangélico (18 de junho, Lei Estadual nº 1.026/2001) ficou de fora: não aparece como feriado estadual no decreto do governo nem no calendário do TRT-14."
+      }
+    }
+  ]
+}

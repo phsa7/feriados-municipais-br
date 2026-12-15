@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "RN",
+  "estado": "Rio Grande do Norte",
+  "feriados": [
+    {
+      "nome": "Dia dos Mártires de Cunhaú e Uruaçu",
+      "data": "10-03",
+      "desde": 2007,
+      "fonte": {
+        "norma": "Lei Estadual nº 8.913, de 6 de dezembro de 2006",
+        "url": "https://atos.tjrn.jus.br/files/original14120020240111659ff730308e7.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A Portaria Conjunta TJRN nº 66/2023 (feriados de 2024) lista 3 de outubro, \"Dia Estadual à Memória dos Protomártires de Uruaçu e Cunhaú\", como feriado com base na Lei Estadual nº 8.913/2006; a Portaria Conjunta TJRN nº 01/2023 (feriados de 2023) cita o art. 1º da mesma lei. Texto da lei ainda não conferido."
+      }
+    }
+  ]
+}

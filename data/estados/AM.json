@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/estado.schema.json",
+  "uf": "AM",
+  "estado": "Amazonas",
+  "feriados": [
+    {
+      "nome": "Elevação do Amazonas à Categoria de Província",
+      "data": "09-05",
+      "fonte": {
+        "norma": "Lei Promulgada nº 25, de 9 de dezembro de 1977",
+        "url": "https://www.normasbrasil.com.br/norma/decreto-2016-am_316229.html",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O decreto de feriados de 2016 do Governo do Amazonas (de 2 de fevereiro de 2016) declara 5 de setembro feriado estadual \"nos termos da Lei Promulgada nº 25, de 09 de dezembro de 1977\". O Decreto nº 37.590/2017 repete a data, e o TRT-11 e o TJAM tratam o dia como feriado estadual em 2025 e 2026. Texto da lei ainda não conferido. O 20 de novembro (Lei Promulgada nº 84/2010) não entra aqui porque já é feriado nacional."
+      }
+    }
+  ]
+}
