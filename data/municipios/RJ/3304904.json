@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3304904,
+  "municipio": "São Gonçalo",
+  "uf": "RJ",
+  "feriados": [
+    {
+      "nome": "São Gonçalo do Amarante, padroeiro do município",
+      "data": "01-10",
+      "fonte": {
+        "norma": "Lei Municipal nº 291, de 1º de julho de 2010, art. 3º",
+        "url": "https://sistema.pmsg.rj.gov.br/pmsaogoncalo/websis/siapegov/legislativo/leis/lei_documento_anexo.php?id=7825&tipo=32",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15",
+        "observacao": "Texto da lei no sistema de legislação da Prefeitura de São Gonçalo. O calendário do 2º Núcleo Regional do TJRJ também lista o feriado."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto nº 135, de 29 de dezembro de 1967, art. 1º",
+        "url": "https://sistema.pmsg.rj.gov.br/pmsaogoncalo/websis/siapegov/legislativo/leis/lei_documento_anexo.php?id=11274&tipo=32",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15",
+        "observacao": "Digitalização do decreto no sistema de legislação da Prefeitura de São Gonçalo. Foi baixado 'ad referendum' da Câmara para reduzir os feriados municipais a quatro: Sexta-feira da Paixão, Corpus Christi, 22 de setembro e 2 de novembro. O calendário do 2º Núcleo Regional do TJRJ cita o mesmo decreto. Atenção: com o 10/01 (Lei 291/2010) e o 23/04 (Lei 50/2007), a cidade passa de quatro feriados religiosos, o limite da Lei Federal nº 9.093/1995."
+      }
+    },
+    {
+      "nome": "Dia de São Jorge",
+      "data": "04-23",
+      "fonte": {
+        "norma": "Lei Municipal nº 050, de 15 de maio de 2007, art. 1º",
+        "url": "https://sistema.pmsg.rj.gov.br/pmsaogoncalo/websis/siapegov/legislativo/leis/lei_documento_anexo.php?id=273&tipo=32",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15",
+        "observacao": "Texto da lei no sistema de legislação da Prefeitura de São Gonçalo. Também é feriado estadual no Rio de Janeiro (Lei Estadual nº 5.198/2008)."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto nº 135, de 29 de dezembro de 1967, art. 1º",
+        "url": "https://sistema.pmsg.rj.gov.br/pmsaogoncalo/websis/siapegov/legislativo/leis/lei_documento_anexo.php?id=11274&tipo=32",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15",
+        "observacao": "Digitalização do decreto no sistema de legislação da Prefeitura de São Gonçalo. Foi baixado 'ad referendum' da Câmara para reduzir os feriados municipais a quatro: Sexta-feira da Paixão, Corpus Christi, 22 de setembro e 2 de novembro. O calendário do 2º Núcleo Regional do TJRJ cita o mesmo decreto."
+      }
+    },
+    {
+      "nome": "Emancipação de São Gonçalo",
+      "data": "09-22",
+      "fonte": {
+        "norma": "Decreto nº 135, de 29 de dezembro de 1967, art. 1º",
+        "url": "https://sistema.pmsg.rj.gov.br/pmsaogoncalo/websis/siapegov/legislativo/leis/lei_documento_anexo.php?id=11274&tipo=32",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15",
+        "observacao": "Digitalização do decreto no sistema de legislação da Prefeitura de São Gonçalo. Foi baixado 'ad referendum' da Câmara para reduzir os feriados municipais a quatro: Sexta-feira da Paixão, Corpus Christi, 22 de setembro e 2 de novembro. O calendário do 2º Núcleo Regional do TJRJ cita o mesmo decreto."
+      }
+    },
+    {
+      "nome": "Finados",
+      "data": "11-02",
+      "fonte": {
+        "norma": "Decreto nº 135, de 29 de dezembro de 1967, art. 1º, e Lei Municipal nº 046, de 6 de outubro de 1999, art. 1º",
+        "url": "https://sistema.pmsg.rj.gov.br/pmsaogoncalo/websis/siapegov/legislativo/leis/lei_documento_anexo.php?id=805&tipo=32",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15",
+        "observacao": "Link para a Lei 046/1999, que também declara o 2 de novembro feriado municipal. O Decreto 135/1967 já incluía a data."
+      }
+    },
+    {
+      "nome": "Dia da Consciência Negra",
+      "data": "11-20",
+      "fonte": {
+        "norma": "Decreto nº 250, de 30 de outubro de 2006, art. 1º",
+        "url": "https://sistema.pmsg.rj.gov.br/pmsaogoncalo/websis/siapegov/legislativo/leis/lei_documento_anexo.php?id=4040&tipo=32",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15",
+        "observacao": "Texto do decreto no sistema de legislação da Prefeitura de São Gonçalo. Desde 2024 a data também é feriado nacional."
+      }
+    }
+  ]
+}
