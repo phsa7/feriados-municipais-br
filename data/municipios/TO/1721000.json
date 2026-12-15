@@ -8,33 +8,30 @@
       "nome": "São José, padroeiro de Palmas",
       "data": "03-19",
       "fonte": {
-        "norma": "Portaria da Seção Judiciária do Tocantins (calendário de feriados); Lei Municipal nº 577/1996",
-        "url": "https://trf1.jus.br/sjto/conteudo/impressos/1697-Portaria_SJTO_Diref_21993179.pdf",
-        "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-08",
-        "observacao": "A portaria cita a Lei Municipal nº 577/1996; o texto da lei ainda não foi conferido."
+        "norma": "Lei Municipal nº 577, de 2 de abril de 1996, art. 1º, III",
+        "url": "https://legislativo.palmas.to.gov.br/media/leis/LEI%20ORDINARIA%20N%C2%BA%20577%20de%2002-04-1996%2013-18-58.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15"
       }
     },
     {
       "nome": "Aniversário de Palmas",
       "data": "05-20",
       "fonte": {
-        "norma": "Portaria da Seção Judiciária do Tocantins (calendário de feriados); Lei Municipal nº 108/1991",
-        "url": "https://trf1.jus.br/sjto/conteudo/impressos/1697-Portaria_SJTO_Diref_21993179.pdf",
-        "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-08",
-        "observacao": "A portaria cita a Lei Municipal nº 108/1991; o texto da lei ainda não foi conferido."
+        "norma": "Lei Municipal nº 577, de 2 de abril de 1996, art. 2º (mantém o feriado previsto na Lei nº 108/1991)",
+        "url": "https://legislativo.palmas.to.gov.br/media/leis/LEI%20ORDINARIA%20N%C2%BA%20577%20de%2002-04-1996%2013-18-58.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15"
       }
     },
     {
       "nome": "Sexta-feira Santa",
       "pascoa": -2,
       "fonte": {
-        "norma": "Lei Municipal nº 577, de 2 de abril de 1996, art. 1º, inciso I (citada no Decreto Municipal nº 2.881, de 26 de março de 2026)",
-        "url": "https://legislativo.palmas.to.gov.br/media/leis/decreto-2.881-2026-03-26-27-3-2026-14-22-4.pdf",
-        "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-08",
-        "observacao": "O decreto municipal cita o feriado de sexta-feira santa no art. 1º, inciso I, da Lei 577/1996; o texto da lei ainda não foi conferido."
+        "norma": "Lei Municipal nº 577, de 2 de abril de 1996, art. 1º, I",
+        "url": "https://legislativo.palmas.to.gov.br/media/leis/LEI%20ORDINARIA%20N%C2%BA%20577%20de%2002-04-1996%2013-18-58.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15"
       }
     }
   ]

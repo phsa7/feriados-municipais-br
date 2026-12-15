@@ -8,22 +8,22 @@
       "nome": "Sexta-feira Santa",
       "pascoa": -2,
       "fonte": {
-        "norma": "Lei Municipal nº 3.902, de 1970",
-        "url": "https://trt15.jus.br/sites/portal/files/fields/normas-institucionais/anexos/2025/anexo_portaria-gp-cr-no-0162025_id50386.pdf",
-        "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-14",
-        "observacao": "Calendário 2026 da sede do TRT-15, em Campinas (anexo da Portaria GP-CR nº 016/2025), cita a Lei Municipal nº 3.902/1970 para esta data. Texto da lei ainda não conferido."
+        "norma": "Lei Municipal nº 3.902, de 25 de setembro de 1970, art. 1º",
+        "url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1970/14328/lei_no_3.902-1970.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15",
+        "observacao": "A Lei nº 3.902/1970 deu nova redação ao art. 1º da Lei nº 3.567/1967."
       }
     },
     {
       "nome": "Corpus Christi",
       "pascoa": 60,
       "fonte": {
-        "norma": "Lei Municipal nº 3.902, de 1970",
-        "url": "https://trt15.jus.br/sites/portal/files/fields/normas-institucionais/anexos/2025/anexo_portaria-gp-cr-no-0162025_id50386.pdf",
-        "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-14",
-        "observacao": "Calendário 2026 da sede do TRT-15, em Campinas (anexo da Portaria GP-CR nº 016/2025), cita a Lei Municipal nº 3.902/1970 para esta data. Texto da lei ainda não conferido."
+        "norma": "Lei Municipal nº 3.902, de 25 de setembro de 1970, art. 1º",
+        "url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1970/14328/lei_no_3.902-1970.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15",
+        "observacao": "A Lei nº 3.902/1970 deu nova redação ao art. 1º da Lei nº 3.567/1967."
       }
     },
     {
@@ -31,22 +31,21 @@
       "data": "08-12",
       "desde": 2026,
       "fonte": {
-        "norma": "Lei Municipal nº 16.785, de 2025",
-        "url": "https://trt15.jus.br/sites/portal/files/fields/normas-institucionais/anexos/2025/anexo_portaria-gp-cr-no-0162025_id50386.pdf",
-        "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-14",
-        "observacao": "O calendário 2026 do TRT-15 marca 12 de agosto como feriado municipal em Campinas, citando a Lei nº 16.785/2025. Texto da lei ainda não conferido."
+        "norma": "Lei Municipal nº 16.785, de 1º de setembro de 2025, art. 1º",
+        "url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56894/lei_no_16.785-2025.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15"
       }
     },
     {
       "nome": "Nossa Senhora da Conceição, padroeira de Campinas",
       "data": "12-08",
       "fonte": {
-        "norma": "Lei Municipal nº 3.902, de 1970",
-        "url": "https://trt15.jus.br/sites/portal/files/fields/normas-institucionais/anexos/2025/anexo_portaria-gp-cr-no-0162025_id50386.pdf",
-        "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-14",
-        "observacao": "Calendário 2026 da sede do TRT-15, em Campinas (anexo da Portaria GP-CR nº 016/2025), cita a Lei Municipal nº 3.902/1970 para esta data. Texto da lei ainda não conferido."
+        "norma": "Lei Municipal nº 3.902, de 25 de setembro de 1970, art. 1º",
+        "url": "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1970/14328/lei_no_3.902-1970.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15",
+        "observacao": "A Lei nº 3.902/1970 deu nova redação ao art. 1º da Lei nº 3.567/1967."
       }
     }
   ]

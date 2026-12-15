@@ -8,33 +8,31 @@
       "nome": "Jubileu de Nossa Senhora das Dores",
       "pascoa": -9,
       "fonte": {
-        "norma": "Lei Municipal nº 3.484/2001",
-        "url": "https://portal.trt3.jus.br/internet/institucional/calendario/feriados-locais-1/anexo-unico-portaria-trt3-segp-991-de-3-de-novembro-de-2025-ass.pdf",
-        "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-14",
-        "observacao": "O anexo da Portaria TRT3/SEGP nº 991/2025 (feriados locais de 2026) cita esta norma para a data; a Portaria Conjunta TJMG/CGJ nº 1.798/2026 também lista o feriado. Texto da norma ainda não conferido. Feriado móvel: sexta-feira que antecede a Sexta-feira da Paixão."
+        "norma": "Lei Municipal nº 3.484, de 19 de dezembro de 2001, art. 1º, I",
+        "url": "https://sapl.contagem.mg.leg.br/media/sapl/public/normajuridica/2001/3420/3420_texto_integral.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15",
+        "observacao": "Art. 1º, I: Jubileu de Nossa Senhora das Dores, comemorado na sexta-feira que antecede a Sexta-feira da Paixão."
       }
     },
     {
       "nome": "Sexta-feira Santa",
       "pascoa": -2,
       "fonte": {
-        "norma": "Portaria Conjunta TJMG/CGJ nº 1.798/2026, Anexo Único",
-        "url": "https://www8.tjmg.jus.br/institucional/at/pdf/pc17982026.pdf",
-        "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-14",
-        "observacao": "A Portaria Conjunta TJMG/CGJ nº 1.798/2026 (Anexo Único) lista a Paixão de Cristo como feriado municipal desta cidade, sem citar a lei."
+        "norma": "Lei Municipal nº 3.484, de 19 de dezembro de 2001, art. 1º, II",
+        "url": "https://sapl.contagem.mg.leg.br/media/sapl/public/normajuridica/2001/3420/3420_texto_integral.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15"
       }
     },
     {
       "nome": "Corpus Christi",
       "pascoa": 60,
       "fonte": {
-        "norma": "Lei Municipal nº 3.484/2001",
-        "url": "https://portal.trt3.jus.br/internet/institucional/calendario/feriados-locais-1/anexo-unico-portaria-trt3-segp-991-de-3-de-novembro-de-2025-ass.pdf",
-        "verificacao": "documento_oficial",
-        "consultado_em": "2026-12-14",
-        "observacao": "O anexo da Portaria TRT3/SEGP nº 991/2025 (feriados locais de 2026) cita esta norma para a data; a Portaria Conjunta TJMG/CGJ nº 1.798/2026 também lista o feriado. Texto da norma ainda não conferido."
+        "norma": "Lei Municipal nº 3.484, de 19 de dezembro de 2001, art. 1º, III",
+        "url": "https://sapl.contagem.mg.leg.br/media/sapl/public/normajuridica/2001/3420/3420_texto_integral.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15"
       }
     }
   ]
