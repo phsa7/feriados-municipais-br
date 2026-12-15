@@ -5,47 +5,47 @@
   "uf": "SP",
   "feriados": [
     {
-      "nome": "Festa de São José",
+      "nome": "Aniversário de São José do Rio Preto e Festa de São José",
       "data": "03-19",
       "fonte": {
-        "norma": "Lei Municipal nº 13.042, de 31 de outubro de 2018, art. 1º, I",
-        "url": "https://www.riopreto.sp.leg.br/Consulta/Documentos/Documento/274383",
-        "verificacao": "texto_da_lei",
+        "norma": "Lei Municipal nº 13.042, de 31 de outubro de 2018",
+        "url": "https://trt15.jus.br/sites/portal/files/roles/institucional/corregedoria/Feriados/Feriados%20Municipais%202026%20-%20Anexo%20%C3%9Anico%20-%20Atualizado%2012_11_2026%20-%20Ato%200000457-92.2025.pdf",
+        "verificacao": "documento_oficial",
         "consultado_em": "2026-12-14",
-        "observacao": "Registro da Câmara Municipal com o PDF da lei publicada. A lei revogou a Lei nº 1.276/1967 e a Lei nº 11.358/2013 (que criava o feriado municipal de 20/11)."
+        "observacao": "O anexo da Portaria CR nº 2/2025 do TRT-15 (feriados municipais de 2026) lista 19 de março, Aniversário da Cidade, pela Lei Municipal nº 13.042/2018. A página oficial de datas da Prefeitura cita a mesma lei (Festa de São José, Aniversário da cidade)."
       }
     },
     {
       "nome": "Sexta-feira Santa",
       "pascoa": -2,
       "fonte": {
-        "norma": "Lei Municipal nº 13.042, de 31 de outubro de 2018, art. 1º, II",
-        "url": "https://www.riopreto.sp.leg.br/Consulta/Documentos/Documento/274383",
-        "verificacao": "texto_da_lei",
+        "norma": "Lei Municipal nº 13.042, de 31 de outubro de 2018",
+        "url": "https://www.riopreto.sp.leg.br/paginas/perguntas-frequentes",
+        "verificacao": "secundaria",
         "consultado_em": "2026-12-14",
-        "observacao": "Registro da Câmara Municipal com o PDF da lei publicada. A lei revogou a Lei nº 1.276/1967 e a Lei nº 11.358/2013 (que criava o feriado municipal de 20/11)."
+        "observacao": "A página de perguntas frequentes da Câmara Municipal informa que os feriados municipais estão na Lei Municipal nº 13.042/2018: aniversário da cidade, Sexta-feira Santa, Corpus Christi e Imaculada Conceição. A Lei nº 13.042/2018 revogou a Lei nº 1.276/1967. Texto da lei não conferido."
       }
     },
     {
       "nome": "Corpus Christi",
       "pascoa": 60,
       "fonte": {
-        "norma": "Lei Municipal nº 13.042, de 31 de outubro de 2018, art. 1º, III",
-        "url": "https://www.riopreto.sp.leg.br/Consulta/Documentos/Documento/274383",
-        "verificacao": "texto_da_lei",
+        "norma": "Lei Municipal nº 13.042, de 31 de outubro de 2018",
+        "url": "https://www.riopreto.sp.leg.br/paginas/perguntas-frequentes",
+        "verificacao": "secundaria",
         "consultado_em": "2026-12-14",
-        "observacao": "Registro da Câmara Municipal com o PDF da lei publicada. A lei revogou a Lei nº 1.276/1967 e a Lei nº 11.358/2013 (que criava o feriado municipal de 20/11)."
+        "observacao": "A página de perguntas frequentes da Câmara Municipal informa que os feriados municipais estão na Lei Municipal nº 13.042/2018: aniversário da cidade, Sexta-feira Santa, Corpus Christi e Imaculada Conceição. A Lei nº 13.042/2018 revogou a Lei nº 1.276/1967. Texto da lei não conferido."
       }
     },
     {
       "nome": "Imaculada Conceição",
       "data": "12-08",
       "fonte": {
-        "norma": "Lei Municipal nº 13.042, de 31 de outubro de 2018, art. 1º, V",
-        "url": "https://www.riopreto.sp.leg.br/Consulta/Documentos/Documento/274383",
-        "verificacao": "texto_da_lei",
+        "norma": "Lei Municipal nº 13.042, de 31 de outubro de 2018",
+        "url": "https://www.riopreto.sp.leg.br/paginas/perguntas-frequentes",
+        "verificacao": "secundaria",
         "consultado_em": "2026-12-14",
-        "observacao": "Registro da Câmara Municipal com o PDF da lei publicada. A lei revogou a Lei nº 1.276/1967 e a Lei nº 11.358/2013 (que criava o feriado municipal de 20/11)."
+        "observacao": "A página de perguntas frequentes da Câmara Municipal informa que os feriados municipais estão na Lei Municipal nº 13.042/2018: aniversário da cidade, Sexta-feira Santa, Corpus Christi e Imaculada Conceição. A Lei nº 13.042/2018 revogou a Lei nº 1.276/1967. Texto da lei não conferido."
       }
     }
   ]
