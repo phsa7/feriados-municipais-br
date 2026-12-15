@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 4204202,
+  "municipio": "Chapecó",
+  "uf": "SC",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 50.979, de 5 de janeiro de 2026, com base na Lei Orgânica do Município de Chapecó",
+        "url": "https://www.chapeco.sc.gov.br/noticia/11694/prefeitura-divulga-calendario-de-feriados-para-o-ano-de-2026",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura reproduz o calendário do Decreto nº 50.979/2026, que segue a Lei Orgânica; o texto da Lei Orgânica ainda não foi conferido. A Paixão de Cristo aparece como \"feriado nacional e municipal\"."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 50.979, de 5 de janeiro de 2026, com base na Lei Orgânica do Município de Chapecó",
+        "url": "https://www.chapeco.sc.gov.br/noticia/11694/prefeitura-divulga-calendario-de-feriados-para-o-ano-de-2026",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura reproduz o calendário do Decreto nº 50.979/2026, que segue a Lei Orgânica; o texto da Lei Orgânica ainda não foi conferido. Corpus Christi aparece como feriado municipal."
+      }
+    },
+    {
+      "nome": "Aniversário de Chapecó",
+      "data": "08-25",
+      "fonte": {
+        "norma": "Decreto Municipal nº 50.979, de 5 de janeiro de 2026, com base na Lei Orgânica do Município de Chapecó",
+        "url": "https://www.chapeco.sc.gov.br/noticia/11694/prefeitura-divulga-calendario-de-feriados-para-o-ano-de-2026",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura reproduz o calendário do Decreto nº 50.979/2026, que segue a Lei Orgânica; o texto da Lei Orgânica ainda não foi conferido. A lista de feriados locais do TJSC também traz 25/08 como Dia do Município de Chapecó."
+      }
+    }
+  ]
+}

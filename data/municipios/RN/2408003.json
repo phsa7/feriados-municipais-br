@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2408003,
+  "municipio": "Mossoró",
+  "uf": "RN",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 7.492, de 30 de dezembro de 2025 (feriados e pontos facultativos de 2026), Diário Oficial de Mossoró",
+        "url": "https://dom.mossoro.rn.gov.br/dom/ato/30084",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "O Decreto nº 7.492/2025 lista a Paixão de Cristo como feriado, rotulado como nacional. A Sexta-feira Santa não é feriado nacional por lei federal; incluída porque o município a observa, mas a lei municipal ainda não foi achada."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 7.492, de 30 de dezembro de 2025 (feriados e pontos facultativos de 2026), Diário Oficial de Mossoró",
+        "url": "https://dom.mossoro.rn.gov.br/dom/ato/30084",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O Decreto nº 7.492/2025 lista a data como feriado municipal em 2026, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Libertação dos Escravizados em Mossoró",
+      "data": "09-30",
+      "fonte": {
+        "norma": "Decreto Municipal nº 7.492, de 30 de dezembro de 2025 (feriados e pontos facultativos de 2026), Diário Oficial de Mossoró",
+        "url": "https://dom.mossoro.rn.gov.br/dom/ato/30084",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O Decreto nº 7.492/2025 lista a data como feriado municipal em 2026, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Santa Luzia, padroeira de Mossoró",
+      "data": "12-13",
+      "fonte": {
+        "norma": "Decreto Municipal nº 7.492, de 30 de dezembro de 2025 (feriados e pontos facultativos de 2026), Diário Oficial de Mossoró",
+        "url": "https://dom.mossoro.rn.gov.br/dom/ato/30084",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O Decreto nº 7.492/2025 lista a data como feriado municipal em 2026, sem citar a lei."
+      }
+    }
+  ]
+}

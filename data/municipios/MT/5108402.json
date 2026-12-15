@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 5108402,
+  "municipio": "Várzea Grande",
+  "uf": "MT",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Calendário oficial de feriados e pontos facultativos de 2026 da Prefeitura de Várzea Grande (decreto publicado no Diário Oficial Municipal)",
+        "url": "https://www.varzeagrande.mt.gov.br/conteudo/23353/varzea-grande-divulga-calendario-de-feriados-e-de-pontos-facultativos-de-2026",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura com o calendário de 2026 lista a data como feriado municipal, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Aniversário de Várzea Grande",
+      "data": "05-15",
+      "fonte": {
+        "norma": "Calendário oficial de feriados e pontos facultativos de 2026 da Prefeitura de Várzea Grande (decreto publicado no Diário Oficial Municipal)",
+        "url": "https://www.varzeagrande.mt.gov.br/conteudo/23353/varzea-grande-divulga-calendario-de-feriados-e-de-pontos-facultativos-de-2026",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura com o calendário de 2026 lista a data como feriado municipal, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Calendário oficial de feriados e pontos facultativos de 2026 da Prefeitura de Várzea Grande (decreto publicado no Diário Oficial Municipal)",
+        "url": "https://www.varzeagrande.mt.gov.br/conteudo/23353/varzea-grande-divulga-calendario-de-feriados-e-de-pontos-facultativos-de-2026",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura com o calendário de 2026 lista a data como feriado municipal, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Imaculada Conceição",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Calendário oficial de feriados e pontos facultativos de 2026 da Prefeitura de Várzea Grande (decreto publicado no Diário Oficial Municipal)",
+        "url": "https://www.varzeagrande.mt.gov.br/conteudo/23353/varzea-grande-divulga-calendario-de-feriados-e-de-pontos-facultativos-de-2026",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura com o calendário de 2026 lista a data como feriado municipal, sem citar a lei."
+      }
+    }
+  ]
+}

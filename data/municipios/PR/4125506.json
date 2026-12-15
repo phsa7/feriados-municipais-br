@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 4125506,
+  "municipio": "São José dos Pinhais",
+  "uf": "PR",
+  "feriados": [
+    {
+      "nome": "São José, padroeiro de São José dos Pinhais",
+      "data": "03-19",
+      "fonte": {
+        "norma": "Decreto Municipal nº 6.429, de 29 de janeiro de 2025 (calendário de feriados de 2025), divulgado pela Prefeitura de São José dos Pinhais",
+        "url": "https://www.sjp.pr.gov.br/confira-o-calendario-de-feriados-e-pontos-facultativos-de-2025-em-sao-jose-dos-pinhais/",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura com o calendário do Decreto nº 6.429/2025 lista a data como feriado municipal, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 6.429, de 29 de janeiro de 2025 (calendário de feriados de 2025), divulgado pela Prefeitura de São José dos Pinhais",
+        "url": "https://www.sjp.pr.gov.br/confira-o-calendario-de-feriados-e-pontos-facultativos-de-2025-em-sao-jose-dos-pinhais/",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "O calendário oficial de 2025 lista a Paixão de Cristo como feriado, rotulado como nacional. A Sexta-feira Santa não é feriado nacional por lei federal; incluída porque o município a observa, mas a lei municipal ainda não foi achada."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 6.429, de 29 de janeiro de 2025 (calendário de feriados de 2025), divulgado pela Prefeitura de São José dos Pinhais",
+        "url": "https://www.sjp.pr.gov.br/confira-o-calendario-de-feriados-e-pontos-facultativos-de-2025-em-sao-jose-dos-pinhais/",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura com o calendário do Decreto nº 6.429/2025 lista a data como feriado municipal, sem citar a lei."
+      }
+    }
+  ]
+}

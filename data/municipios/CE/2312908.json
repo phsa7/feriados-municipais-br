@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2312908,
+  "municipio": "Sobral",
+  "uf": "CE",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 2.338, de 15 de março de 2023, art. 2º, I, a",
+        "url": "https://transparencia.sobral.ce.gov.br/arquivo/nome:9e30df61c0b3c7f656468e5ff25c2f0d.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15"
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 2.338, de 15 de março de 2023, art. 2º, I, b",
+        "url": "https://transparencia.sobral.ce.gov.br/arquivo/nome:9e30df61c0b3c7f656468e5ff25c2f0d.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15"
+      }
+    },
+    {
+      "nome": "Dia do Município de Sobral",
+      "data": "07-05",
+      "fonte": {
+        "norma": "Lei Municipal nº 2.338, de 15 de março de 2023, art. 1º",
+        "url": "https://transparencia.sobral.ce.gov.br/arquivo/nome:9e30df61c0b3c7f656468e5ff25c2f0d.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15"
+      }
+    },
+    {
+      "nome": "Nossa Senhora da Conceição, padroeira de Sobral",
+      "data": "12-08",
+      "fonte": {
+        "norma": "Lei Municipal nº 2.338, de 15 de março de 2023, art. 2º, II, a",
+        "url": "https://transparencia.sobral.ce.gov.br/arquivo/nome:9e30df61c0b3c7f656468e5ff25c2f0d.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15"
+      }
+    }
+  ]
+}

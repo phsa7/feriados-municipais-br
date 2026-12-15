@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 4216602,
+  "municipio": "São José",
+  "uf": "SC",
+  "feriados": [
+    {
+      "nome": "Aniversário de São José",
+      "data": "03-19",
+      "fonte": {
+        "norma": "Decreto Municipal nº 22.180, de 28 de janeiro de 2025 (feriados de 2025)",
+        "url": "https://saojose.sc.gov.br/wp-content/uploads/2025/01/Decreto_22180_2025Feriadoss.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O Decreto nº 22.180/2025 lista a data como feriado municipal; o calendário de 2026 (Decreto nº 23.649/2025) mantém. A lista de feriados locais do TJSC também traz 19/03."
+      }
+    },
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 22.180, de 28 de janeiro de 2025 (feriados de 2025)",
+        "url": "https://saojose.sc.gov.br/wp-content/uploads/2025/01/Decreto_22180_2025Feriadoss.pdf",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Os decretos de 2025 e 2026 listam a Sexta-feira Santa como feriado, rotulada como nacional. A Sexta-feira Santa não é feriado nacional por lei federal; incluída porque o município a observa, mas a lei municipal ainda não foi achada."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "desde": 2026,
+      "fonte": {
+        "norma": "Decreto Municipal nº 23.649/2025 (feriados e pontos facultativos de 2026), divulgado pela Prefeitura de São José",
+        "url": "https://saojose.sc.gov.br/sao-jose-define-calendario-de-feriados-e-pontos-facultativos-para-2026/95037/",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura sobre o Decreto nº 23.649/2025 cita Corpus Christi entre os feriados locais de 2026. Em 2025 (Decreto nº 22.180/2025) a data era só ponto facultativo, por isso o feriado vale a partir de 2026."
+      }
+    }
+  ]
+}

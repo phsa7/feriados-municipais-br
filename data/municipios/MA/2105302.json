@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2105302,
+  "municipio": "Imperatriz",
+  "uf": "MA",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 109, de 9 de janeiro de 2026 (calendário de feriados de 2026), com base nas Leis Municipais nº 370/1988 e nº 1.867/2021",
+        "url": "https://transparencia.imperatriz.ma.gov.br/upload/decretos/109%20-%20DECRETO%20-%20Estabelece%20o%20calend%C3%A1rio%20de%20Feriados%20e%20Pontos%20Facultativos%20do%20ano%20de%202026.pdf",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "O Decreto nº 109/2026 lista a Sexta-feira da Paixão como feriado, rotulado como nacional. A Sexta-feira Santa não é feriado nacional por lei federal; incluída porque o município a observa, mas a lei municipal ainda não foi achada."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 109, de 9 de janeiro de 2026 (calendário de feriados de 2026), com base nas Leis Municipais nº 370/1988 e nº 1.867/2021",
+        "url": "https://transparencia.imperatriz.ma.gov.br/upload/decretos/109%20-%20DECRETO%20-%20Estabelece%20o%20calend%C3%A1rio%20de%20Feriados%20e%20Pontos%20Facultativos%20do%20ano%20de%202026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O Decreto nº 109/2026 lista a data como feriado municipal e cita as Leis nº 370/1988 e nº 1.867/2021, sem dizer qual lei institui qual data; o texto das leis ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Aniversário de Imperatriz",
+      "data": "07-16",
+      "fonte": {
+        "norma": "Decreto Municipal nº 109, de 9 de janeiro de 2026 (calendário de feriados de 2026), com base nas Leis Municipais nº 370/1988 e nº 1.867/2021",
+        "url": "https://transparencia.imperatriz.ma.gov.br/upload/decretos/109%20-%20DECRETO%20-%20Estabelece%20o%20calend%C3%A1rio%20de%20Feriados%20e%20Pontos%20Facultativos%20do%20ano%20de%202026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O Decreto nº 109/2026 lista a data como feriado municipal e cita as Leis nº 370/1988 e nº 1.867/2021, sem dizer qual lei institui qual data; o texto das leis ainda não foi achado."
+      }
+    },
+    {
+      "nome": "Santa Teresa d'Ávila, padroeira de Imperatriz",
+      "data": "10-15",
+      "fonte": {
+        "norma": "Decreto Municipal nº 109, de 9 de janeiro de 2026 (calendário de feriados de 2026), com base nas Leis Municipais nº 370/1988 e nº 1.867/2021",
+        "url": "https://transparencia.imperatriz.ma.gov.br/upload/decretos/109%20-%20DECRETO%20-%20Estabelece%20o%20calend%C3%A1rio%20de%20Feriados%20e%20Pontos%20Facultativos%20do%20ano%20de%202026.pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "O Decreto nº 109/2026 lista a data como feriado municipal e cita as Leis nº 370/1988 e nº 1.867/2021, sem dizer qual lei institui qual data; o texto das leis ainda não foi achado."
+      }
+    }
+  ]
+}

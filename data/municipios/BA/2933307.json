@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2933307,
+  "municipio": "Vitória da Conquista",
+  "uf": "BA",
+  "feriados": [
+    {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Decreto Municipal nº 24.007/2025 (feriados e pontos facultativos de 2026), divulgado pela Prefeitura de Vitória da Conquista",
+        "url": "https://www.pmvc.ba.gov.br/prefeitura-divulga-calendario-de-feriados-e-pontos-facultativos-de-2026/",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "O calendário oficial de 2026 lista a Paixão de Cristo como feriado, rotulado como nacional. A Sexta-feira Santa não é feriado nacional por lei federal; incluída porque o município a observa, mas a lei municipal ainda não foi achada."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Decreto Municipal nº 24.007/2025 (feriados e pontos facultativos de 2026), divulgado pela Prefeitura de Vitória da Conquista",
+        "url": "https://www.pmvc.ba.gov.br/prefeitura-divulga-calendario-de-feriados-e-pontos-facultativos-de-2026/",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura reproduz o calendário do Decreto nº 24.007/2025, que lista a data como feriado municipal, sem citar a lei."
+      }
+    },
+    {
+      "nome": "São João",
+      "data": "06-24",
+      "fonte": {
+        "norma": "Decreto Municipal nº 24.007/2025 (feriados e pontos facultativos de 2026), divulgado pela Prefeitura de Vitória da Conquista",
+        "url": "https://www.pmvc.ba.gov.br/prefeitura-divulga-calendario-de-feriados-e-pontos-facultativos-de-2026/",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura reproduz o calendário do Decreto nº 24.007/2025, que lista a data como feriado municipal, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Nossa Senhora das Vitórias, padroeira de Vitória da Conquista",
+      "data": "08-15",
+      "fonte": {
+        "norma": "Decreto Municipal nº 24.007/2025 (feriados e pontos facultativos de 2026), divulgado pela Prefeitura de Vitória da Conquista",
+        "url": "https://www.pmvc.ba.gov.br/prefeitura-divulga-calendario-de-feriados-e-pontos-facultativos-de-2026/",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura reproduz o calendário do Decreto nº 24.007/2025, que lista a data como feriado municipal, sem citar a lei."
+      }
+    },
+    {
+      "nome": "Aniversário de Vitória da Conquista",
+      "data": "11-09",
+      "fonte": {
+        "norma": "Decreto Municipal nº 24.007/2025 (feriados e pontos facultativos de 2026), divulgado pela Prefeitura de Vitória da Conquista",
+        "url": "https://www.pmvc.ba.gov.br/prefeitura-divulga-calendario-de-feriados-e-pontos-facultativos-de-2026/",
+        "verificacao": "secundaria",
+        "consultado_em": "2026-12-15",
+        "observacao": "Notícia oficial da Prefeitura reproduz o calendário do Decreto nº 24.007/2025, que lista a data como feriado municipal, sem citar a lei."
+      }
+    }
+  ]
+}
