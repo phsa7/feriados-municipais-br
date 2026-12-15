@@ -5,14 +5,47 @@
   "uf": "RJ",
   "feriados": [
     {
+      "nome": "Sexta-feira Santa",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Deliberação nº 1.543, de 16 de abril de 1970, art. 1º",
+        "url": "https://extranet.cmdc.rj.gov.br/legis/deliberacao/1628",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15",
+        "observacao": "Digitalização da deliberação no sistema de legislação da Câmara Municipal de Duque de Caxias. Ela revogou a Deliberação nº 1.325/1967, que tinha os mesmos feriados. O art. 2º deixa o 25/08 (Patrono) e o 28/10 (servidor público) só como ponto facultativo."
+      }
+    },
+    {
       "nome": "Santo Antônio, padroeiro de Duque de Caxias",
       "data": "06-13",
       "fonte": {
-        "norma": "Deliberação nº 1.543, de 16 de abril de 1970 (Boletim Oficial nº 517, de 27/04/1970)",
-        "url": "https://www.cmdc.rj.gov.br/?page_id=2520",
-        "verificacao": "documento_oficial",
+        "norma": "Deliberação nº 1.543, de 16 de abril de 1970, art. 1º",
+        "url": "https://extranet.cmdc.rj.gov.br/legis/deliberacao/1628",
+        "verificacao": "texto_da_lei",
         "consultado_em": "2026-12-15",
-        "observacao": "A página da Câmara Municipal diz que o 13 de junho é o único feriado municipal da cidade, criado pela Deliberação nº 1.543/1970. Por isso a Sexta-feira Santa e o Corpus Christi não entram como feriados municipais. O 25/08 (Dia do Patrono, Duque de Caxias) é só ponto facultativo, segundo a Prefeitura. O texto da deliberação ainda não foi conferido."
+        "observacao": "Digitalização da deliberação no sistema de legislação da Câmara Municipal de Duque de Caxias. Ela revogou a Deliberação nº 1.325/1967, que tinha os mesmos feriados. O art. 2º deixa o 25/08 (Patrono) e o 28/10 (servidor público) só como ponto facultativo. A página da Câmara (https://www.cmdc.rj.gov.br/?page_id=2520) diz que o 13/06 é o único feriado municipal, mas o texto da deliberação também declara a Sexta-feira da Paixão, Corpus Christi e Finados."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Deliberação nº 1.543, de 16 de abril de 1970, art. 1º",
+        "url": "https://extranet.cmdc.rj.gov.br/legis/deliberacao/1628",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15",
+        "observacao": "Digitalização da deliberação no sistema de legislação da Câmara Municipal de Duque de Caxias. Ela revogou a Deliberação nº 1.325/1967, que tinha os mesmos feriados. O art. 2º deixa o 25/08 (Patrono) e o 28/10 (servidor público) só como ponto facultativo."
+      }
+    },
+    {
+      "nome": "Finados",
+      "data": "11-02",
+      "fonte": {
+        "norma": "Deliberação nº 1.543, de 16 de abril de 1970, art. 1º",
+        "url": "https://extranet.cmdc.rj.gov.br/legis/deliberacao/1628",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-15",
+        "observacao": "Digitalização da deliberação no sistema de legislação da Câmara Municipal de Duque de Caxias. Ela revogou a Deliberação nº 1.325/1967, que tinha os mesmos feriados. O art. 2º deixa o 25/08 (Patrono) e o 28/10 (servidor público) só como ponto facultativo."
       }
     }
   ]
