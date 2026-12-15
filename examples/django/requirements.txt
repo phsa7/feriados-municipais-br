@@ -1,2 +1,2 @@
 django>=4.2
-feriados-municipais-brasil>=0.5.0
+feriados-municipais-brasil>=0.6.0
