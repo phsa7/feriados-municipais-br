@@ -76,7 +76,7 @@ def test_estaduais():
     assert not eh_dia_util("2026-07-09", SAO_PAULO)
     assert len(feriados(1302603, 2026)) > 0
     with pytest.raises(MunicipioSemDados):
-        feriados_estaduais("AM", 2026)
+        feriados_estaduais("MT", 2026)
 
 
 def test_brasilia_usa_feriados_do_df():

@@ -98,7 +98,7 @@ test('feriados estaduais entram no cálculo', () => {
   assert.equal(ehDiaUtil('2026-07-09', SAO_PAULO), false);
   // Manaus (AM) ainda sem dados estaduais: não quebra
   assert.ok(feriados(1302603, 2026).length > 0);
-  assert.throws(() => feriadosEstaduais('AM', 2026), /Ainda não temos/);
+  assert.throws(() => feriadosEstaduais('MT', 2026), /Ainda não temos/);
 });
 
 test('Brasília usa os feriados distritais do DF', () => {
