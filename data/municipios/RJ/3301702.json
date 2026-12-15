@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3301702,
+  "municipio": "Duque de Caxias",
+  "uf": "RJ",
+  "feriados": [
+    {
+      "nome": "Santo Antônio, padroeiro de Duque de Caxias",
+      "data": "06-13",
+      "fonte": {
+        "norma": "Deliberação nº 1.543, de 16 de abril de 1970 (Boletim Oficial nº 517, de 27/04/1970)",
+        "url": "https://www.cmdc.rj.gov.br/?page_id=2520",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-15",
+        "observacao": "A página da Câmara Municipal diz que o 13 de junho é o único feriado municipal da cidade, criado pela Deliberação nº 1.543/1970. Por isso a Sexta-feira Santa e o Corpus Christi não entram como feriados municipais. O 25/08 (Dia do Patrono, Duque de Caxias) é só ponto facultativo, segundo a Prefeitura. O texto da deliberação ainda não foi conferido."
+      }
+    }
+  ]
+}
