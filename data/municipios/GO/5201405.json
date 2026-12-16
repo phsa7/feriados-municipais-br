@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 5201405,
+  "municipio": "Aparecida de Goiânia",
+  "uf": "GO",
+  "feriados": [
+    {
+      "nome": "Sexta-feira da Paixão",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 467, de 24 de outubro de 1983",
+        "url": "https://legisla.casacivil.go.gov.br/api/v2/aparecida-de-goiania/pesquisa/legislacoes/113872/pdf",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-16",
+        "observacao": "O Decreto nº 158, de 19 de março de 2024 (Diário Oficial de 27/03/2024, no Legisla Goiás), considera 'a Lei Municipal nº 467, de 24 de outubro de 1983, que instituiu o feriado de Sexta-Feira da Paixão'. O Decreto nº 209/2023 diz o mesmo. O texto da Lei 467/1983 não está online."
+      }
+    },
+    {
+      "nome": "Aniversário de Aparecida de Goiânia",
+      "data": "05-11",
+      "fonte": {
+        "norma": "Lei Municipal nº 467, de 24 de outubro de 1983",
+        "url": "https://www.tjgo.jus.br/index.php/corregedoria-menusuperior/feriados",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-16",
+        "observacao": "Página 'Feriados Municipais nas Comarcas' da Corregedoria do TJGO (atualizada em 04/12/2026), comarca de Aparecida de Goiânia."
+      }
+    },
+    {
+      "nome": "Nossa Senhora Aparecida, padroeira",
+      "data": "10-12",
+      "fonte": {
+        "norma": "Lei Municipal nº 467, de 24 de outubro de 1983",
+        "url": "https://www.tjgo.jus.br/index.php/corregedoria-menusuperior/feriados",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-16",
+        "observacao": "Página 'Feriados Municipais nas Comarcas' da Corregedoria do TJGO (atualizada em 04/12/2026), comarca de Aparecida de Goiânia. Coincide com o feriado nacional."
+      }
+    },
+    {
+      "nome": "Emancipação de Aparecida de Goiânia",
+      "data": "11-14",
+      "fonte": {
+        "norma": "Lei Municipal nº 467, de 24 de outubro de 1983",
+        "url": "https://www.tjgo.jus.br/index.php/corregedoria-menusuperior/feriados",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-16",
+        "observacao": "Página 'Feriados Municipais nas Comarcas' da Corregedoria do TJGO (atualizada em 04/12/2026), comarca de Aparecida de Goiânia."
+      }
+    },
+    {
+      "nome": "Dia da Consciência Negra",
+      "data": "11-20",
+      "fonte": {
+        "norma": "Lei Municipal nº 2.800, de 30 de dezembro de 2008, art. 1º",
+        "url": "https://legisla.casacivil.go.gov.br/api/v2/aparecida-de-goiania/pesquisa/legislacoes/118736/pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-16",
+        "observacao": "Texto da lei no Legisla Goiás. Coincide com o feriado nacional (Lei federal 14.759/2023)."
+      }
+    }
+  ]
+}
