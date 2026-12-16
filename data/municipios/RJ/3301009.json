@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 3301009,
+  "municipio": "Campos dos Goytacazes",
+  "uf": "RJ",
+  "feriados": [
+    {
+      "nome": "Santo Amaro",
+      "data": "01-15",
+      "fonte": {
+        "norma": "Lei Municipal nº 5.430, de 11 de maio de 1993, art. 1º, com a redação da Lei nº 8.228, de 27 de maio de 2011",
+        "url": "https://atosoficiais.camaracampos.rj.gov.br/ver_documento/c1f4b72e-70d3-5490-9154-19deb7bba736",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-16",
+        "observacao": "Texto da Lei 8.228/2011 no Sistema de Atos Oficiais da Câmara Municipal (situação: vigente): 'Ficam estabelecidos, no Município de Campos dos Goytacazes, os seguintes feriados: Sexta-Feira da Paixão (data móvel); São Salvador (06 de agosto); Corpus Christi (data móvel) e Santo Amaro (15 de janeiro)'."
+      }
+    },
+    {
+      "nome": "Sexta-feira da Paixão",
+      "pascoa": -2,
+      "fonte": {
+        "norma": "Lei Municipal nº 5.430, de 11 de maio de 1993, art. 1º, com a redação da Lei nº 8.228, de 27 de maio de 2011",
+        "url": "https://atosoficiais.camaracampos.rj.gov.br/ver_documento/c1f4b72e-70d3-5490-9154-19deb7bba736",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-16",
+        "observacao": "Texto da Lei 8.228/2011 no Sistema de Atos Oficiais da Câmara Municipal (situação: vigente): 'Ficam estabelecidos, no Município de Campos dos Goytacazes, os seguintes feriados: Sexta-Feira da Paixão (data móvel); São Salvador (06 de agosto); Corpus Christi (data móvel) e Santo Amaro (15 de janeiro)'."
+      }
+    },
+    {
+      "nome": "Corpus Christi",
+      "pascoa": 60,
+      "fonte": {
+        "norma": "Lei Municipal nº 5.430, de 11 de maio de 1993, art. 1º, com a redação da Lei nº 8.228, de 27 de maio de 2011",
+        "url": "https://atosoficiais.camaracampos.rj.gov.br/ver_documento/c1f4b72e-70d3-5490-9154-19deb7bba736",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-16",
+        "observacao": "Texto da Lei 8.228/2011 no Sistema de Atos Oficiais da Câmara Municipal (situação: vigente): 'Ficam estabelecidos, no Município de Campos dos Goytacazes, os seguintes feriados: Sexta-Feira da Paixão (data móvel); São Salvador (06 de agosto); Corpus Christi (data móvel) e Santo Amaro (15 de janeiro)'."
+      }
+    },
+    {
+      "nome": "São Salvador",
+      "data": "08-06",
+      "fonte": {
+        "norma": "Lei Municipal nº 5.430, de 11 de maio de 1993, art. 1º, com a redação da Lei nº 8.228, de 27 de maio de 2011",
+        "url": "https://atosoficiais.camaracampos.rj.gov.br/ver_documento/c1f4b72e-70d3-5490-9154-19deb7bba736",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-16",
+        "observacao": "Texto da Lei 8.228/2011 no Sistema de Atos Oficiais da Câmara Municipal (situação: vigente): 'Ficam estabelecidos, no Município de Campos dos Goytacazes, os seguintes feriados: Sexta-Feira da Paixão (data móvel); São Salvador (06 de agosto); Corpus Christi (data móvel) e Santo Amaro (15 de janeiro)'."
+      }
+    }
+  ]
+}
