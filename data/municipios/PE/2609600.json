@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schema/municipio.schema.json",
+  "ibge": 2609600,
+  "municipio": "Olinda",
+  "uf": "PE",
+  "feriados": [
+    {
+      "nome": "Fundação da Cidade de Olinda",
+      "data": "03-12",
+      "fonte": {
+        "norma": "Lei Orgânica do Município de Olinda, art. 187, I",
+        "url": "https://www.upenet.com.br/concursos/24_Olinda/Novo-Edital/LeiOrganicadeOlinda_atualizada_2023.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-17"
+      }
+    },
+    {
+      "nome": "São João",
+      "data": "06-24",
+      "fonte": {
+        "norma": "Lei Orgânica do Município de Olinda, art. 187, II",
+        "url": "https://www.upenet.com.br/concursos/24_Olinda/Novo-Edital/LeiOrganicadeOlinda_atualizada_2023.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-17"
+      }
+    },
+    {
+      "nome": "São Salvador do Mundo",
+      "data": "08-06",
+      "fonte": {
+        "norma": "Lei Orgânica do Município de Olinda, art. 187, III",
+        "url": "https://www.upenet.com.br/concursos/24_Olinda/Novo-Edital/LeiOrganicadeOlinda_atualizada_2023.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-17"
+      }
+    },
+    {
+      "nome": "Primeiro Grito da República",
+      "data": "11-10",
+      "fonte": {
+        "norma": "Lei Orgânica do Município de Olinda, art. 187, IV",
+        "url": "https://www.upenet.com.br/concursos/24_Olinda/Novo-Edital/LeiOrganicadeOlinda_atualizada_2023.pdf",
+        "verificacao": "texto_da_lei",
+        "consultado_em": "2026-12-17"
+      }
+    }
+  ]
+}
