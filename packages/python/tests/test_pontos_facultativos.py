@@ -17,7 +17,7 @@ SAO_PAULO = 3550308
 
 def test_anos_cadastrados():
     anos = anos_com_pontos_facultativos()
-    assert {2024, 2025, 2026} <= set(anos)
+    assert {2024, 2025, 2026, 2027} <= set(anos)
     assert anos == sorted(anos)
 
 
@@ -33,6 +33,18 @@ def test_pontos_facultativos_2026():
     assert "11.460" in cinzas.fonte["norma"]
     assert next(p for p in lista if p.data == date(2026, 2, 16)).periodo is None
     assert "8.821" in next(p for p in lista if p.data == date(2026, 10, 30)).fonte["norma"]
+
+
+def test_pontos_facultativos_2027():
+    lista = pontos_facultativos(2027)
+    # 4/1 e 5/1 (posse presidencial) valem só no DF e ficam de fora.
+    assert [p.data.isoformat() for p in lista] == [
+        "2027-02-08", "2027-02-09", "2027-02-10", "2027-05-27",
+        "2027-05-28", "2027-11-01", "2027-12-24", "2027-12-31",
+    ]
+    assert next(p for p in lista if p.data == date(2027, 2, 10)).periodo == {"ate": "14:00"}
+    assert next(p for p in lista if p.data == date(2027, 12, 31)).periodo == {"apos": "13:00"}
+    assert "10.334" in lista[0].fonte["norma"]
 
 
 def test_ano_sem_dados():

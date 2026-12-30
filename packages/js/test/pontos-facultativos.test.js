@@ -8,7 +8,7 @@ const SAO_PAULO = 3550308;
 
 test('anos cadastrados', () => {
   const anos = anosComPontosFacultativos();
-  for (const ano of [2024, 2025, 2026]) assert.ok(anos.includes(ano));
+  for (const ano of [2024, 2025, 2026, 2027]) assert.ok(anos.includes(ano));
   assert.deepEqual([...anos].sort((a, b) => a - b), anos);
 });
 
@@ -26,6 +26,17 @@ test('pontos facultativos federais de 2026 (Portaria MGI nº 11.460/2025)', () =
   assert.equal(lista.find((p) => p.data === '2026-02-16').periodo, null);
   // Dia do Servidor transferido de 28/10 para 30/10 por outra portaria.
   assert.match(lista.find((p) => p.data === '2026-10-30').fonte.norma, /8\.821/);
+});
+
+test('pontos facultativos federais de 2027 (Portaria MGI nº 10.334/2026)', () => {
+  const lista = pontosFacultativos(2027);
+  // 4/1 e 5/1 (posse presidencial) valem só no DF e ficam de fora.
+  assert.deepEqual(lista.map((p) => p.data), [
+    '2027-02-08', '2027-02-09', '2027-02-10', '2027-05-27', '2027-05-28', '2027-11-01', '2027-12-24', '2027-12-31',
+  ]);
+  assert.deepEqual(lista.find((p) => p.data === '2027-02-10').periodo, { ate: '14:00' });
+  assert.deepEqual(lista.find((p) => p.data === '2027-12-31').periodo, { apos: '13:00' });
+  assert.match(lista[0].fonte.norma, /10\.334/);
 });
 
 test('ano sem dados lança erro', () => {
