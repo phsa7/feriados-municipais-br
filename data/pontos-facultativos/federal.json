@@ -72,6 +72,26 @@
         { "data": "2026-12-24", "nome": "Véspera de Natal", "periodo": { "apos": "13:00" } },
         { "data": "2026-12-31", "nome": "Véspera de Ano Novo", "periodo": { "apos": "13:00" } }
       ]
+    },
+    {
+      "ano": 2027,
+      "fonte": {
+        "norma": "Portaria MGI nº 10.334, de 28 de dezembro de 2026 (DOU de 29/12/2026)",
+        "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027",
+        "verificacao": "documento_oficial",
+        "consultado_em": "2026-12-30",
+        "observacao": "Notícia oficial do MGI sobre a portaria; a Agência Gov traz a mesma lista. Ficam de fora os pontos facultativos de 4/1 (preparação da posse presidencial, só na Esplanada dos Ministérios) e 5/1 (posse presidencial, só no Distrito Federal), que não valem no resto do país."
+      },
+      "pontos": [
+        { "data": "2027-02-08", "nome": "Carnaval" },
+        { "data": "2027-02-09", "nome": "Carnaval" },
+        { "data": "2027-02-10", "nome": "Quarta-feira de Cinzas", "periodo": { "ate": "14:00" } },
+        { "data": "2027-05-27", "nome": "Corpus Christi" },
+        { "data": "2027-05-28", "nome": "Ponto facultativo após Corpus Christi" },
+        { "data": "2027-11-01", "nome": "Dia do Servidor Público federal (28/10, comemorado em 01/11)" },
+        { "data": "2027-12-24", "nome": "Véspera de Natal", "periodo": { "apos": "13:00" } },
+        { "data": "2027-12-31", "nome": "Véspera de Ano Novo", "periodo": { "apos": "13:00" } }
+      ]
     }
   ]
 }
